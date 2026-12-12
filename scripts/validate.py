@@ -33,15 +33,15 @@ for entry in entries:
     require(path.is_relative_to((ROOT / 'presets').resolve()), 'Invalid preset path')
     shelf = read(path)
     validator.validate(shelf)
-    for key in ('id', 'title', 'version'): require(shelf[key] == entry[key], 'Catalog mismatch: ' + key)
+    for key in ('id', 'title'): require(shelf[key] == entry[key], 'Catalog mismatch: ' + key)
     books = shelf['books']
     require(len(books) == entry['bookCount'], 'Incorrect bookCount')
     unique([b['id'] for b in books], 'Duplicate book IDs')
-    if 'thumbnailURL' in entry: https(entry['thumbnailURL'])
+    previews = [{key: book[key] for key in ('id', 'title', 'coverImageURL') if key in book} for book in books[:9]]
+    require(entry['previewBooks'] == previews, 'Preview books do not match the first books')
     for book in books:
         https(book['sourceURL'])
-        if 'coverURL' in book: https(book['coverURL'])
+        if 'coverImageURL' in book: https(book['coverImageURL'])
         values = [isbn13(book[key]) for key in ('isbn10', 'isbn13') if key in book]
         require(len(set(values)) <= 1, 'Conflicting ISBNs')
-    for source in shelf['sources']: https(source['url'])
 print(f"Validated {len(entries)} preset(s), {sum(e['bookCount'] for e in entries)} book(s).")

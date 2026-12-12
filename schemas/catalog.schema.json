@@ -2,9 +2,6 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
   "properties": {
-    "schemaVersion": {
-      "const": 2
-    },
     "presets": {
       "type": "array",
       "items": {
@@ -49,10 +46,6 @@
             "minItems": 0,
             "uniqueItems": true
           },
-          "version": {
-            "type": "integer",
-            "minimum": 1
-          },
           "bookCount": {
             "type": "integer",
             "minimum": 1
@@ -61,10 +54,34 @@
             "type": "string",
             "pattern": "^presets/(?:[A-Za-z0-9_-]+/)+[A-Za-z0-9_-]+\\.json$"
           },
-          "thumbnailURL": {
-            "type": "string",
-            "format": "uri",
-            "pattern": "^https://"
+          "previewBooks": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 9,
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+([.-][a-z0-9]+)*$"
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "coverImageURL": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              },
+              "required": [
+                "id",
+                "title"
+              ],
+              "additionalProperties": false
+            },
+            "uniqueItems": true
           }
         },
         "required": [
@@ -74,9 +91,9 @@
           "countries",
           "categoryPath",
           "genres",
-          "version",
           "bookCount",
-          "path"
+          "path",
+          "previewBooks"
         ],
         "additionalProperties": false
       },
@@ -85,7 +102,6 @@
     }
   },
   "required": [
-    "schemaVersion",
     "presets"
   ],
   "additionalProperties": false

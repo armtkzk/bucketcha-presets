@@ -2,43 +2,13 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
   "properties": {
-    "schemaVersion": {
-      "const": 2
-    },
     "id": {
       "type": "string",
       "pattern": "^[a-z0-9]+([.-][a-z0-9]+)*$"
     },
-    "version": {
-      "type": "integer",
-      "minimum": 1
-    },
     "title": {
       "type": "string",
       "minLength": 1
-    },
-    "sources": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "properties": {
-          "name": {
-            "type": "string",
-            "minLength": 1
-          },
-          "url": {
-            "type": "string",
-            "pattern": "^https://"
-          }
-        },
-        "required": [
-          "name",
-          "url"
-        ],
-        "additionalProperties": false
-      },
-      "minItems": 1,
-      "uniqueItems": true
     },
     "books": {
       "type": "array",
@@ -82,10 +52,6 @@
             "minItems": 1,
             "uniqueItems": true
           },
-          "language": {
-            "type": "string",
-            "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$"
-          },
           "isbn13": {
             "type": "string",
             "pattern": "^[0-9]{13}$"
@@ -97,11 +63,6 @@
           "subtitle": {
             "type": "string",
             "minLength": 1
-          },
-          "coverURL": {
-            "type": "string",
-            "pattern": "^https://",
-            "format": "uri"
           },
           "sourceURL": {
             "type": "string",
@@ -125,10 +86,6 @@
             "type": "string",
             "minLength": 1
           },
-          "description": {
-            "type": "string",
-            "minLength": 1
-          },
           "pageCount": {
             "type": "integer",
             "minimum": 1
@@ -140,27 +97,41 @@
               "minLength": 1
             },
             "uniqueItems": true
+          },
+          "coverImageURL": {
+            "type": "string",
+            "pattern": "^https://",
+            "format": "uri"
+          },
+          "bookDescription": {
+            "type": "string",
+            "minLength": 1
+          },
+          "authorBiography": {
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": [
           "id",
           "title",
           "contributors",
-          "language",
           "sourceURL"
         ],
         "additionalProperties": false
       },
       "minItems": 1,
       "uniqueItems": true
+    },
+    "language": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$"
     }
   },
   "required": [
-    "schemaVersion",
     "id",
-    "version",
     "title",
-    "sources",
+    "language",
     "books"
   ],
   "additionalProperties": false

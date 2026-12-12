@@ -1,18 +1,7 @@
 {
-  "schemaVersion": 2,
   "id": "us.edgar.best-novel.2000-2020",
-  "version": 2,
   "title": "Edgar Awards: Best Novel (2000–2020)",
-  "sources": [
-    {
-      "name": "Mystery Writers of America – Edgar Awards: All Winners",
-      "url": "https://edgarawards.com/all-winners/"
-    },
-    {
-      "name": "Open Library book records",
-      "url": "https://openlibrary.org/"
-    }
-  ],
+  "language": "en",
   "books": [
     {
       "id": "edgar-best-novel-2000",
@@ -23,9 +12,8 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL17963W",
-      "coverURL": "https://covers.openlibrary.org/b/id/1911051-L.jpg?default=false"
+      "coverImageURL": "https://covers.openlibrary.org/b/id/1911051-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2001",
@@ -36,9 +24,8 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL54794W",
-      "coverURL": "https://covers.openlibrary.org/b/id/691907-L.jpg?default=false"
+      "coverImageURL": "https://covers.openlibrary.org/b/id/691907-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2002",
@@ -49,9 +36,8 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL40849W",
-      "coverURL": "https://covers.openlibrary.org/b/id/545766-L.jpg?default=false"
+      "coverImageURL": "https://covers.openlibrary.org/b/id/545766-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2003",
@@ -62,9 +48,8 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL15212001W",
-      "coverURL": "https://covers.openlibrary.org/b/id/6882472-L.jpg?default=false"
+      "coverImageURL": "https://covers.openlibrary.org/b/id/6882472-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2004",
@@ -75,9 +60,8 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL29240914W",
-      "coverURL": "https://covers.openlibrary.org/b/id/13542634-L.jpg?default=false"
+      "coverImageURL": "https://covers.openlibrary.org/b/id/13542634-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2005",
@@ -88,9 +72,8 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL26294011W",
-      "coverURL": "https://covers.openlibrary.org/b/id/13476360-L.jpg?default=false"
+      "coverImageURL": "https://covers.openlibrary.org/b/id/13476360-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2006",
@@ -101,7 +84,6 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL25017076W"
     },
     {
@@ -113,9 +95,8 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL1969164W",
-      "coverURL": "https://covers.openlibrary.org/b/id/182025-L.jpg?default=false"
+      "coverImageURL": "https://covers.openlibrary.org/b/id/182025-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2008",
@@ -126,9 +107,8 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL279176W",
-      "coverURL": "https://covers.openlibrary.org/b/id/8291141-L.jpg?default=false"
+      "coverImageURL": "https://covers.openlibrary.org/b/id/8291141-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2009",
@@ -139,9 +119,8 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL21236528W",
-      "coverURL": "https://covers.openlibrary.org/b/id/6300280-L.jpg?default=false"
+      "coverImageURL": "https://covers.openlibrary.org/b/id/6300280-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2010",
@@ -152,9 +131,8 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL11769519W",
-      "coverURL": "https://covers.openlibrary.org/b/id/6375632-L.jpg?default=false"
+      "coverImageURL": "https://covers.openlibrary.org/b/id/6375632-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2011",
@@ -165,9 +143,8 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL12278083W",
-      "coverURL": "https://covers.openlibrary.org/b/id/6714410-L.jpg?default=false"
+      "coverImageURL": "https://covers.openlibrary.org/b/id/6714410-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2012",
@@ -178,9 +155,8 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL15185897W",
-      "coverURL": "https://covers.openlibrary.org/b/id/6442650-L.jpg?default=false"
+      "coverImageURL": "https://covers.openlibrary.org/b/id/6442650-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2013",
@@ -191,9 +167,8 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL20879149W",
-      "coverURL": "https://covers.openlibrary.org/b/id/10202651-L.jpg?default=false"
+      "coverImageURL": "https://covers.openlibrary.org/b/id/10202651-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2014",
@@ -204,9 +179,8 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL17358378W",
-      "coverURL": "https://covers.openlibrary.org/b/id/7436195-L.jpg?default=false"
+      "coverImageURL": "https://covers.openlibrary.org/b/id/7436195-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2015",
@@ -217,9 +191,8 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL16820059W",
-      "coverURL": "https://covers.openlibrary.org/b/id/14653120-L.jpg?default=false"
+      "coverImageURL": "https://covers.openlibrary.org/b/id/14653120-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2016",
@@ -230,9 +203,8 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL17924634W",
-      "coverURL": "https://covers.openlibrary.org/b/id/8251510-L.jpg?default=false"
+      "coverImageURL": "https://covers.openlibrary.org/b/id/8251510-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2017",
@@ -243,9 +215,8 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL17355881W",
-      "coverURL": "https://covers.openlibrary.org/b/id/7433750-L.jpg?default=false"
+      "coverImageURL": "https://covers.openlibrary.org/b/id/7433750-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2018",
@@ -256,7 +227,6 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL19667629W"
     },
     {
@@ -268,7 +238,6 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL17923607W"
     },
     {
@@ -280,9 +249,8 @@
           "role": "author"
         }
       ],
-      "language": "en",
       "sourceURL": "https://openlibrary.org/works/OL19860802W",
-      "coverURL": "https://covers.openlibrary.org/b/id/8667231-L.jpg?default=false"
+      "coverImageURL": "https://covers.openlibrary.org/b/id/8667231-L.jpg?default=false"
     }
   ]
 }
