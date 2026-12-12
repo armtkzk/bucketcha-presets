@@ -61,7 +61,10 @@
             "minLength": 1
           },
           "subtitle": {
-            "type": "string",
+            "type": [
+              "string",
+              "null"
+            ],
             "minLength": 1
           },
           "sourceURL": {

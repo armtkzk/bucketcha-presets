@@ -1,0 +1,447 @@
+[
+  {
+    "bookID": "edgar-best-novel-2000",
+    "editionURL": "https://openlibrary.org/books/OL7722271M",
+    "publisherSourceURL": null,
+    "record": {
+      "title": "Bones",
+      "subtitle": "An Irene Kelly Mystery",
+      "publishers": [
+        "Simon & Schuster"
+      ],
+      "publish_date": "September 8, 1999",
+      "isbn_10": [
+        "0684855518"
+      ],
+      "isbn_13": [
+        "9780684855516"
+      ],
+      "covers": [
+        427838
+      ]
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2001",
+    "editionURL": "https://openlibrary.org/books/OL6783024M",
+    "publisherSourceURL": null,
+    "record": {
+      "title": "The bottoms",
+      "subtitle": null,
+      "publishers": [
+        "Mysterious Press"
+      ],
+      "publish_date": "2000",
+      "isbn_10": [
+        "0892967048"
+      ],
+      "isbn_13": null,
+      "covers": [
+        691907
+      ]
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2002",
+    "editionURL": "https://openlibrary.org/books/OL6791057M",
+    "publisherSourceURL": null,
+    "record": {
+      "title": "Silent Joe",
+      "subtitle": null,
+      "publishers": [
+        "Hyperion"
+      ],
+      "publish_date": "2001",
+      "isbn_10": [
+        "0786867280"
+      ],
+      "isbn_13": null,
+      "covers": [
+        545766
+      ]
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2003",
+    "editionURL": "https://openlibrary.org/books/OL23246350M",
+    "publisherSourceURL": null,
+    "record": {
+      "title": "Winter and night",
+      "subtitle": null,
+      "publishers": [
+        "St. Martin's Minotaur"
+      ],
+      "publish_date": "2002",
+      "isbn_10": [
+        "0312245556"
+      ],
+      "isbn_13": null,
+      "covers": [
+        6882472
+      ]
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2004",
+    "editionURL": "https://openlibrary.org/books/OL29577900M",
+    "publisherSourceURL": "https://www.hachettebookgroup.com/titles/ian-rankin/resurrection-men/9780316099219/",
+    "record": {
+      "title": "Resurrection Men",
+      "subtitle": null,
+      "publishers": [
+        "Little Brown & Company"
+      ],
+      "publish_date": "2010",
+      "isbn_10": null,
+      "isbn_13": [
+        "9780316099219"
+      ],
+      "covers": [
+        14656688
+      ]
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2005",
+    "editionURL": "https://openlibrary.org/books/OL37347494M",
+    "publisherSourceURL": null,
+    "record": {
+      "title": "California Girl",
+      "subtitle": null,
+      "publishers": [
+        "William Morrow & Company"
+      ],
+      "publish_date": "2004",
+      "isbn_10": null,
+      "isbn_13": [
+        "9780060749422"
+      ],
+      "covers": [
+        13476360
+      ]
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2006",
+    "editionURL": "https://openlibrary.org/books/OL37997146M",
+    "publisherSourceURL": null,
+    "record": {
+      "title": "Citizen Vince",
+      "subtitle": null,
+      "publishers": [
+        "Hodder & Stoughton"
+      ],
+      "publish_date": "2005",
+      "isbn_10": null,
+      "isbn_13": [
+        "9780340819951"
+      ],
+      "covers": null
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2007",
+    "editionURL": "https://openlibrary.org/books/OL3411181M",
+    "publisherSourceURL": null,
+    "record": {
+      "title": "The janissary tree",
+      "subtitle": null,
+      "publishers": [
+        "Farrar, Straus and Giroux"
+      ],
+      "publish_date": "2006",
+      "isbn_10": [
+        "0374178607"
+      ],
+      "isbn_13": [
+        "9780374178604"
+      ],
+      "covers": [
+        223086
+      ]
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2008",
+    "editionURL": "https://openlibrary.org/books/OL9676801M",
+    "publisherSourceURL": null,
+    "record": {
+      "title": "Down River",
+      "subtitle": null,
+      "publishers": [
+        "St. Martin's Minotaur",
+        "Thomas Dunne Books/St. Martin's Minotaur"
+      ],
+      "publish_date": "October 2, 2007",
+      "isbn_10": [
+        "0312359314"
+      ],
+      "isbn_13": [
+        "9780312359317"
+      ],
+      "covers": [
+        8291141
+      ]
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2009",
+    "editionURL": "https://openlibrary.org/books/OL29055476M",
+    "publisherSourceURL": null,
+    "record": {
+      "title": "Blue Heaven",
+      "subtitle": null,
+      "publishers": [
+        "Atlantic Books, Limited"
+      ],
+      "publish_date": "2011",
+      "isbn_10": null,
+      "isbn_13": [
+        "9781848872943"
+      ],
+      "covers": [
+        10441129
+      ]
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2010",
+    "editionURL": "https://openlibrary.org/books/OL24086132M",
+    "publisherSourceURL": "https://us.macmillan.com/books/9780312642365/thelastchild/",
+    "record": {
+      "title": "The Last Child",
+      "subtitle": null,
+      "publishers": [
+        "Minotaur Books"
+      ],
+      "publish_date": "March 9, 2010",
+      "isbn_10": [
+        "0312642369"
+      ],
+      "isbn_13": [
+        "9780312642365"
+      ],
+      "covers": [
+        6302458,
+        6302458
+      ]
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2011",
+    "editionURL": "https://openlibrary.org/books/OL24620047M",
+    "publisherSourceURL": "https://us.macmillan.com/books/9780312696955/thelockartist/",
+    "record": {
+      "title": "The Lock Artist",
+      "subtitle": null,
+      "publishers": [
+        "Minotaur Books"
+      ],
+      "publish_date": "2011",
+      "isbn_10": null,
+      "isbn_13": [
+        "9780312696955"
+      ],
+      "covers": [
+        6714410
+      ]
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2012",
+    "editionURL": "https://openlibrary.org/books/OL26815167M",
+    "publisherSourceURL": null,
+    "record": {
+      "title": "Gone",
+      "subtitle": null,
+      "publishers": [
+        "Atlantic Monthly Press"
+      ],
+      "publish_date": "Feb 01, 2011",
+      "isbn_10": [
+        "0802119646"
+      ],
+      "isbn_13": [
+        "9780802119643"
+      ],
+      "covers": [
+        8474069
+      ]
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2013",
+    "editionURL": "https://openlibrary.org/books/OL26410106M",
+    "publisherSourceURL": null,
+    "record": {
+      "title": "Live by Night",
+      "subtitle": null,
+      "publishers": [
+        "William Morrow",
+        "William Morrow Paperbacks"
+      ],
+      "publish_date": "2012",
+      "isbn_10": [
+        "0060004878",
+        "0062197754"
+      ],
+      "isbn_13": [
+        "9780060004873",
+        "9780062197757"
+      ],
+      "covers": [
+        13347356
+      ]
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2014",
+    "editionURL": "https://openlibrary.org/books/OL25936247M",
+    "publisherSourceURL": null,
+    "record": {
+      "title": "Ordinary Grace",
+      "subtitle": null,
+      "publishers": [
+        "Atria Books"
+      ],
+      "publish_date": "2013",
+      "isbn_10": [
+        "1451645821"
+      ],
+      "isbn_13": null,
+      "covers": [
+        14835548,
+        14822253,
+        12184826
+      ]
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2015",
+    "editionURL": "https://openlibrary.org/books/OL25446889M",
+    "publisherSourceURL": null,
+    "record": {
+      "title": "Mr. Mercedes",
+      "subtitle": null,
+      "publishers": [
+        "Scribner"
+      ],
+      "publish_date": "2014-06",
+      "isbn_10": [
+        "1476754454"
+      ],
+      "isbn_13": [
+        "9781476754451"
+      ],
+      "covers": [
+        14657151,
+        10519137,
+        9155058
+      ]
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2016",
+    "editionURL": "https://openlibrary.org/books/OL27497840M",
+    "publisherSourceURL": null,
+    "record": {
+      "title": "Let Me Die in His Footsteps",
+      "subtitle": null,
+      "publishers": [
+        "The Text Publishing Company"
+      ],
+      "publish_date": "Jun 24, 2015",
+      "isbn_10": [
+        "1925240479"
+      ],
+      "isbn_13": [
+        "9781925240474"
+      ],
+      "covers": [
+        8955149
+      ]
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2017",
+    "editionURL": "https://openlibrary.org/books/OL40786645M",
+    "publisherSourceURL": null,
+    "record": {
+      "title": "Before the Fall",
+      "subtitle": null,
+      "publishers": [
+        "Grand Central Publishing"
+      ],
+      "publish_date": "2016",
+      "isbn_10": null,
+      "isbn_13": [
+        "9781455562473"
+      ],
+      "covers": null
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2018",
+    "editionURL": "https://openlibrary.org/books/OL26886249M",
+    "publisherSourceURL": null,
+    "record": {
+      "title": "Bluebird, bluebird",
+      "subtitle": "a novel",
+      "publishers": [
+        "Mulholland Books"
+      ],
+      "publish_date": "2017",
+      "isbn_10": [
+        "0316363294"
+      ],
+      "isbn_13": [
+        "9780316363297"
+      ],
+      "covers": [
+        14428466
+      ]
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2019",
+    "editionURL": "https://openlibrary.org/books/OL26753765M",
+    "publisherSourceURL": null,
+    "record": {
+      "title": "Down the River unto the Sea",
+      "subtitle": null,
+      "publishers": [
+        "Mulholland Books"
+      ],
+      "publish_date": "Feb 20, 2018",
+      "isbn_10": [
+        "0316439983"
+      ],
+      "isbn_13": [
+        "9780316439985"
+      ],
+      "covers": [
+        8403050
+      ]
+    }
+  },
+  {
+    "bookID": "edgar-best-novel-2020",
+    "editionURL": "https://openlibrary.org/books/OL34639884M",
+    "publisherSourceURL": null,
+    "record": {
+      "title": "Stranger Diaries",
+      "subtitle": null,
+      "publishers": [
+        "Quercus"
+      ],
+      "publish_date": "2018",
+      "isbn_10": null,
+      "isbn_13": [
+        "9781786487391"
+      ],
+      "covers": [
+        15685693
+      ]
+    }
+  }
+]

@@ -34,7 +34,7 @@ Bibliographic field names match the app's Book model:
 | `sourceURL` | a BookSource entry |
 | shelf `language` | `language` on each newly imported Book |
 
-Contributor roles are `author`, `translator`, `editor`, `supervisor`, `illustrator`, and `other`. Omit unknown optional values. Do not copy information from a different edition or invent a publisher, subtitle, description, date, ISBN, or image. ISBNs must pass check-digit validation and must agree when both forms are provided. Missing images use the app's placeholder.
+Contributor roles are `author`, `translator`, `editor`, `supervisor`, `illustrator`, and `other`. Use `subtitle: null` when a subtitle is not established; other unknown optional values may be omitted. Do not copy information from a different edition or invent a publisher, subtitle, description, date, ISBN, or image. ISBNs must pass check-digit validation and must agree when both forms are provided. Missing images use the app's placeholder.
 
 There are no `schemaVersion`, `version`, shelf-level `sources`, `categoryPath`, catalog `genres`, `bookCount`, `path`, award-specific fields, or per-book language fields. The schemas define the allowed shape directly. HTTP caching and the app's local cache timestamp handle freshness; stable IDs handle identity. Existing IDs remain unchanged even if their spelling contains a year.
 
@@ -46,4 +46,4 @@ Install `jsonschema`, then run `python scripts/validate.py`. Unknown properties,
 
 Existing imported shelves belong to the user and are not automatically updated. The app can still read previous remote/cache formats through a read-only adapter. New JSON uses only the shape described here.
 
-The example has 21 matching Open Library book-record URLs and 18 inspected cover images. Three covers were omitted because they represented audio or other-language editions. The authoring evidence lives in `sources/verification.json`, outside the app's catalog and shelf payloads. Some Open Library pages may ask for human verification when visited; the book URLs remain the canonical individual record URLs.
+The example includes author contributors, publisher, validated ISBN, and publication date for all 21 English editions. Four records have established subtitles; the other 17 explicitly use null. Dates retain source precision (year, year-month, or full ISO date), never an inferred award date. Cover URLs come from the selected edition record when available. The edition evidence lives in `sources/edition-verification.json`, outside the app payloads; `sources/verification.json` retains the earlier work-level investigation. Some Open Library pages may ask for human verification when visited; the book URLs remain the canonical individual record URLs.
