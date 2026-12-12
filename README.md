@@ -4,11 +4,11 @@ Public HTTPS JSON for the Bucketcha app. The app reads the catalog with URLSessi
 
 ## Catalog
 
-`catalog.json` contains only a `presets` array. Each item has `id`, `title`, `description`, `countries`, `categoryPath`, `genres`, `bookCount`, `path`, and `previewBooks`.
+`catalog.json` contains only a `presets` array. Each item has `id`, `title`, `description`, `countries`, `url`, and `previewBooks`.
 
 `previewBooks` is the first up to nine books, with only `id`, `title`, and optional `coverImageURL`. It lets the app render the same tiled thumbnail as a normal Shelf without downloading every shelf's full JSON. There is no single-cover thumbnail field.
 
-Countries are uppercase ISO 3166-1 alpha-2 codes or `global`. Category paths have arbitrary depth. Genre metadata is independent of categories and physical directories. The app shows all entries and prioritizes the person's selected region.
+Countries are uppercase ISO 3166-1 alpha-2 codes or `global`. The app shows all entries and prioritizes the person's selected region.
 
 ## Shelf
 
@@ -36,11 +36,11 @@ Bibliographic field names match the app's Book model:
 
 Contributor roles are `author`, `translator`, `editor`, `supervisor`, `illustrator`, and `other`. Omit unknown optional values. Do not copy information from a different edition or invent a publisher, subtitle, description, date, ISBN, or image. ISBNs must pass check-digit validation and must agree when both forms are provided. Missing images use the app's placeholder.
 
-There are no `schemaVersion`, `version`, shelf-level `sources`, award-specific fields, or per-book language fields. The schemas define the allowed shape directly. HTTP caching and the app's local cache timestamp handle freshness; stable IDs handle identity. Existing IDs remain unchanged even if their spelling contains a year.
+There are no `schemaVersion`, `version`, shelf-level `sources`, `categoryPath`, catalog `genres`, `bookCount`, `path`, award-specific fields, or per-book language fields. The schemas define the allowed shape directly. HTTP caching and the app's local cache timestamp handle freshness; stable IDs handle identity. Existing IDs remain unchanged even if their spelling contains a year.
 
 ## Publishing and validation
 
-Edit the catalog and shelf in the same change. Keep id/title/bookCount and previewBooks consistent. Resolve `path` relative to the catalog URL and keep it inside this repository's `presets/` directory. Do not infer country, category, or genre from folders.
+Edit the catalog and shelf in the same change. Keep id/title and previewBooks consistent. `url` is the complete HTTPS URL of the shelf JSON in this repository's `presets/` directory; it is distinct from a book's sourceURL. Counts are computed from books after loading, never maintained in the catalog. The app does not fetch every shelf merely to show a count on the initial list.
 
 Install `jsonschema`, then run `python scripts/validate.py`. Unknown properties, invalid paths and URLs, duplicate IDs, inconsistent previews, and invalid ISBNs are rejected. Review the underlying book records before adding bibliographic information or images.
 

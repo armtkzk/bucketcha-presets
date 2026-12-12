@@ -7,17 +7,6 @@
       "countries": [
         "US"
       ],
-      "categoryPath": [
-        "Awards",
-        "Mystery",
-        "Edgar Awards"
-      ],
-      "genres": [
-        "mystery",
-        "crime-fiction"
-      ],
-      "bookCount": 21,
-      "path": "presets/US/awards/mystery/edgar/best-novel-2000-2020.json",
       "previewBooks": [
         {
           "id": "edgar-best-novel-2000",
@@ -63,7 +52,8 @@
           "title": "Down River",
           "coverImageURL": "https://covers.openlibrary.org/b/id/8291141-L.jpg?default=false"
         }
-      ]
+      ],
+      "url": "https://raw.githubusercontent.com/armtkzk/bucketcha-presets/main/presets/US/awards/mystery/edgar/best-novel-2000-2020.json"
     }
   ]
 }

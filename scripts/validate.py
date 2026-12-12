@@ -27,15 +27,18 @@ Draft202012Validator(read(ROOT / 'schemas/catalog.schema.json'), format_checker=
 validator = Draft202012Validator(read(ROOT / 'schemas/shelf.schema.json'), format_checker=FormatChecker())
 entries = catalog['presets']
 unique([e['id'] for e in entries], 'Duplicate preset IDs')
-unique([e['path'] for e in entries], 'Duplicate preset paths')
+unique([e['url'] for e in entries], 'Duplicate preset URLs')
+book_total = 0
 for entry in entries:
-    path = (ROOT / entry['path']).resolve()
+    address = urlsplit(entry['url'])
+    require(address.scheme == 'https' and address.hostname == 'raw.githubusercontent.com' and address.path.startswith('/armtkzk/bucketcha-presets/main/presets/'), 'Unexpected preset URL')
+    path = (ROOT / address.path.removeprefix('/armtkzk/bucketcha-presets/main/')).resolve()
     require(path.is_relative_to((ROOT / 'presets').resolve()), 'Invalid preset path')
     shelf = read(path)
     validator.validate(shelf)
     for key in ('id', 'title'): require(shelf[key] == entry[key], 'Catalog mismatch: ' + key)
     books = shelf['books']
-    require(len(books) == entry['bookCount'], 'Incorrect bookCount')
+    book_total += len(books)
     unique([b['id'] for b in books], 'Duplicate book IDs')
     previews = [{key: book[key] for key in ('id', 'title', 'coverImageURL') if key in book} for book in books[:9]]
     require(entry['previewBooks'] == previews, 'Preview books do not match the first books')
@@ -44,4 +47,4 @@ for entry in entries:
         if 'coverImageURL' in book: https(book['coverImageURL'])
         values = [isbn13(book[key]) for key in ('isbn10', 'isbn13') if key in book]
         require(len(set(values)) <= 1, 'Conflicting ISBNs')
-print(f"Validated {len(entries)} preset(s), {sum(e['bookCount'] for e in entries)} book(s).")
+print(f"Validated {len(entries)} preset(s), {book_total} book(s).")
