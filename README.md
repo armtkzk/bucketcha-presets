@@ -1,27 +1,33 @@
-# Bucketcha! Preset Shelves
+# Bucketcha Preset Shelves — contract v2
 
-Public, read-only preset data for the Bucketcha! app. This is a starter repository, not an app implementation.
+Public HTTPS JSON read with URLSession. No API token is part of the app.
 
-## Contract (v1)
+## Catalog
 
-- Fetch `catalog.json` first. It is the only discovery entry point. Resolve `path` relative to the catalog URL; never infer categories from the directory tree. Only allow paths inside this repository's `presets/` directory.
-- `countries` lists browsing regions (uppercase ISO 3166-1 alpha-2 codes, or `global` for worldwide). The sample uses the award's home country, not author nationality, book language, or edition availability. Show entries matching the selected region or `global`. `categoryPath` is an ordered display hierarchy of arbitrary depth; `genres` are independent, multi-valued tags. Labels are English.
-- `id` is immutable even when a file moves or its title changes. Book IDs are stable within a preset; they are not global work or edition identifiers. `version` increments for data changes; `schemaVersion` changes only for incompatible format changes. Keep the catalog and shelf version in sync. `books` array order is the intended initial shelf order.
-- Do not add an API token to the iOS app. Read public HTTPS JSON, cache the last validated copy, and keep previously imported shelves independent of remote changes. Reject unsupported schema versions, path traversal, unexpected hosts, and invalid data before importing.
-- When importing, create a normal editable Shelf and merge only confidently matching books. Keep existing user notes, tags, cover and ordering intact. Do not use a preset-local book ID as an app UUID. Store the imported preset ID/version locally if duplicate-import prevention is needed.
-- Optional edition data (`isbn13`, `publisher`, `subtitle`, `coverURL`, `sourceURL`) must be verified before adding. Omit unknown fields. No cover images, descriptions, or ISBNs are bundled in this example. `awardYear` is not publication year.
+`catalog.json` is the only discovery endpoint. `schemaVersion` is 2. Each entry contains stable `id`, `title`, `description`, `countries`, `categoryPath`, `genres`, positive `version`, `bookCount`, and a repository-relative `path`. Optional `thumbnailURL` supplies the grid image without fetching book JSON. Images must be verified HTTPS URLs; omit unknown images rather than fabricating a URL.
 
-## Sample
+Countries are uppercase ISO 3166-1 alpha-2 or `global`. Category paths are arbitrary-depth display metadata, independent of genres and physical file locations. The current app shows all entries and prioritizes the selected region. The app does not require people to drill through these classifications.
 
-Edgar Awards, Best Novel winners only, inclusive 2000–2020 (21 books), English work titles. Source: [Mystery Writers of America, All Winners](https://edgarawards.com/all-winners/) (pages 2–5). Other award categories, nominees and translated editions are excluded. Titles, author names and award years are factual bibliographic data; review source/edition rights before adding copyrighted cover images or descriptions. No license for third-party content is asserted.
+## Shelf
 
-## Validate
+A shelf contains `schemaVersion: 2`, stable `id`, positive `version`, `title`, generic attribution `sources`, and an ordered `books` array. Catalog id/version/bookCount must match. Array order is the initial shelf order; no category-specific sorting is performed.
 
-```sh
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install jsonschema
-python scripts/validate.py
-```
+Each book requires:
 
-Add or move a preset by updating `catalog.json` and its JSON file in the same commit, then run validation. Publish only files intended to be public.
+- `id`: immutable within this preset, never an app UUID.
+- `title`: actual book title.
+- `contributors`: names and roles (`author`, `translator`, `editor`, `supervisor`, `illustrator`, `other`).
+- `language`: language of the represented book; independent of browsing country.
+- `sourceURL`: HTTPS link to an individual publisher/bookshop/library book record. Award result pages, search results, homepages and challenge/redirect URLs are not individual book URLs.
+
+Optional bibliographic fields map directly to the app's Book model: `subtitle`, `publisher`, `isbn13`, `isbn10`, `publishedDate`, `pageCount`, `edition`, `format`, `description`, `genres`, and `coverURL`. Omit unknown values. ISBNs must pass check-digit validation and must agree if both forms are supplied. Cover URLs must resolve to a real image; missing-image placeholders are not covers.
+
+`award` and `awardYear` are not supported. Curatorial context belongs in the catalog description, and order belongs in the array. Do not create an award year, ranking, event, or other collection-specific field in book records. Opaque existing IDs remain stable even if their original spelling contains a year.
+
+The schemas reject unknown properties. Before publishing, verify bibliographic identity and URLs against the source, then run `python scripts/validate.py` after installing `jsonschema`. Both JSON endpoints and schemas must change together. Increment `version` when content changes; increment `schemaVersion` only for incompatible format changes.
+
+## Migration
+
+The current app accepts v2 and can still read old v1 remote/cache snapshots. Legacy event metadata is discarded by the adapter and never becomes part of the new model or UI. New authoring and the schemas use v2 only. Existing imported shelves remain independent and are not rewritten, enriched or synchronized by this migration. Delete/re-add only when the user explicitly wants a new copy.
+
+The sample's source URLs come from Open Library records with matching title and author and an English-language representation; its image URLs use cover IDs supplied by those records. These are bibliographic records, not a claim that a particular edition won an award. No ISBN, edition or publication date is inferred from an award year. See `sources/verification.json` for the source records used during migration. Open Library may require human verification when opening some pages.

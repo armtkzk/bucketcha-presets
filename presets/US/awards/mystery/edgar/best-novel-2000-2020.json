@@ -1,21 +1,18 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "us.edgar.best-novel.2000-2020",
-  "version": 1,
+  "version": 2,
   "title": "Edgar Awards: Best Novel (2000–2020)",
   "sources": [
     {
       "name": "Mystery Writers of America – Edgar Awards: All Winners",
       "url": "https://edgarawards.com/all-winners/"
+    },
+    {
+      "name": "Open Library book records",
+      "url": "https://openlibrary.org/"
     }
   ],
-  "award": {
-    "name": "Edgar Awards",
-    "category": "Best Novel",
-    "country": "US",
-    "startYear": 2000,
-    "endYear": 2020
-  },
   "books": [
     {
       "id": "edgar-best-novel-2000",
@@ -27,7 +24,8 @@
         }
       ],
       "language": "en",
-      "awardYear": 2000
+      "sourceURL": "https://openlibrary.org/works/OL17963W",
+      "coverURL": "https://covers.openlibrary.org/b/id/1911051-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2001",
@@ -39,7 +37,8 @@
         }
       ],
       "language": "en",
-      "awardYear": 2001
+      "sourceURL": "https://openlibrary.org/works/OL54794W",
+      "coverURL": "https://covers.openlibrary.org/b/id/691907-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2002",
@@ -51,7 +50,8 @@
         }
       ],
       "language": "en",
-      "awardYear": 2002
+      "sourceURL": "https://openlibrary.org/works/OL40849W",
+      "coverURL": "https://covers.openlibrary.org/b/id/545766-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2003",
@@ -63,7 +63,8 @@
         }
       ],
       "language": "en",
-      "awardYear": 2003
+      "sourceURL": "https://openlibrary.org/works/OL15212001W",
+      "coverURL": "https://covers.openlibrary.org/b/id/6882472-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2004",
@@ -75,7 +76,8 @@
         }
       ],
       "language": "en",
-      "awardYear": 2004
+      "sourceURL": "https://openlibrary.org/works/OL29240914W",
+      "coverURL": "https://covers.openlibrary.org/b/id/13542634-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2005",
@@ -87,7 +89,8 @@
         }
       ],
       "language": "en",
-      "awardYear": 2005
+      "sourceURL": "https://openlibrary.org/works/OL26294011W",
+      "coverURL": "https://covers.openlibrary.org/b/id/13476360-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2006",
@@ -99,7 +102,7 @@
         }
       ],
       "language": "en",
-      "awardYear": 2006
+      "sourceURL": "https://openlibrary.org/works/OL25017076W"
     },
     {
       "id": "edgar-best-novel-2007",
@@ -111,7 +114,8 @@
         }
       ],
       "language": "en",
-      "awardYear": 2007
+      "sourceURL": "https://openlibrary.org/works/OL1969164W",
+      "coverURL": "https://covers.openlibrary.org/b/id/182025-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2008",
@@ -123,7 +127,8 @@
         }
       ],
       "language": "en",
-      "awardYear": 2008
+      "sourceURL": "https://openlibrary.org/works/OL279176W",
+      "coverURL": "https://covers.openlibrary.org/b/id/8291141-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2009",
@@ -135,7 +140,8 @@
         }
       ],
       "language": "en",
-      "awardYear": 2009
+      "sourceURL": "https://openlibrary.org/works/OL21236528W",
+      "coverURL": "https://covers.openlibrary.org/b/id/6300280-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2010",
@@ -147,7 +153,8 @@
         }
       ],
       "language": "en",
-      "awardYear": 2010
+      "sourceURL": "https://openlibrary.org/works/OL11769519W",
+      "coverURL": "https://covers.openlibrary.org/b/id/6375632-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2011",
@@ -159,7 +166,8 @@
         }
       ],
       "language": "en",
-      "awardYear": 2011
+      "sourceURL": "https://openlibrary.org/works/OL12278083W",
+      "coverURL": "https://covers.openlibrary.org/b/id/6714410-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2012",
@@ -171,7 +179,8 @@
         }
       ],
       "language": "en",
-      "awardYear": 2012
+      "sourceURL": "https://openlibrary.org/works/OL15185897W",
+      "coverURL": "https://covers.openlibrary.org/b/id/6442650-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2013",
@@ -183,7 +192,8 @@
         }
       ],
       "language": "en",
-      "awardYear": 2013
+      "sourceURL": "https://openlibrary.org/works/OL20879149W",
+      "coverURL": "https://covers.openlibrary.org/b/id/10202651-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2014",
@@ -195,7 +205,8 @@
         }
       ],
       "language": "en",
-      "awardYear": 2014
+      "sourceURL": "https://openlibrary.org/works/OL17358378W",
+      "coverURL": "https://covers.openlibrary.org/b/id/7436195-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2015",
@@ -207,7 +218,8 @@
         }
       ],
       "language": "en",
-      "awardYear": 2015
+      "sourceURL": "https://openlibrary.org/works/OL16820059W",
+      "coverURL": "https://covers.openlibrary.org/b/id/14653120-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2016",
@@ -219,7 +231,8 @@
         }
       ],
       "language": "en",
-      "awardYear": 2016
+      "sourceURL": "https://openlibrary.org/works/OL17924634W",
+      "coverURL": "https://covers.openlibrary.org/b/id/8251510-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2017",
@@ -231,7 +244,8 @@
         }
       ],
       "language": "en",
-      "awardYear": 2017
+      "sourceURL": "https://openlibrary.org/works/OL17355881W",
+      "coverURL": "https://covers.openlibrary.org/b/id/7433750-L.jpg?default=false"
     },
     {
       "id": "edgar-best-novel-2018",
@@ -243,7 +257,7 @@
         }
       ],
       "language": "en",
-      "awardYear": 2018
+      "sourceURL": "https://openlibrary.org/works/OL19667629W"
     },
     {
       "id": "edgar-best-novel-2019",
@@ -255,7 +269,7 @@
         }
       ],
       "language": "en",
-      "awardYear": 2019
+      "sourceURL": "https://openlibrary.org/works/OL17923607W"
     },
     {
       "id": "edgar-best-novel-2020",
@@ -267,7 +281,8 @@
         }
       ],
       "language": "en",
-      "awardYear": 2020
+      "sourceURL": "https://openlibrary.org/works/OL19860802W",
+      "coverURL": "https://covers.openlibrary.org/b/id/8667231-L.jpg?default=false"
     }
   ]
 }

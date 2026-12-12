@@ -1,10 +1,10 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "presets": [
     {
       "id": "us.edgar.best-novel.2000-2020",
       "title": "Edgar Awards: Best Novel (2000–2020)",
-      "description": "Best Novel winners from 2000 through 2020, ordered by award year.",
+      "description": "Edgar Awards Best Novel winners, 2000–2020.",
       "countries": [
         "US"
       ],
@@ -17,9 +17,10 @@
         "mystery",
         "crime-fiction"
       ],
-      "version": 1,
+      "version": 2,
       "bookCount": 21,
-      "path": "presets/US/awards/mystery/edgar/best-novel-2000-2020.json"
+      "path": "presets/US/awards/mystery/edgar/best-novel-2000-2020.json",
+      "thumbnailURL": "https://covers.openlibrary.org/b/id/1911051-L.jpg?default=false"
     }
   ]
 }

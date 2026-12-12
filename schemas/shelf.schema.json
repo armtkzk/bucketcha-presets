@@ -3,7 +3,7 @@
   "type": "object",
   "properties": {
     "schemaVersion": {
-      "const": 1
+      "const": 2
     },
     "id": {
       "type": "string",
@@ -40,41 +40,6 @@
       "minItems": 1,
       "uniqueItems": true
     },
-    "award": {
-      "type": "object",
-      "properties": {
-        "name": {
-          "type": "string",
-          "minLength": 1
-        },
-        "category": {
-          "type": "string",
-          "minLength": 1
-        },
-        "country": {
-          "type": "string",
-          "pattern": "^(?:[A-Z]{2}|global)$"
-        },
-        "startYear": {
-          "type": "integer",
-          "minimum": 1000,
-          "maximum": 9999
-        },
-        "endYear": {
-          "type": "integer",
-          "minimum": 1000,
-          "maximum": 9999
-        }
-      },
-      "required": [
-        "name",
-        "category",
-        "country",
-        "startYear",
-        "endYear"
-      ],
-      "additionalProperties": false
-    },
     "books": {
       "type": "array",
       "items": {
@@ -98,8 +63,14 @@
                   "minLength": 1
                 },
                 "role": {
-                  "type": "string",
-                  "minLength": 1
+                  "enum": [
+                    "author",
+                    "translator",
+                    "editor",
+                    "supervisor",
+                    "illustrator",
+                    "other"
+                  ]
                 }
               },
               "required": [
@@ -115,11 +86,6 @@
             "type": "string",
             "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$"
           },
-          "awardYear": {
-            "type": "integer",
-            "minimum": 1000,
-            "maximum": 9999
-          },
           "isbn13": {
             "type": "string",
             "pattern": "^[0-9]{13}$"
@@ -134,18 +100,54 @@
           },
           "coverURL": {
             "type": "string",
-            "pattern": "^https://"
+            "pattern": "^https://",
+            "format": "uri"
           },
           "sourceURL": {
             "type": "string",
-            "pattern": "^https://"
+            "pattern": "^https://",
+            "format": "uri"
+          },
+          "isbn10": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[0-9]{9}[0-9X]$"
+          },
+          "publishedDate": {
+            "type": "string",
+            "minLength": 1
+          },
+          "edition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "format": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pageCount": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "genres": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
           }
         },
         "required": [
           "id",
           "title",
           "contributors",
-          "language"
+          "language",
+          "sourceURL"
         ],
         "additionalProperties": false
       },
