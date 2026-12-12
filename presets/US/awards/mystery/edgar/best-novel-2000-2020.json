@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "id": "us.edgar.best-novel.2000-2020",
+  "version": 1,
+  "title": "Edgar Awards: Best Novel (2000–2020)",
+  "sources": [
+    {
+      "name": "Mystery Writers of America – Edgar Awards: All Winners",
+      "url": "https://edgarawards.com/all-winners/"
+    }
+  ],
+  "award": {
+    "name": "Edgar Awards",
+    "category": "Best Novel",
+    "country": "US",
+    "startYear": 2000,
+    "endYear": 2020
+  },
+  "books": [
+    {
+      "id": "edgar-best-novel-2000",
+      "title": "Bones",
+      "contributors": [
+        {
+          "name": "Jan Burke",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2000
+    },
+    {
+      "id": "edgar-best-novel-2001",
+      "title": "The Bottoms",
+      "contributors": [
+        {
+          "name": "Joe R. Lansdale",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2001
+    },
+    {
+      "id": "edgar-best-novel-2002",
+      "title": "Silent Joe",
+      "contributors": [
+        {
+          "name": "T. Jefferson Parker",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2002
+    },
+    {
+      "id": "edgar-best-novel-2003",
+      "title": "Winter and Night",
+      "contributors": [
+        {
+          "name": "S.J. Rozan",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2003
+    },
+    {
+      "id": "edgar-best-novel-2004",
+      "title": "Resurrection Men",
+      "contributors": [
+        {
+          "name": "Ian Rankin",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2004
+    },
+    {
+      "id": "edgar-best-novel-2005",
+      "title": "California Girl",
+      "contributors": [
+        {
+          "name": "T. Jefferson Parker",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2005
+    },
+    {
+      "id": "edgar-best-novel-2006",
+      "title": "Citizen Vince",
+      "contributors": [
+        {
+          "name": "Jess Walter",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2006
+    },
+    {
+      "id": "edgar-best-novel-2007",
+      "title": "The Janissary Tree",
+      "contributors": [
+        {
+          "name": "Jason Goodwin",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2007
+    },
+    {
+      "id": "edgar-best-novel-2008",
+      "title": "Down River",
+      "contributors": [
+        {
+          "name": "John Hart",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2008
+    },
+    {
+      "id": "edgar-best-novel-2009",
+      "title": "Blue Heaven",
+      "contributors": [
+        {
+          "name": "C.J. Box",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2009
+    },
+    {
+      "id": "edgar-best-novel-2010",
+      "title": "The Last Child",
+      "contributors": [
+        {
+          "name": "John Hart",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2010
+    },
+    {
+      "id": "edgar-best-novel-2011",
+      "title": "The Lock Artist",
+      "contributors": [
+        {
+          "name": "Steve Hamilton",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2011
+    },
+    {
+      "id": "edgar-best-novel-2012",
+      "title": "Gone",
+      "contributors": [
+        {
+          "name": "Mo Hayder",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2012
+    },
+    {
+      "id": "edgar-best-novel-2013",
+      "title": "Live by Night",
+      "contributors": [
+        {
+          "name": "Dennis Lehane",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2013
+    },
+    {
+      "id": "edgar-best-novel-2014",
+      "title": "Ordinary Grace",
+      "contributors": [
+        {
+          "name": "William Kent Krueger",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2014
+    },
+    {
+      "id": "edgar-best-novel-2015",
+      "title": "Mr. Mercedes",
+      "contributors": [
+        {
+          "name": "Stephen King",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2015
+    },
+    {
+      "id": "edgar-best-novel-2016",
+      "title": "Let Me Die in His Footsteps",
+      "contributors": [
+        {
+          "name": "Lori Roy",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2016
+    },
+    {
+      "id": "edgar-best-novel-2017",
+      "title": "Before the Fall",
+      "contributors": [
+        {
+          "name": "Noah Hawley",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2017
+    },
+    {
+      "id": "edgar-best-novel-2018",
+      "title": "Bluebird, Bluebird",
+      "contributors": [
+        {
+          "name": "Attica Locke",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2018
+    },
+    {
+      "id": "edgar-best-novel-2019",
+      "title": "Down the River Unto the Sea",
+      "contributors": [
+        {
+          "name": "Walter Mosley",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2019
+    },
+    {
+      "id": "edgar-best-novel-2020",
+      "title": "The Stranger Diaries",
+      "contributors": [
+        {
+          "name": "Elly Griffiths",
+          "role": "author"
+        }
+      ],
+      "language": "en",
+      "awardYear": 2020
+    }
+  ]
+}

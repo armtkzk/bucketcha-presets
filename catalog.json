@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "presets": [
+    {
+      "id": "us.edgar.best-novel.2000-2020",
+      "title": "Edgar Awards: Best Novel (2000–2020)",
+      "description": "Best Novel winners from 2000 through 2020, ordered by award year.",
+      "countries": [
+        "US"
+      ],
+      "categoryPath": [
+        "Awards",
+        "Mystery",
+        "Edgar Awards"
+      ],
+      "genres": [
+        "mystery",
+        "crime-fiction"
+      ],
+      "version": 1,
+      "bookCount": 21,
+      "path": "presets/US/awards/mystery/edgar/best-novel-2000-2020.json"
+    }
+  ]
+}
