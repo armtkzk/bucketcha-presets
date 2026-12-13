@@ -1,0 +1,860 @@
+{
+  "shelfID": "jp.yamamoto-shugoro.1988-2026",
+  "books": [
+    {
+      "id": "yamamoto-shugoro-1988-1",
+      "title": "異人たちとの夏",
+      "isbn13": "9784103606024",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/360602/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1989-1",
+      "title": "TUGUMI つぐみ",
+      "isbn13": "9784120017759",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.chuko.co.jp/product/001775/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1990-1",
+      "title": "エトロフ発緊急電",
+      "isbn13": "9784106027147",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/602714/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1991-1",
+      "title": "ダック・コール",
+      "isbn13": "9784152034649",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1992-1",
+      "title": "砂のクロニクル",
+      "isbn13": "9784620104478",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1993-1",
+      "title": "火車",
+      "isbn13": "9784575231175",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1994-1",
+      "title": "一九三四年冬―乱歩",
+      "isbn13": "9784087740455",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1995-1",
+      "title": "閉鎖病棟",
+      "isbn13": "9784103314073",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/331407/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1996-1",
+      "title": "家族狩り",
+      "isbn13": "9784106027420",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/602742/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1997-1",
+      "title": "奪取",
+      "isbn13": "9784062082822",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000178209",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062082822 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062082822",
+        "pageTitle": "奪取",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000178209",
+        "htmlSHA256": "8bf4b57e50491b6c8fd14b6ef0ba7e534c1aa96a922b8e9ff98f449965a30980",
+        "htmlFetchedAt": "2026-12-13T16:26:00.742523+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000178209/6MpjA55KQCtk4i93GjAJ9QeQKN5cyz9E67k30958.jpg",
+        "coverFetchedAt": "2026-12-13T16:27:30.723362+00:00",
+        "coverSHA256": "65125da530093e092f8644812dc3fafa56e1ca4678d356218c299366c2d58c99",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          160,
+          237
+        ],
+        "coverBytes": 12199,
+        "descriptionCharacters": 198,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-1997-2",
+      "title": "ゴサインタン",
+      "isbn13": "9784575232660",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1998-1",
+      "title": "血と骨",
+      "isbn13": "9784877282103",
+      "sourceURL": "https://www.gentosha.co.jp/book/detail/9784877282103/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784877282103 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784877282103",
+        "pageTitle": "血と骨",
+        "htmlFinalURL": "https://www.gentosha.co.jp/book/detail/9784877282103/",
+        "htmlSHA256": "02924a3c5ad9082221b29e19a10a97ea213d4adc8b630e2db63e939bd0b675bc",
+        "htmlFetchedAt": "2026-12-13T16:20:02.351373+00:00",
+        "coverFinalURL": "https://img.gentosha.co.jp/_cover_/9784877282103.jpg?p=book-sd&v=00",
+        "coverFetchedAt": "2026-12-13T16:23:48.076477+00:00",
+        "coverSHA256": "a041765444341fdab7b39ab0fef4e39a1632d4f5d075a096dd9e73c376a5e43b",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          323,
+          475
+        ],
+        "coverBytes": 25732,
+        "descriptionCharacters": 94,
+        "descriptionSelector": ".p-book-introductionBody > .m-article"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-1999-1",
+      "title": "エイジ",
+      "isbn13": "9784022573520",
+      "sourceURL": "https://publications.asahi.com/product/1328.html",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784022573520 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784022573520",
+        "pageTitle": "エイジ",
+        "htmlFinalURL": "https://publications.asahi.com/product/1328.html",
+        "htmlSHA256": "2ce0d7540f46a7514541ccf99c5367ba976a93c1498eaf8fc11f614f28e12a5b",
+        "htmlFetchedAt": "2026-12-13T16:20:03.079948+00:00",
+        "coverFinalURL": "https://publications.asahi.com/uploads/cover_image_1328_c44ce40b0e.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:10.172479+00:00",
+        "coverSHA256": "0cd30079dc8d3d325ab5d8fb8d49ddda73946e3c52d516fbbab91871c8cf2cb7",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          115,
+          167
+        ],
+        "coverBytes": 9981,
+        "descriptionCharacters": 115,
+        "descriptionSelector": "#doc01"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2000-1",
+      "title": "ぼっけえ、きょうてえ",
+      "isbn13": "9784048731942",
+      "sourceURL": "https://www.kadokawa.co.jp/product/199999873194/",
+      "resolutionNote": "公式候補の抽出・検証に失敗。既存3項目を保持。Missing or ambiguous field: .book-text .hide-text",
+      "status": "failed",
+      "reason": "Missing or ambiguous field: .book-text .hide-text",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2001-1",
+      "title": "五年の梅",
+      "isbn13": "9784104393015",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/439301/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2001-2",
+      "title": "白い薔薇の淵まで",
+      "isbn13": "9784087752816",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2002-1",
+      "title": "パレード",
+      "isbn13": "9784344001558",
+      "sourceURL": "https://www.gentosha.co.jp/book/detail/9784344001558/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784344001558 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784344001558",
+        "pageTitle": "パレード",
+        "htmlFinalURL": "https://www.gentosha.co.jp/book/detail/9784344001558/",
+        "htmlSHA256": "fbf0594e5b1445931a25e5d2f8bc2a9ca97bf4065a08bb6bbe02bdaebb850f80",
+        "htmlFetchedAt": "2026-12-13T16:20:02.485928+00:00",
+        "coverFinalURL": "https://img.gentosha.co.jp/_cover_/9784344001558.jpg?p=book-sd&v=00",
+        "coverFetchedAt": "2026-12-13T16:23:48.203590+00:00",
+        "coverSHA256": "21caab8a5cbacf0b24e79b88e1ae2a693bb59023be2d0554b7e3fd89f9d66b6a",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          320,
+          475
+        ],
+        "coverBytes": 16222,
+        "descriptionCharacters": 186,
+        "descriptionSelector": ".p-book-introductionBody > .m-article"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2002-2",
+      "title": "泳ぐのに、安全でも適切でもありません",
+      "isbn13": "9784834250619",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2003-1",
+      "title": "覘き小平次",
+      "isbn13": "9784120033087",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.chuko.co.jp/product/003308/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2004-1",
+      "title": "邂逅の森",
+      "isbn13": "9784163225708",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163225708",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163225708 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163225708",
+        "pageTitle": "邂逅の森",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163225708",
+        "htmlSHA256": "79447a6a2c1dd793b64cf22ac640a8710d13f93e34f63783f86b9690bfa33a8f",
+        "htmlFetchedAt": "2026-12-13T16:19:55.376833+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/e/b/480/img_ebe49af82ee0f688f702a387957f467e295710.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:07.337496+00:00",
+        "coverSHA256": "5a91c4223f7a91e1977ac594eb41bab8feef9179ccd7b1d3ed9171d67bf5ca13",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          701
+        ],
+        "coverBytes": 118756,
+        "descriptionCharacters": 60,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2005-1",
+      "title": "明日の記憶",
+      "isbn13": "9784334924461",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2005-2",
+      "title": "君たちに明日はない",
+      "isbn13": "9784104750016",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/475001/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2006-1",
+      "title": "安徳天皇漂海記",
+      "isbn13": "9784120037054",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.chuko.co.jp/product/003705/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2007-1",
+      "title": "中庭の出来事",
+      "isbn13": "9784103971078",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/397107/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2007-2",
+      "title": "夜は短し歩けよ乙女",
+      "isbn13": "9784048737449",
+      "sourceURL": "https://www.kadokawa.co.jp/product/200601000288/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784048737449 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784048737449",
+        "pageTitle": "夜は短し歩けよ乙女",
+        "htmlFinalURL": "https://www.kadokawa.co.jp/product/200601000288/",
+        "htmlSHA256": "a2cc7fd2278ca2f18e7bdf6057eaa0f11a9407b9c67a6c4d83d22786bf412a7f",
+        "htmlFetchedAt": "2026-12-13T16:20:02.838350+00:00",
+        "coverFinalURL": "https://cdn.kdkw.jp/cover_1000/200601/200601000288.webp",
+        "coverFetchedAt": "2026-12-13T16:29:42.977410+00:00",
+        "coverSHA256": "4ffba8940d552939bd96ff4c65fcfe08750cbf670b3b1edf68cec8312fc3d064",
+        "coverContentType": "image/webp",
+        "coverDimensions": [
+          180,
+          262
+        ],
+        "coverBytes": 9578,
+        "descriptionCharacters": 93,
+        "descriptionSelector": ".book-text .hide-text"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2008-1",
+      "title": "果断",
+      "isbn13": "9784103002529",
+      "sourceURL": "https://www.shinchosha.co.jp/book/300252/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103002529 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784103002529",
+        "pageTitle": "果断―隠蔽捜査2―",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/300252/",
+        "htmlSHA256": "1ef5fadd9ade00841dc50de3552872c903e37327a2d24e1805c64ffa6070a21b",
+        "htmlFetchedAt": "2026-12-13T16:20:03.519637+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/300252/300252_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:10.304208+00:00",
+        "coverSHA256": "b69d333761f27accfd4b3563c518e35e6c63eee83fc58c6630c2ec589a39b159",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          350,
+          500
+        ],
+        "coverBytes": 99804,
+        "descriptionCharacters": 151,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2008-2",
+      "title": "ゴールデンスランバー",
+      "isbn13": "9784104596034",
+      "sourceURL": "https://www.shinchosha.co.jp/book/459603/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784104596034 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784104596034",
+        "pageTitle": "ゴールデンスランバー",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/459603/",
+        "htmlSHA256": "9ef8025cd1cae5ea7f8647cca6557a38fe87725be1896aa2a37b57b0d6f529f1",
+        "htmlFetchedAt": "2026-12-13T16:20:02.780158+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/459603/459603_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:10.173228+00:00",
+        "coverSHA256": "42ff5483ed3b19cd566d943adf58a2a05634dc40077c7c3f12d7c2c138b3d04b",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          350,
+          500
+        ],
+        "coverBytes": 69165,
+        "descriptionCharacters": 153,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2009-1",
+      "title": "この胸に深々と突き刺さる矢を抜け 上",
+      "isbn13": "9784062152426",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000185020",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062152426 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062152426",
+        "pageTitle": "この胸に深々と突き刺さる矢を抜け　上",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000185020",
+        "htmlSHA256": "edb9934f0649c7f0c2b852ec090ddff37677fd4fe9458169aa489e56d5e2d5ff",
+        "htmlFetchedAt": "2026-12-13T16:20:02.759791+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000185020/2GVBsMmEQUyeGPYTz7rHATgzXQWesGuGDB4RHB8J.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:02.910787+00:00",
+        "coverSHA256": "b09b724461c5f8aab19e5d98bbd9e9cc28259e717876d9a1e51e377b68f1248c",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          500,
+          719
+        ],
+        "coverBytes": 38355,
+        "descriptionCharacters": 239,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2010-1",
+      "title": "後悔と真実の色",
+      "isbn13": "9784344017382",
+      "sourceURL": "https://www.gentosha.co.jp/book/detail/9784344017382/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784344017382 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784344017382",
+        "pageTitle": "後悔と真実の色",
+        "htmlFinalURL": "https://www.gentosha.co.jp/book/detail/9784344017382/",
+        "htmlSHA256": "a2029bf875d579e27d1def8a0ced05d5cde33968276964fcf2c44f1b969bb3ae",
+        "htmlFetchedAt": "2026-12-13T16:20:02.945446+00:00",
+        "coverFinalURL": "https://img.gentosha.co.jp/_cover_/9784344017382.jpg?p=book-sd&v=00",
+        "coverFetchedAt": "2026-12-13T16:23:48.343111+00:00",
+        "coverSHA256": "f352598b31277f28cd7c196618735e1f5f10e4d7f1b224f5fbe1c4f7afb717c8",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          200,
+          293
+        ],
+        "coverBytes": 14147,
+        "descriptionCharacters": 87,
+        "descriptionSelector": ".p-book-introductionBody > .m-article"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2010-2",
+      "title": "光媒の花",
+      "isbn13": "9784087713374",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2011-1",
+      "title": "ふがいない僕は空を見た",
+      "isbn13": "9784103259213",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/325921/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2012-1",
+      "title": "楽園のカンヴァス",
+      "isbn13": "9784103317517",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/331751/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2013-1",
+      "title": "残穢",
+      "isbn13": "9784103970040",
+      "sourceURL": "https://www.shinchosha.co.jp/book/397004/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103970040 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784103970040",
+        "pageTitle": "残穢",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/397004/",
+        "htmlSHA256": "82c8038cd0e8fc02707da2c7badfdf64209b44dac9ebd87eef197778be3303b5",
+        "htmlFetchedAt": "2026-12-13T16:20:03.265408+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/397004/397004_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:10.462990+00:00",
+        "coverSHA256": "d4ff49d7d638b304ed272a4ada47a9c3fd0bf8e63103ddd399bfd044c4ca3d9a",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          339,
+          500
+        ],
+        "coverBytes": 103551,
+        "descriptionCharacters": 147,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2014-1",
+      "title": "満願",
+      "isbn13": "9784103014744",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/301474/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2015-1",
+      "title": "ナイルパーチの女子会",
+      "isbn13": "9784163902296",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163902296",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163902296 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163902296",
+        "pageTitle": "ナイルパーチの女子会",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163902296",
+        "htmlSHA256": "7104cfe5921af7fb75b3c4c10d2436faaa20e4ec72c25e166e0f4400cde6a5e6",
+        "htmlFetchedAt": "2026-12-13T16:20:03.529981+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/8/8/480/img_88c89eb845688b026796c2b9cac8de83803945.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:10.304500+00:00",
+        "coverSHA256": "f6e2188e7a87cb5b12569964aee275571ebbbc773a6c2a5bec997133eb4eb947",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          691
+        ],
+        "coverBytes": 121660,
+        "descriptionCharacters": 411,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2016-1",
+      "title": "ユートピア",
+      "isbn13": "9784087716375",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771637-5",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2017-1",
+      "title": "明るい夜に出かけて",
+      "isbn13": "9784104190041",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/419004/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2018-1",
+      "title": "ゲームの王国 上",
+      "isbn13": "9784152096791",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2019-1",
+      "title": "平場の月",
+      "isbn13": "9784334912567",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2020-1",
+      "title": "ザ・ロイヤルファミリー",
+      "isbn13": "9784103361527",
+      "sourceURL": "https://www.shinchosha.co.jp/book/336152/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103361527 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784103361527",
+        "pageTitle": "ザ・ロイヤルファミリー",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/336152/",
+        "htmlSHA256": "233d0e880d9d05a97482c6dcf70a3d0b79d996419153aa9dfbdfeca7ed287edd",
+        "htmlFetchedAt": "2026-12-13T16:20:03.355805+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/336152/336152_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:10.504104+00:00",
+        "coverSHA256": "abc6db631aa379c3786eea7903f4c6526dda126d9ad3ad3b7a28f72e34648fec",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          415,
+          600
+        ],
+        "coverBytes": 280089,
+        "descriptionCharacters": 156,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2021-1",
+      "title": "テスカトリポカ",
+      "isbn13": "9784041096987",
+      "sourceURL": "https://www.kadokawa.co.jp/product/322003000419/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784041096987 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784041096987",
+        "pageTitle": "テスカトリポカ",
+        "htmlFinalURL": "https://www.kadokawa.co.jp/product/322003000419/",
+        "htmlSHA256": "1d38d29d8a93af3eb55fbfa50504eb7e34bea354b47e20da86927ecf3b234321",
+        "htmlFetchedAt": "2026-12-13T16:31:08.238341+00:00",
+        "coverFinalURL": "https://cdn.kdkw.jp/cover_1000/322003/322003000419.webp",
+        "coverFetchedAt": "2026-12-13T16:31:27.032259+00:00",
+        "coverSHA256": "c7199352899645f8cb611f91a67c76cf5dc7930fd21bb237b1226cbc25e1dd58",
+        "coverContentType": "image/webp",
+        "coverDimensions": [
+          719,
+          1000
+        ],
+        "coverBytes": 213624,
+        "descriptionCharacters": 306,
+        "descriptionSelector": ".book-text .hide-text"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2022-1",
+      "title": "黛家の兄弟",
+      "isbn13": "9784065263815",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000359603",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065263815 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065263815",
+        "pageTitle": "黛家の兄弟",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000359603",
+        "htmlSHA256": "2a5a30fb30524128e39b0a7a9c2844433f9b70a96a49a968e94f05e28d9dbcd7",
+        "htmlFetchedAt": "2026-12-13T16:20:03.378908+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000359603/0xfFzYzqvdKB96Of3yZKy9B5ImyuXje7j4hmnQJF.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:41.131021+00:00",
+        "coverSHA256": "7ef3bf6e69ee92a6ea4e9ece7420be0035a18f66797dfe0a87218df8a30f15d4",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          910
+        ],
+        "coverBytes": 41597,
+        "descriptionCharacters": 417,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2023-1",
+      "title": "木挽町のあだ討ち",
+      "isbn13": "9784103520238",
+      "sourceURL": "https://www.shinchosha.co.jp/book/352023/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103520238 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784103520238",
+        "pageTitle": "木挽町のあだ討ち",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/352023/",
+        "htmlSHA256": "c888359540b71e28098c7cbd10858a63b8699eb04cb0fa4a8765de713cf8e21f",
+        "htmlFetchedAt": "2026-12-13T16:19:58.495020+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/352023/352023_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:08.348208+00:00",
+        "coverSHA256": "9f9de4c37e745cba7787529a56cf51ecc2b36c90c0d8d4535b63c2d80e3d41c0",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          411,
+          600
+        ],
+        "coverBytes": 147328,
+        "descriptionCharacters": 157,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2024-1",
+      "title": "地雷グリコ",
+      "isbn13": "9784041111659",
+      "sourceURL": "https://www.kadokawa.co.jp/product/322011000437/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784041111659 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784041111659",
+        "pageTitle": "地雷グリコ",
+        "htmlFinalURL": "https://www.kadokawa.co.jp/product/322011000437/",
+        "htmlSHA256": "bddf1373a7810657ad724173a4d6d31f2b0a4673feecacefd5c45e391039da8b",
+        "htmlFetchedAt": "2026-12-13T16:31:07.989434+00:00",
+        "coverFinalURL": "https://cdn.kdkw.jp/cover_1000/322011/322011000437.webp",
+        "coverFetchedAt": "2026-12-13T16:31:26.975559+00:00",
+        "coverSHA256": "a4c6cb5132cd7d774fed9238e2f7c666d724926eed3e1d79f19b09a06c8861fb",
+        "coverContentType": "image/webp",
+        "coverDimensions": [
+          697,
+          1000
+        ],
+        "coverBytes": 93432,
+        "descriptionCharacters": 180,
+        "descriptionSelector": ".book-text .hide-text"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2025-1",
+      "title": "女の国会",
+      "isbn13": "9784344042636",
+      "sourceURL": "https://www.gentosha.co.jp/book/detail/9784344042636/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784344042636 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784344042636",
+        "pageTitle": "女の国会",
+        "htmlFinalURL": "https://www.gentosha.co.jp/book/detail/9784344042636/",
+        "htmlSHA256": "ed5534320e3bd9f24c9162d03bda85752dd8b023cf1c9c1bafd0d774acef9ac3",
+        "htmlFetchedAt": "2026-12-13T16:20:03.469798+00:00",
+        "coverFinalURL": "https://img.gentosha.co.jp/_cover_/9784344042636.jpg?p=book-sd&v=00",
+        "coverFetchedAt": "2026-12-13T16:23:48.342538+00:00",
+        "coverSHA256": "3a485f09a3757df1035906d44289d82be1a8305386813337f2d81c2f0509ad50",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          476,
+          699
+        ],
+        "coverBytes": 66795,
+        "descriptionCharacters": 369,
+        "descriptionSelector": ".p-book-introductionBody > .m-article"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2026-1",
+      "title": "見えるか保己一",
+      "isbn13": "9784041160329",
+      "sourceURL": "https://www.kadokawa.co.jp/product/322411000635/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784041160329 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784041160329",
+        "pageTitle": "見えるか保己一",
+        "htmlFinalURL": "https://www.kadokawa.co.jp/product/322411000635/",
+        "htmlSHA256": "6ca60deecc5fc3b90b0bfc71d2c1481a2784f3397f7177c70e2af737f2103716",
+        "htmlFetchedAt": "2026-12-13T16:20:03.489935+00:00",
+        "coverFinalURL": "https://cdn.kdkw.jp/cover_1000/322411/322411000635.webp",
+        "coverFetchedAt": "2026-12-13T16:29:43.247360+00:00",
+        "coverSHA256": "480a9706de02d3385a2fb9605e181d56280fc465ed851393aa43813d2d8c531a",
+        "coverContentType": "image/webp",
+        "coverDimensions": [
+          695,
+          1000
+        ],
+        "coverBytes": 98492,
+        "descriptionCharacters": 209,
+        "descriptionSelector": ".book-text .hide-text"
+      }
+    }
+  ],
+  "counts": {
+    "updated": 19,
+    "source-only": 0,
+    "unresolved": 26,
+    "failed": 1
+  },
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "inputSHA256": "24ef88b2ab37b4beae2e91714da1c3da38bd794c5250ba20dbb2da512e80db02",
+  "manifestSHA256": "6ecd2dd9b1f479e29a47f1710869c49cc112a9e605721540a6177ee1076cec4a",
+  "synopsisRulesSHA256": "8bda83257a362a451ce850b64286e3d7acc1b0c6f9064786512c557317040528",
+  "extractorSHA256": "f8ecb7bb6273111b0b6ae40b9482f38e174f548bd175d0649ab46496f3b7cfb3"
+}
