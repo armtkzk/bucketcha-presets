@@ -1,0 +1,659 @@
+{
+  "shelfID": "jp.nobel-literature.representative-works",
+  "policy": "Preserve editions and all metadata except sourceURL, coverImageURL and bookDescription. URLs reviewed by Codex; extraction uses fixed code.",
+  "books": [
+    {
+      "id": "nobel-literature-1905-1",
+      "isbn13": "9784003277010",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784003277010",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1907-1",
+      "isbn13": "9784102200612",
+      "sourceURL": "https://www.shinchosha.co.jp/book/220061/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102200612 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/220061/"
+    },
+    {
+      "id": "nobel-literature-1909-1",
+      "isbn13": "9784834022735",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784834022735",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1911-1",
+      "isbn13": "9784102013014",
+      "sourceURL": "https://www.shinchosha.co.jp/book/201301/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102013014 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/201301/"
+    },
+    {
+      "id": "nobel-literature-1912-1",
+      "isbn13": "9784003242810",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784003242810",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1913-1",
+      "isbn13": "9784476180275",
+      "sourceURL": "https://daisanbunmei.co.jp/books/book.php?no=18027",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784476180275 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://daisanbunmei.co.jp/books/book.php?no=18027"
+    },
+    {
+      "id": "nobel-literature-1915-1",
+      "isbn13": "9784003255513",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784003255513",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1920-1",
+      "isbn13": null,
+      "sourceURL": null,
+      "note": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。"
+    },
+    {
+      "id": "nobel-literature-1921-1",
+      "isbn13": "9784560072172",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784560072172",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1923-1",
+      "isbn13": null,
+      "sourceURL": null,
+      "note": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。"
+    },
+    {
+      "id": "nobel-literature-1924-1",
+      "isbn13": null,
+      "sourceURL": null,
+      "note": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。"
+    },
+    {
+      "id": "nobel-literature-1925-1",
+      "isbn13": "9784334752811",
+      "sourceURL": "https://www.kotensinyaku.jp/books/book179/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784334752811 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kotensinyaku.jp/books/book179/"
+    },
+    {
+      "id": "nobel-literature-1927-1",
+      "isbn13": "9784003364512",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784003364512",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1928-1",
+      "isbn13": null,
+      "sourceURL": null,
+      "note": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。"
+    },
+    {
+      "id": "nobel-literature-1929-1",
+      "isbn13": "9784003243312",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784003243312",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1930-1",
+      "isbn13": null,
+      "sourceURL": null,
+      "note": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。"
+    },
+    {
+      "id": "nobel-literature-1932-1",
+      "isbn13": "9784336027283",
+      "sourceURL": "https://www.kokusho.co.jp/np/isbn/9784336027283/",
+      "note": "公式候補の抽出・検証に失敗。既存3項目を保持。Publisher has no cover artwork",
+      "attemptedURL": "https://www.kokusho.co.jp/np/isbn/9784336027283/"
+    },
+    {
+      "id": "nobel-literature-1933-1",
+      "isbn13": "9784763192103",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784763192103",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1934-1",
+      "isbn13": null,
+      "sourceURL": null,
+      "note": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。"
+    },
+    {
+      "id": "nobel-literature-1936-1",
+      "isbn13": null,
+      "sourceURL": null,
+      "note": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。"
+    },
+    {
+      "id": "nobel-literature-1937-1",
+      "isbn13": null,
+      "sourceURL": null,
+      "note": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。"
+    },
+    {
+      "id": "nobel-literature-1938-1",
+      "isbn13": "9784102099018",
+      "sourceURL": "https://www.shinchosha.co.jp/book/209901/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102099018 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。 主書名の副題・読み仮名・巻数表記差を確認し、元の書名は維持。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/209901/",
+      "reviewedPageTitle": "大地〔一〕"
+    },
+    {
+      "id": "nobel-literature-1946-1",
+      "isbn13": "9784102001035",
+      "sourceURL": "https://www.shinchosha.co.jp/book/200103",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102001035 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/200103"
+    },
+    {
+      "id": "nobel-literature-1947-1",
+      "isbn13": "9784102045039",
+      "sourceURL": "https://www.shinchosha.co.jp/book/204503/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102045039 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/204503/"
+    },
+    {
+      "id": "nobel-literature-1948-1",
+      "isbn13": "9784003225820",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784003225820",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1949-1",
+      "isbn13": "9784003232347",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784003232347",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1950-1",
+      "isbn13": "9784003364932",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784003364932",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1951-1",
+      "isbn13": "9784003275719",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784003275719",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1952-1",
+      "isbn13": "9784061975699",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000168374",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784061975699 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。 主書名の副題・読み仮名・巻数表記差を確認し、元の書名は維持。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000168374",
+      "reviewedPageTitle": "テレ－ズ・デスケルウ"
+    },
+    {
+      "id": "nobel-literature-1953-1",
+      "isbn13": "9784309462134",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309462134/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309462134 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309462134/"
+    },
+    {
+      "id": "nobel-literature-1954-1",
+      "isbn13": "9784102100189",
+      "sourceURL": "https://www.shinchosha.co.jp/book/210018/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102100189 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/210018/"
+    },
+    {
+      "id": "nobel-literature-1955-1",
+      "isbn13": null,
+      "sourceURL": null,
+      "note": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。"
+    },
+    {
+      "id": "nobel-literature-1957-1",
+      "isbn13": "9784102114018",
+      "sourceURL": "https://www.shinchosha.co.jp/book/211401/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102114018 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/211401/"
+    },
+    {
+      "id": "nobel-literature-1958-1",
+      "isbn13": "9784102284018",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/228401/",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/228401/"
+    },
+    {
+      "id": "nobel-literature-1961-1",
+      "isbn13": "9784770402202",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784770402202",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1962-1",
+      "isbn13": "9784102101094",
+      "sourceURL": "https://www.shinchosha.co.jp/book/210109/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102101094 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/210109/"
+    },
+    {
+      "id": "nobel-literature-1964-1",
+      "isbn13": "9784409130315",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784409130315",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1965-1",
+      "isbn13": "9784003263310",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784003263310",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1967-1",
+      "isbn13": null,
+      "sourceURL": null,
+      "note": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。"
+    },
+    {
+      "id": "nobel-literature-1968-1",
+      "isbn13": "9784101002446",
+      "sourceURL": "https://www.shinchosha.co.jp/book/100244/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784101002446 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/100244/"
+    },
+    {
+      "id": "nobel-literature-1969-1",
+      "isbn13": "9784560071830",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784560071830",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1970-1",
+      "isbn13": "9784102132012",
+      "sourceURL": "https://www.shinchosha.co.jp/book/213201/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102132012 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/213201/"
+    },
+    {
+      "id": "nobel-literature-1971-1",
+      "isbn13": "9784893911162",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784893911162",
+      "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784893911162"
+    },
+    {
+      "id": "nobel-literature-1972-1",
+      "isbn13": null,
+      "sourceURL": null,
+      "note": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。"
+    },
+    {
+      "id": "nobel-literature-1973-1",
+      "isbn13": "9784377211252",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784377211252",
+      "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784377211252"
+    },
+    {
+      "id": "nobel-literature-1974-1",
+      "isbn13": "9784783727651",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。Command '['curl', '--silent', '--show-error', '--location', '--proto', '=https', '--proto-redir', '=https', '--max-time', '30', '--output', '/var/folders/ft/r3gmg79s56v7_bmq2tqjt2j40000gn/T/tmppm8avc9l/body', '--write-out', '%{json}', 'https://www.shichosha.co.jp/newrelease/item_1168.html']' returned non-zero exit status 60.",
+      "attemptedURL": "https://www.shichosha.co.jp/newrelease/item_1168.html"
+    },
+    {
+      "id": "nobel-literature-1976-1",
+      "isbn13": null,
+      "sourceURL": null,
+      "note": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。"
+    },
+    {
+      "id": "nobel-literature-1978-1",
+      "isbn13": "9784907758011",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784907758011",
+      "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784907758011"
+    },
+    {
+      "id": "nobel-literature-1980-1",
+      "isbn13": "9784764103665",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784764103665",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1981-1",
+      "isbn13": "9784588120169",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 429: https://www.h-up.com/products/isbn978-4-588-12016-9",
+      "attemptedURL": "https://www.h-up.com/products/isbn978-4-588-12016-9"
+    },
+    {
+      "id": "nobel-literature-1982-1",
+      "isbn13": "9784105090111",
+      "sourceURL": "https://www.shinchosha.co.jp/book/509011/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784105090111 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/509011/"
+    },
+    {
+      "id": "nobel-literature-1983-1",
+      "isbn13": "9784151200908",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000310090/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784151200908 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000310090/"
+    },
+    {
+      "id": "nobel-literature-1985-1",
+      "isbn13": "9784560042663",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784560042663",
+      "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784560042663"
+    },
+    {
+      "id": "nobel-literature-1988-1",
+      "isbn13": "9784336053770",
+      "sourceURL": "https://www.kokusho.co.jp/np/isbn/9784336053770/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784336053770 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kokusho.co.jp/np/isbn/9784336053770/"
+    },
+    {
+      "id": "nobel-literature-1989-1",
+      "isbn13": "9784062044349",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.kodansha.co.jp/search?keywords=9784062044349",
+      "researchResult": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062044349",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784062044349",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1990-1",
+      "isbn13": "9784588001147",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 429: https://www.h-up.com/products/isbn978-4-588-00114-7",
+      "attemptedURL": "https://www.h-up.com/products/isbn978-4-588-00114-7"
+    },
+    {
+      "id": "nobel-literature-1991-1",
+      "isbn13": "9784622046004",
+      "sourceURL": "https://www.msz.co.jp/book/detail/04600/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784622046004 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.msz.co.jp/book/detail/04600/"
+    },
+    {
+      "id": "nobel-literature-1993-1",
+      "isbn13": "9784087603491",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-760349-0",
+      "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-760349-0"
+    },
+    {
+      "id": "nobel-literature-1994-1",
+      "isbn13": "9784101126104",
+      "sourceURL": "https://www.shinchosha.co.jp/book/112610/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784101126104 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/112610/"
+    },
+    {
+      "id": "nobel-literature-1996-1",
+      "isbn13": "9784915841514",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784915841514",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-1998-1",
+      "isbn13": "9784309467115",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309467115/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309467115 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309467115/"
+    },
+    {
+      "id": "nobel-literature-1999-1",
+      "isbn13": "9784309709642",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309709642/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309709642 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309709642/"
+    },
+    {
+      "id": "nobel-literature-2000-1",
+      "isbn13": "9784087734003",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784087734003",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-2001-1",
+      "isbn13": "9784794216632",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784794216632",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-2002-1",
+      "isbn13": "9784336045201",
+      "sourceURL": "https://www.kokusho.co.jp/np/isbn/9784336045201/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784336045201 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kokusho.co.jp/np/isbn/9784336045201/"
+    },
+    {
+      "id": "nobel-literature-2003-1",
+      "isbn13": "9784152083159",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152083159",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152083159",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-2004-1",
+      "isbn13": "9784886296351",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784886296351",
+      "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784886296351"
+    },
+    {
+      "id": "nobel-literature-2005-1",
+      "isbn13": "9784105180027",
+      "sourceURL": "https://www.shinchosha.co.jp/book/518002/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784105180027 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/518002/"
+    },
+    {
+      "id": "nobel-literature-2006-1",
+      "isbn13": "9784894344099",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784894344099",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-2007-1",
+      "isbn13": "9784990396909",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784990396909",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-2008-1",
+      "isbn13": "9784309200248",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309200248/",
+      "note": "公式候補の抽出・検証に失敗。既存3項目を保持。Publisher has no cover artwork",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309200248/"
+    },
+    {
+      "id": "nobel-literature-2009-1",
+      "isbn13": "9784384043501",
+      "sourceURL": "https://www.sanshusha.co.jp/np/isbn/9784384043501/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784384043501 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.sanshusha.co.jp/np/isbn/9784384043501/"
+    },
+    {
+      "id": "nobel-literature-2010-1",
+      "isbn13": "9784003279618",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784003279618",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-2011-1",
+      "isbn13": "9784783728931",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。Command '['curl', '--silent', '--show-error', '--location', '--proto', '=https', '--proto-redir', '=https', '--max-time', '30', '--output', '/var/folders/ft/r3gmg79s56v7_bmq2tqjt2j40000gn/T/tmpq14ol3tc/body', '--write-out', '%{json}', 'https://www.shichosha.co.jp/newrelease/item_582.html']' returned non-zero exit status 60.",
+      "attemptedURL": "https://www.shichosha.co.jp/newrelease/item_582.html"
+    },
+    {
+      "id": "nobel-literature-2012-1",
+      "isbn13": "9784003204719",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784003204719",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-2013-1",
+      "isbn13": "9784105901066",
+      "sourceURL": "https://www.shinchosha.co.jp/book/590106/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784105901066 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/590106/"
+    },
+    {
+      "id": "nobel-literature-2014-1",
+      "isbn13": "9784560027257",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784560027257",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-2015-1",
+      "isbn13": "9784006032951",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784006032951",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-2016-1",
+      "isbn13": "9784797330700",
+      "sourceURL": null,
+      "note": "公式候補の抽出・検証に失敗。既存3項目を保持。Invalid ISBN-13",
+      "attemptedURL": "https://www.sbcr.jp/product/4797330708/"
+    },
+    {
+      "id": "nobel-literature-2017-1",
+      "isbn13": "9784151200038",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000310003/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784151200038 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000310003/"
+    },
+    {
+      "id": "nobel-literature-2018-1",
+      "isbn13": "9784560090329",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784560090329",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-2019-1",
+      "isbn13": "9784384050004",
+      "sourceURL": "https://www.sanshusha.co.jp/np/isbn/9784384050004/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784384050004 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.sanshusha.co.jp/np/isbn/9784384050004/"
+    },
+    {
+      "id": "nobel-literature-2020-1",
+      "isbn13": "9784046053664",
+      "sourceURL": "https://www.kadokawa.co.jp/product/322104000621/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784046053664 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kadokawa.co.jp/product/322104000621/"
+    },
+    {
+      "id": "nobel-literature-2021-1",
+      "isbn13": "9784560094624",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784560094624",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-2022-1",
+      "isbn13": "9784151200205",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000310020/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784151200205 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000310020/"
+    },
+    {
+      "id": "nobel-literature-2023-1",
+      "isbn13": "9784336076441",
+      "sourceURL": "https://www.kokusho.co.jp/np/isbn/9784336076441/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784336076441 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kokusho.co.jp/np/isbn/9784336076441/"
+    },
+    {
+      "id": "nobel-literature-2024-1",
+      "isbn13": "9784904855409",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784904855409",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "nobel-literature-2025-1",
+      "isbn13": "9784151201189",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000310118/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784151201189 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000310118/"
+    },
+    {
+      "id": "nobel-literature-2026-1",
+      "isbn13": "9784863855397",
+      "sourceURL": "https://www.kankanbou.com/books/kaigai/0539",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784863855397 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kankanbou.com/books/kaigai/0539"
+    }
+  ]
+}

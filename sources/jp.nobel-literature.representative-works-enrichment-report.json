@@ -1,0 +1,1553 @@
+{
+  "shelfID": "jp.nobel-literature.representative-works",
+  "books": [
+    {
+      "id": "nobel-literature-1905-1",
+      "title": "クォ・ヴァディス 上",
+      "isbn13": "9784003277010",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1907-1",
+      "title": "ジャングル・ブック",
+      "isbn13": "9784102200612",
+      "sourceURL": "https://www.shinchosha.co.jp/book/220061/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102200612 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784102200612",
+        "pageTitle": "ジャングル・ブック",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/220061/",
+        "htmlSHA256": "ad70f3ccbe6f5d49cb9275979f7379be03f12550d1b283cc4fc8d8fd718a5db0",
+        "htmlFetchedAt": "2026-12-13T16:19:49.807626+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/220061/220061_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.083945+00:00",
+        "coverSHA256": "fee2fdf0a1153103f9ebc70d2d169e1381e231732dcd7cea69357a9b32433073",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          316,
+          450
+        ],
+        "coverBytes": 164675,
+        "descriptionCharacters": 178,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "nobel-literature-1909-1",
+      "title": "ニルスのふしぎな旅 上",
+      "isbn13": "9784834022735",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1911-1",
+      "title": "青い鳥",
+      "isbn13": "9784102013014",
+      "sourceURL": "https://www.shinchosha.co.jp/book/201301/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102013014 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784102013014",
+        "pageTitle": "青い鳥",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/201301/",
+        "htmlSHA256": "57046c4b1c83c7b370e64e4dc2131bbb3a964c282b6e939a636cec3a1eac8693",
+        "htmlFetchedAt": "2026-12-13T16:19:49.977852+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/201301/201301_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.831638+00:00",
+        "coverSHA256": "0564d1c698e7f3f06564fa2ae9474e3acc44ff872dd5b74dfd4acf9f2bb661e1",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          422,
+          600
+        ],
+        "coverBytes": 215002,
+        "descriptionCharacters": 181,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "nobel-literature-1912-1",
+      "title": "織工",
+      "isbn13": "9784003242810",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1913-1",
+      "title": "ギタンジャリ",
+      "isbn13": "9784476180275",
+      "sourceURL": "https://daisanbunmei.co.jp/books/book.php?no=18027",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784476180275 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784476180275",
+        "pageTitle": "ギタンジャリ",
+        "htmlFinalURL": "https://daisanbunmei.co.jp/books/book.php?no=18027",
+        "htmlSHA256": "ffd7c2490a58db60b715813275c3b5108edd10a0767c0bccedb6da51371fb87f",
+        "htmlFetchedAt": "2026-12-13T16:19:50.944055+00:00",
+        "coverFinalURL": "https://daisanbunmei.co.jp/book_img_l/18027.jpg",
+        "coverFetchedAt": "2026-12-13T16:27:15.775227+00:00",
+        "coverSHA256": "a00287480d4ea3ecac5740ab0388aacefcf6a61b91566b4da75fc0080fa88795",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          460,
+          735
+        ],
+        "coverBytes": 128309,
+        "descriptionCharacters": 142,
+        "descriptionSelector": ".elementor-element-4d91a13 .elementor-widget-container"
+      }
+    },
+    {
+      "id": "nobel-literature-1915-1",
+      "title": "ジャン・クリストフ 1",
+      "isbn13": "9784003255513",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1920-1",
+      "title": "飢え",
+      "isbn13": null,
+      "sourceURL": null,
+      "resolutionNote": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1921-1",
+      "title": "ペンギンの島",
+      "isbn13": "9784560072172",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1923-1",
+      "title": "イェイツ詩集",
+      "isbn13": null,
+      "sourceURL": null,
+      "resolutionNote": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1924-1",
+      "title": "農民 1",
+      "isbn13": null,
+      "sourceURL": null,
+      "resolutionNote": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1925-1",
+      "title": "ピグマリオン",
+      "isbn13": "9784334752811",
+      "sourceURL": "https://www.kotensinyaku.jp/books/book179/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784334752811 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784334752811",
+        "pageTitle": "ピグマリオン",
+        "htmlFinalURL": "https://www.kotensinyaku.jp/books/book179/",
+        "htmlSHA256": "613a1ac3e0f223c0f90c30e41ab2c94596cba6a94fd85b4453d444919eb4b659",
+        "htmlFetchedAt": "2026-12-13T16:19:49.916847+00:00",
+        "coverFinalURL": "https://data.kotensinyaku.jp/wp/uploads/20251215183252/cover179.png",
+        "coverFetchedAt": "2026-12-13T16:27:15.993457+00:00",
+        "coverSHA256": "d8be01619e8534689fa81329bb02c6bfebe068067badcbbe45895bda91414e96",
+        "coverContentType": "image/png",
+        "coverDimensions": [
+          200,
+          289
+        ],
+        "coverBytes": 33553,
+        "descriptionCharacters": 281,
+        "descriptionSelector": ".content02"
+      }
+    },
+    {
+      "id": "nobel-literature-1927-1",
+      "title": "創造的進化",
+      "isbn13": "9784003364512",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1928-1",
+      "title": "イプセン・ウンセット",
+      "isbn13": null,
+      "sourceURL": null,
+      "resolutionNote": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1929-1",
+      "title": "ブッデンブローク家の人びと 上",
+      "isbn13": "9784003243312",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1930-1",
+      "title": "ノーベル賞文学全集 5",
+      "isbn13": null,
+      "sourceURL": null,
+      "resolutionNote": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1932-1",
+      "title": "財産家",
+      "isbn13": "9784336027283",
+      "sourceURL": "https://www.kokusho.co.jp/np/isbn/9784336027283/",
+      "resolutionNote": "公式候補の抽出・検証に失敗。既存3項目を保持。Publisher has no cover artwork",
+      "status": "failed",
+      "reason": "Publisher has no cover artwork",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1933-1",
+      "title": "暗い並木道",
+      "isbn13": "9784763192103",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1934-1",
+      "title": "ピランデルロ名作集",
+      "isbn13": null,
+      "sourceURL": null,
+      "resolutionNote": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1936-1",
+      "title": "夜への長い旅路",
+      "isbn13": null,
+      "sourceURL": null,
+      "resolutionNote": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1937-1",
+      "title": "チボー家の人々 1",
+      "isbn13": null,
+      "sourceURL": null,
+      "resolutionNote": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1938-1",
+      "title": "大地 1",
+      "isbn13": "9784102099018",
+      "sourceURL": "https://www.shinchosha.co.jp/book/209901/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102099018 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。 主書名の副題・読み仮名・巻数表記差を確認し、元の書名は維持。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784102099018",
+        "pageTitle": "大地〔一〕",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/209901/",
+        "htmlSHA256": "7a9cbaa6c8e4c2779c5c03263be2bb6c4ebd47f7e1a52686b8fa96e617e5d086",
+        "htmlFetchedAt": "2026-12-13T16:19:50.098209+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/209901/209901_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:27:48.168129+00:00",
+        "coverSHA256": "b3045b564a75c771321dc7b38b15725921642b2ed17529331476938fd875e7ed",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          422,
+          600
+        ],
+        "coverBytes": 261139,
+        "descriptionCharacters": 201,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "nobel-literature-1946-1",
+      "title": "車輪の下",
+      "isbn13": "9784102001035",
+      "sourceURL": "https://www.shinchosha.co.jp/book/200103",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102001035 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784102001035",
+        "pageTitle": "車輪の下",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/200103",
+        "htmlSHA256": "81a90bca8fa8330aae09ea74963dd08ccff7ce646b4af8588a2819f8ccd5a0c3",
+        "htmlFetchedAt": "2026-12-13T16:19:50.294261+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/200103/200103_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.156382+00:00",
+        "coverSHA256": "6088ea53f2566711bbd9f62c3b07701933e3ad32fe51c6787d2d2dfc2e8f4a36",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          423,
+          600
+        ],
+        "coverBytes": 107420,
+        "descriptionCharacters": 176,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "nobel-literature-1947-1",
+      "title": "狭き門",
+      "isbn13": "9784102045039",
+      "sourceURL": "https://www.shinchosha.co.jp/book/204503/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102045039 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784102045039",
+        "pageTitle": "狭き門",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/204503/",
+        "htmlSHA256": "dd55503a50a8c91d4802a57b2140adfff549df8c7536f9b3bdf83bb881139193",
+        "htmlFetchedAt": "2026-12-13T16:19:50.406069+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/204503/204503_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:04.960417+00:00",
+        "coverSHA256": "daadca6fdddab2202f8029c77404099cfada809339ebfc3e6db610023b64a0dc",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          422,
+          600
+        ],
+        "coverBytes": 109894,
+        "descriptionCharacters": 176,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "nobel-literature-1948-1",
+      "title": "荒地",
+      "isbn13": "9784003225820",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1949-1",
+      "title": "響きと怒り 上",
+      "isbn13": "9784003232347",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1950-1",
+      "title": "幸福論",
+      "isbn13": "9784003364932",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1951-1",
+      "title": "バラバ",
+      "isbn13": "9784003275719",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1952-1",
+      "title": "テレーズ・デスケルウ",
+      "isbn13": "9784061975699",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000168374",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784061975699 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。 主書名の副題・読み仮名・巻数表記差を確認し、元の書名は維持。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784061975699",
+        "pageTitle": "テレ－ズ・デスケルウ",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000168374",
+        "htmlSHA256": "55e3c4c20eee677edc5617d9b22dc65806868f9bf6d2aee97bbb1ba33c7c6005",
+        "htmlFetchedAt": "2026-12-13T16:19:51.175502+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000168374/ArC7jbXbZbneMwhMPifxyyKexcSjVjntpBTWg1FH.jpg",
+        "coverFetchedAt": "2026-12-13T16:27:48.134898+00:00",
+        "coverSHA256": "62e453b29e9b4bc6cbb2fe7cef97be80962724de479ede3abd0ff2bb16655577",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          160,
+          231
+        ],
+        "coverBytes": 5834,
+        "descriptionCharacters": 173,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "nobel-literature-1953-1",
+      "title": "第二次世界大戦 1",
+      "isbn13": "9784309462134",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309462134/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309462134 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784309462134",
+        "pageTitle": "第二次世界大戦　１",
+        "htmlFinalURL": "https://www.kawade.co.jp/np/isbn/9784309462134/",
+        "htmlSHA256": "4b61ec5d276e6ab9834f9487c99d3e67642e7690934bf5aaf3fa5cdc7544f3bb",
+        "htmlFetchedAt": "2026-12-13T16:19:50.215702+00:00",
+        "coverFinalURL": "https://www.kawade.co.jp/img/cover_l/9784309462134.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:04.922479+00:00",
+        "coverSHA256": "d7711763d9922a34b890dbf01eeb34b747cdb90cc53382f0cee65dfafe2fec08",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          308
+        ],
+        "coverBytes": 82990,
+        "descriptionCharacters": 94,
+        "descriptionSelector": "#bookcnt"
+      }
+    },
+    {
+      "id": "nobel-literature-1954-1",
+      "title": "老人と海",
+      "isbn13": "9784102100189",
+      "sourceURL": "https://www.shinchosha.co.jp/book/210018/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102100189 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784102100189",
+        "pageTitle": "老人と海",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/210018/",
+        "htmlSHA256": "0aa7fe498a90b9353f82c7cb078099e4f2282fc65e06e1ccd9fe0712fcbc8dec",
+        "htmlFetchedAt": "2026-12-13T16:19:50.697661+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/210018/210018_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.196849+00:00",
+        "coverSHA256": "88e4222982ccbf77ba8877fdbddcd2ab5c60fbb93f1c1ecbc5958d5c66064c69",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          422,
+          600
+        ],
+        "coverBytes": 423166,
+        "descriptionCharacters": 181,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "nobel-literature-1955-1",
+      "title": "独立の民",
+      "isbn13": null,
+      "sourceURL": null,
+      "resolutionNote": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1957-1",
+      "title": "異邦人",
+      "isbn13": "9784102114018",
+      "sourceURL": "https://www.shinchosha.co.jp/book/211401/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102114018 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784102114018",
+        "pageTitle": "異邦人",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/211401/",
+        "htmlSHA256": "c2c599c1d5b50cd9cc9a053c1258f828c626ac24c5667630340ebfa9032ed30b",
+        "htmlFetchedAt": "2026-12-13T16:19:50.650189+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/211401/211401_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.122771+00:00",
+        "coverSHA256": "750f2d8e3a1a8649f9a46a28bddc05c25b41063c9d1e97d491b80974e5404eba",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          422,
+          600
+        ],
+        "coverBytes": 217260,
+        "descriptionCharacters": 178,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "nobel-literature-1958-1",
+      "title": "ドクトル・ジバゴ 上",
+      "isbn13": "9784102284018",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/228401/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1961-1",
+      "title": "ドリナの橋",
+      "isbn13": "9784770402202",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1962-1",
+      "title": "怒りの葡萄 上",
+      "isbn13": "9784102101094",
+      "sourceURL": "https://www.shinchosha.co.jp/book/210109/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102101094 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784102101094",
+        "pageTitle": "怒りの葡萄〔上〕",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/210109/",
+        "htmlSHA256": "c08ec685dd50b57fcb377ca07bf9c5eba42474d195a1620db94f8a5e9a373d08",
+        "htmlFetchedAt": "2026-12-13T16:19:50.852439+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/210109/210109_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.122177+00:00",
+        "coverSHA256": "86bcbd58e0a0c67bbc4637d69c2e149d55b0fce3f01d6071c7a42bc76b00adb2",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          351,
+          500
+        ],
+        "coverBytes": 78151,
+        "descriptionCharacters": 178,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "nobel-literature-1964-1",
+      "title": "嘔吐",
+      "isbn13": "9784409130315",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1965-1",
+      "title": "静かなドン 1",
+      "isbn13": "9784003263310",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1967-1",
+      "title": "大統領閣下・グアテマラ伝説集",
+      "isbn13": null,
+      "sourceURL": null,
+      "resolutionNote": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1968-1",
+      "title": "雪国",
+      "isbn13": "9784101002446",
+      "sourceURL": "https://www.shinchosha.co.jp/book/100244/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784101002446 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784101002446",
+        "pageTitle": "雪国",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/100244/",
+        "htmlSHA256": "f1189cb5551839d67611daacf8a2028f85ab7ef5ef356f84d28f3f5a64f5e430",
+        "htmlFetchedAt": "2026-12-13T16:19:50.736078+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/100244/100244_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.489047+00:00",
+        "coverSHA256": "83ebe3308fe6c8de3c8bd4ce54c73ec0a403d434d53b7e0df3c2cb60fc29116a",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          422,
+          600
+        ],
+        "coverBytes": 287886,
+        "descriptionCharacters": 181,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "nobel-literature-1969-1",
+      "title": "ゴドーを待ちながら",
+      "isbn13": "9784560071830",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1970-1",
+      "title": "イワン・デニーソヴィチの一日",
+      "isbn13": "9784102132012",
+      "sourceURL": "https://www.shinchosha.co.jp/book/213201/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102132012 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784102132012",
+        "pageTitle": "イワン・デニーソヴィチの一日",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/213201/",
+        "htmlSHA256": "4f3c4f1a0a188719d508e635397c33b625138f92541c5cacf15b31fcdabcf438",
+        "htmlFetchedAt": "2026-12-13T16:19:50.816279+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/213201/213201_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.727268+00:00",
+        "coverSHA256": "e15053a0897b1dc4c6b7e23da2c580c32796e738ee5b3188a8fe7b19627f5cb7",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          422,
+          600
+        ],
+        "coverBytes": 136686,
+        "descriptionCharacters": 186,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "nobel-literature-1971-1",
+      "title": "二〇の愛の詩と一つの絶望の歌",
+      "isbn13": "9784893911162",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1972-1",
+      "title": "カタリーナの失われた名誉",
+      "isbn13": null,
+      "sourceURL": null,
+      "resolutionNote": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1973-1",
+      "title": "ヴォス 上",
+      "isbn13": "9784377211252",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1974-1",
+      "title": "アニアーラ",
+      "isbn13": "9784783727651",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。Command '['curl', '--silent', '--show-error', '--location', '--proto', '=https', '--proto-redir', '=https', '--max-time', '30', '--output', '/var/folders/ft/r3gmg79s56v7_bmq2tqjt2j40000gn/T/tmppm8avc9l/body', '--write-out', '%{json}', 'https://www.shichosha.co.jp/newrelease/item_1168.html']' returned non-zero exit status 60.",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1976-1",
+      "title": "ハーツォグ 上",
+      "isbn13": null,
+      "sourceURL": null,
+      "resolutionNote": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1978-1",
+      "title": "ルブリンの魔術師",
+      "isbn13": "9784907758011",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1980-1",
+      "title": "囚われの魂",
+      "isbn13": "9784764103665",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1981-1",
+      "title": "眩暈",
+      "isbn13": "9784588120169",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 429: https://www.h-up.com/products/isbn978-4-588-12016-9",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1982-1",
+      "title": "百年の孤独",
+      "isbn13": "9784105090111",
+      "sourceURL": "https://www.shinchosha.co.jp/book/509011/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784105090111 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784105090111",
+        "pageTitle": "百年の孤独",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/509011/",
+        "htmlSHA256": "bbc73794e493a947c76cd4436aa5c9b3cf38354fd34266d0f391a4abf45ceb8a",
+        "htmlFetchedAt": "2026-12-13T16:19:50.862026+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/509011/509011_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.599550+00:00",
+        "coverSHA256": "64da2e721227790c01a1536821352e558e4cca12ab822ea78678b6946142c439",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          351,
+          500
+        ],
+        "coverBytes": 62767,
+        "descriptionCharacters": 157,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "nobel-literature-1983-1",
+      "title": "蠅の王〔新訳版〕",
+      "isbn13": "9784151200908",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000310090/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784151200908 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784151200908",
+        "pageTitle": "蠅の王〔新訳版〕（ハヤカワepi文庫）",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000310090/",
+        "htmlSHA256": "a213be237642c91e3e8033298d2ef985558f6e0bf80a8b2d349a83b669bca6c2",
+        "htmlFetchedAt": "2026-12-13T16:19:50.976619+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/612042.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.428272+00:00",
+        "coverSHA256": "4ee0da2f0eadaa12df34ff3e257ee0879d84cb3e5c476859d6394f2f97273761",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1724,
+          2560
+        ],
+        "coverBytes": 446705,
+        "descriptionCharacters": 65,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "nobel-literature-1985-1",
+      "title": "フランドルへの道",
+      "isbn13": "9784560042663",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1988-1",
+      "title": "張り出し窓の街",
+      "isbn13": "9784336053770",
+      "sourceURL": "https://www.kokusho.co.jp/np/isbn/9784336053770/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784336053770 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784336053770",
+        "pageTitle": "張り出し窓の街",
+        "htmlFinalURL": "https://www.kokusho.co.jp/np/isbn/9784336053770/",
+        "htmlSHA256": "91fb5cfbd82389bfd7b988b3fa5b29da619fb791071f0cbc93203bfcfd361d2c",
+        "htmlFetchedAt": "2026-12-13T16:24:34.410061+00:00",
+        "coverFinalURL": "https://www.kokusho.co.jp/img/cover_l/9784336053770.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:37.090857+00:00",
+        "coverSHA256": "e7ca1173eda7714196d2eb3af547ffb70b8fb31d38e0d4abdf5e0ed739b02b0a",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          210,
+          308
+        ],
+        "coverBytes": 79345,
+        "descriptionCharacters": 544,
+        "descriptionSelector": ".detail-title_bg:has(#memo4) + p.bookinfo"
+      }
+    },
+    {
+      "id": "nobel-literature-1989-1",
+      "title": "パスクアル・ドゥアルテの家族",
+      "isbn13": "9784062044349",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1990-1",
+      "title": "孤独の迷宮",
+      "isbn13": "9784588001147",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 429: https://www.h-up.com/products/isbn978-4-588-00114-7",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1991-1",
+      "title": "バーガーの娘 1",
+      "isbn13": "9784622046004",
+      "sourceURL": "https://www.msz.co.jp/book/detail/04600/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784622046004 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784622046004",
+        "pageTitle": "バーガーの娘 1",
+        "htmlFinalURL": "https://www.msz.co.jp/book/detail/04600/",
+        "htmlSHA256": "dd7b630c5d4f5f4fe14e26e7a413d41a1dbf1844aacc8e47af9939046045cd39",
+        "htmlFetchedAt": "2026-12-13T16:19:50.932236+00:00",
+        "coverFinalURL": "https://www.msz.co.jp/fileadmin/res/cover/04/04600_1.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:44.790920+00:00",
+        "coverSHA256": "dbc2b0c3ce7f5bf76d71b9297971a4c9ecea4ae35ece29f98a4520b606dea9ae",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          670,
+          970
+        ],
+        "coverBytes": 135123,
+        "descriptionCharacters": 224,
+        "descriptionSelector": ".section-article-lead .section-content-text"
+      }
+    },
+    {
+      "id": "nobel-literature-1993-1",
+      "title": "ビラヴド",
+      "isbn13": "9784087603491",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-760349-0",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1994-1",
+      "title": "個人的な体験",
+      "isbn13": "9784101126104",
+      "sourceURL": "https://www.shinchosha.co.jp/book/112610/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784101126104 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784101126104",
+        "pageTitle": "個人的な体験",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/112610/",
+        "htmlSHA256": "d0197611d46beba1ffebd5ee99cd61d451225a2a8da19a674440ef3196f20405",
+        "htmlFetchedAt": "2026-12-13T16:19:51.258442+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/112610/112610_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.502363+00:00",
+        "coverSHA256": "d6c6e2a9de7aedf2861905435a86d98fae2d1b2ef74c3f662fa8d718bd8cf96f",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          422,
+          600
+        ],
+        "coverBytes": 220942,
+        "descriptionCharacters": 183,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "nobel-literature-1996-1",
+      "title": "終わりと始まり",
+      "isbn13": "9784915841514",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-1998-1",
+      "title": "白の闇",
+      "isbn13": "9784309467115",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309467115/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309467115 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784309467115",
+        "pageTitle": "白の闇",
+        "htmlFinalURL": "https://www.kawade.co.jp/np/isbn/9784309467115/",
+        "htmlSHA256": "871f375d892f6ff4530a890dc00b099f80ba55a77175357eb9f26cb719e3901c",
+        "htmlFetchedAt": "2026-12-13T16:19:50.989969+00:00",
+        "coverFinalURL": "https://www.kawade.co.jp/img/cover_l/9784309467115.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.486668+00:00",
+        "coverSHA256": "fd189b7ace476af43245577e70a09aa2451a20f7e87a9cc1323855d07251ac86",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          500,
+          710
+        ],
+        "coverBytes": 61074,
+        "descriptionCharacters": 88,
+        "descriptionSelector": "#bookcnt"
+      }
+    },
+    {
+      "id": "nobel-literature-1999-1",
+      "title": "ブリキの太鼓",
+      "isbn13": "9784309709642",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309709642/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309709642 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784309709642",
+        "pageTitle": "ブリキの太鼓",
+        "htmlFinalURL": "https://www.kawade.co.jp/np/isbn/9784309709642/",
+        "htmlSHA256": "f4eadb20dac95fe7d10e5bd25682833968065e94f51cf7de68dd6fc06f984191",
+        "htmlFetchedAt": "2026-12-13T16:19:50.983084+00:00",
+        "coverFinalURL": "https://www.kawade.co.jp/img/cover_l/9784309709642.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.460904+00:00",
+        "coverSHA256": "a0e256e12a1d69fa36066bb5524cd6f108b70f945515a92828f18cc08445f891",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          316
+        ],
+        "coverBytes": 93221,
+        "descriptionCharacters": 75,
+        "descriptionSelector": "#bookcnt"
+      }
+    },
+    {
+      "id": "nobel-literature-2000-1",
+      "title": "霊山",
+      "isbn13": "9784087734003",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-2001-1",
+      "title": "自由の国で",
+      "isbn13": "9784794216632",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-2002-1",
+      "title": "運命ではなく",
+      "isbn13": "9784336045201",
+      "sourceURL": "https://www.kokusho.co.jp/np/isbn/9784336045201/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784336045201 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784336045201",
+        "pageTitle": "運命ではなく",
+        "htmlFinalURL": "https://www.kokusho.co.jp/np/isbn/9784336045201/",
+        "htmlSHA256": "a040472c6f3c564983dad8667356d766a3d04e64c16cfae657510d73ebf5976f",
+        "htmlFetchedAt": "2026-12-13T16:19:51.023254+00:00",
+        "coverFinalURL": "https://www.kokusho.co.jp/img/cover_l/9784336045201.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.598845+00:00",
+        "coverSHA256": "2abe39d1c707c848175f7ccbca191a4f33f446097c4b6c22e0adcd411a80551d",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          316
+        ],
+        "coverBytes": 77045,
+        "descriptionCharacters": 81,
+        "descriptionSelector": ".detail-title_bg:has(#memo4) + p.bookinfo"
+      }
+    },
+    {
+      "id": "nobel-literature-2003-1",
+      "title": "恥辱",
+      "isbn13": "9784152083159",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-2004-1",
+      "title": "ピアニスト",
+      "isbn13": "9784886296351",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-2005-1",
+      "title": "ハロルド・ピンター全集（全3巻）",
+      "isbn13": "9784105180027",
+      "sourceURL": "https://www.shinchosha.co.jp/book/518002/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784105180027 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784105180027",
+        "pageTitle": "ハロルド・ピンター全集（全3巻）",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/518002/",
+        "htmlSHA256": "df33003decd48bc4b32f2ce87e2b4170d56c0a8e5beaa8270059960f21f7c5d0",
+        "htmlFetchedAt": "2026-12-13T16:19:51.203840+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/518002/518002_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.607599+00:00",
+        "coverSHA256": "484f9f8b4edefab395ab48919de37f5e317067f3f6a9027687777553ea0672f7",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          192,
+          280
+        ],
+        "coverBytes": 25098,
+        "descriptionCharacters": 156,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "nobel-literature-2006-1",
+      "title": "わたしの名は紅",
+      "isbn13": "9784894344099",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-2007-1",
+      "title": "黄金のノート",
+      "isbn13": "9784990396909",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-2008-1",
+      "title": "砂漠",
+      "isbn13": "9784309200248",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309200248/",
+      "resolutionNote": "公式候補の抽出・検証に失敗。既存3項目を保持。Publisher has no cover artwork",
+      "status": "failed",
+      "reason": "Publisher has no cover artwork",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-2009-1",
+      "title": "息のブランコ",
+      "isbn13": "9784384043501",
+      "sourceURL": "https://www.sanshusha.co.jp/np/isbn/9784384043501/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784384043501 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784384043501",
+        "pageTitle": "息のブランコ",
+        "htmlFinalURL": "https://www.sanshusha.co.jp/np/isbn/9784384043501/",
+        "htmlSHA256": "69f66cce5debc23ee93c71fab408bf36e548827ea8ee0bd6058f268d5ec426b2",
+        "htmlFetchedAt": "2026-12-13T16:19:51.351938+00:00",
+        "coverFinalURL": "https://www.sanshusha.co.jp/imgs/cover/104350.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:44.760950+00:00",
+        "coverSHA256": "58ddb96d8facc494e812436aee740119c15a345ae079dcb5a5e797ccbd6ca920",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          214,
+          317
+        ],
+        "coverBytes": 82544,
+        "descriptionCharacters": 229,
+        "descriptionSelector": ".un_bookDetailText"
+      }
+    },
+    {
+      "id": "nobel-literature-2010-1",
+      "title": "緑の家 上",
+      "isbn13": "9784003279618",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-2011-1",
+      "title": "悲しみのゴンドラ",
+      "isbn13": "9784783728931",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。Command '['curl', '--silent', '--show-error', '--location', '--proto', '=https', '--proto-redir', '=https', '--max-time', '30', '--output', '/var/folders/ft/r3gmg79s56v7_bmq2tqjt2j40000gn/T/tmpq14ol3tc/body', '--write-out', '%{json}', 'https://www.shichosha.co.jp/newrelease/item_582.html']' returned non-zero exit status 60.",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-2012-1",
+      "title": "赤い高粱 上",
+      "isbn13": "9784003204719",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-2013-1",
+      "title": "ディア・ライフ",
+      "isbn13": "9784105901066",
+      "sourceURL": "https://www.shinchosha.co.jp/book/590106/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784105901066 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784105901066",
+        "pageTitle": "ディア・ライフ",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/590106/",
+        "htmlSHA256": "cdfc32429aa8dcf5bba579acc4b94f5745da243b3a1ee5d16c68f8b6d40b578c",
+        "htmlFetchedAt": "2026-12-13T16:19:51.399827+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/590106/590106_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.727977+00:00",
+        "coverSHA256": "81c0820b48e1686f0dafab87e7604d3dfd08f5e7463800dc757f79470ba7ed1a",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          336,
+          500
+        ],
+        "coverBytes": 79074,
+        "descriptionCharacters": 152,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "nobel-literature-2014-1",
+      "title": "暗いブティック通り",
+      "isbn13": "9784560027257",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-2015-1",
+      "title": "戦争は女の顔をしていない",
+      "isbn13": "9784006032951",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-2016-1",
+      "title": "ボブ・ディラン自伝",
+      "isbn13": "9784797330700",
+      "sourceURL": null,
+      "resolutionNote": "公式候補の抽出・検証に失敗。既存3項目を保持。Invalid ISBN-13",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-2017-1",
+      "title": "日の名残り",
+      "isbn13": "9784151200038",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000310003/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784151200038 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784151200038",
+        "pageTitle": "日の名残り（ハヤカワepi文庫）",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000310003/",
+        "htmlSHA256": "0c0b4a0a09248056e10906d7ff6d99c97c57cb777dfd164e2d7ae69408399466",
+        "htmlFetchedAt": "2026-12-13T16:24:35.099345+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/610268.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:41.880440+00:00",
+        "coverSHA256": "59cf33e8da8626b87628ad3ef82d7e1b7bd9325667975d8bf46469c7ca957cbe",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          600,
+          881
+        ],
+        "coverBytes": 164248,
+        "descriptionCharacters": 153,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "nobel-literature-2018-1",
+      "title": "逃亡派",
+      "isbn13": "9784560090329",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-2019-1",
+      "title": "不安",
+      "isbn13": "9784384050004",
+      "sourceURL": "https://www.sanshusha.co.jp/np/isbn/9784384050004/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784384050004 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784384050004",
+        "pageTitle": "不安\n\nペナルティキックを受けるゴールキーパーの……",
+        "htmlFinalURL": "https://www.sanshusha.co.jp/np/isbn/9784384050004/",
+        "htmlSHA256": "eed78a482445cbeeab699c6a970961a862f7ed2ad697075112e7d260d89b36b2",
+        "htmlFetchedAt": "2026-12-13T16:19:51.277011+00:00",
+        "coverFinalURL": "https://www.sanshusha.co.jp/imgs/cover/105000.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:44.746814+00:00",
+        "coverSHA256": "f977e0a141fb8e4197144489f7ad76054120bc49ed0a56e35a302694bce99a41",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1081,
+          1525
+        ],
+        "coverBytes": 98803,
+        "descriptionCharacters": 177,
+        "descriptionSelector": ".un_bookDetailText"
+      }
+    },
+    {
+      "id": "nobel-literature-2020-1",
+      "title": "野生のアイリス",
+      "isbn13": "9784046053664",
+      "sourceURL": "https://www.kadokawa.co.jp/product/322104000621/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784046053664 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784046053664",
+        "pageTitle": "野生のアイリス",
+        "htmlFinalURL": "https://www.kadokawa.co.jp/product/322104000621/",
+        "htmlSHA256": "62dd481a9399299f4eff69d80bdf2f51562b71817a6f78776ab2de2039b152f6",
+        "htmlFetchedAt": "2026-12-13T16:19:51.676297+00:00",
+        "coverFinalURL": "https://cdn.kdkw.jp/cover_1000/322104/322104000621.webp",
+        "coverFetchedAt": "2026-12-13T16:29:39.308332+00:00",
+        "coverSHA256": "48fe5912cb93337378ebd933e51ae7f5b2326c352d998e30e797add2f20056c8",
+        "coverContentType": "image/webp",
+        "coverDimensions": [
+          564,
+          1000
+        ],
+        "coverBytes": 26610,
+        "descriptionCharacters": 203,
+        "descriptionSelector": ".book-text .hide-text"
+      }
+    },
+    {
+      "id": "nobel-literature-2021-1",
+      "title": "楽園",
+      "isbn13": "9784560094624",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-2022-1",
+      "title": "シンプルな情熱",
+      "isbn13": "9784151200205",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000310020/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784151200205 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784151200205",
+        "pageTitle": "シンプルな情熱（ハヤカワepi文庫）",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000310020/",
+        "htmlSHA256": "caed53920d3042f4e9e24f54594318aa7704b3875b6dd6e554732be2ed5174fd",
+        "htmlFetchedAt": "2026-12-13T16:24:35.031744+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/614148.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:41.933643+00:00",
+        "coverSHA256": "44594657b7afa89c7426bc34a13e2fca1bd579feffd06b8bd425fbb45c30395d",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1727,
+          2560
+        ],
+        "coverBytes": 423071,
+        "descriptionCharacters": 262,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "nobel-literature-2023-1",
+      "title": "朝と夕",
+      "isbn13": "9784336076441",
+      "sourceURL": "https://www.kokusho.co.jp/np/isbn/9784336076441/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784336076441 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784336076441",
+        "pageTitle": "朝と夕",
+        "htmlFinalURL": "https://www.kokusho.co.jp/np/isbn/9784336076441/",
+        "htmlSHA256": "42c38de35f5f077f112b86723c472f1a29d28aae3c81e13ca6b13ea1645c8d73",
+        "htmlFetchedAt": "2026-12-13T16:19:51.286215+00:00",
+        "coverFinalURL": "https://www.kokusho.co.jp/img/cover_l/9784336076441.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:06.061357+00:00",
+        "coverSHA256": "1bd3d2521571a5d4c00d65e9beff18ffcab44fd40f57831e1769d66befd72ffb",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          471,
+          700
+        ],
+        "coverBytes": 357962,
+        "descriptionCharacters": 263,
+        "descriptionSelector": ".detail-title_bg:has(#memo4) + p.bookinfo"
+      }
+    },
+    {
+      "id": "nobel-literature-2024-1",
+      "title": "少年が来る",
+      "isbn13": "9784904855409",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "nobel-literature-2025-1",
+      "title": "北は山、南は湖、西は道、東は川〔新訳版〕",
+      "isbn13": "9784151201189",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000310118/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784151201189 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784151201189",
+        "pageTitle": "北は山、南は湖、西は道、東は川〔新訳版〕（ハヤカワepi文庫）",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000310118/",
+        "htmlSHA256": "fb1055840460d05eb64aceb4403206e9ea033795bb396b720f98d8e8cdab2ddb",
+        "htmlFetchedAt": "2026-12-13T16:24:35.021425+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/310118.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:41.853856+00:00",
+        "coverSHA256": "91d39664068c78595e4c9e633a5ab80a4634f514f03319bade1972b6eab22d61",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1050,
+          1558
+        ],
+        "coverBytes": 334098,
+        "descriptionCharacters": 338,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "nobel-literature-2026-1",
+      "title": "赤の自伝",
+      "isbn13": "9784863855397",
+      "sourceURL": "https://www.kankanbou.com/books/kaigai/0539",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784863855397 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784863855397",
+        "pageTitle": "『赤の自伝』アン・カーソン",
+        "htmlFinalURL": "https://www.kankanbou.com/books/kaigai/0539",
+        "htmlSHA256": "593a92ce4ed37729f0f024df074ccdcdc52bf38c828706466df6c3c361a0a9bc",
+        "htmlFetchedAt": "2026-12-13T16:19:52.461185+00:00",
+        "coverFinalURL": "https://www.kankanbou.com/files/contents/00000815_eyecatch.jpg?1326368404",
+        "coverFetchedAt": "2026-12-13T16:27:18.770657+00:00",
+        "coverSHA256": "196f4323f70bccdc5da4c048d1e83f8c92e9e3955e9e10ab659dad52911a800d",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1000,
+          1450
+        ],
+        "coverBytes": 408588,
+        "descriptionCharacters": 96,
+        "descriptionSelector": ".bge-ckeditor > p[align=\"left\"]:-soup-contains(\"古代ギリシアの詩人ステシコロス\")"
+      }
+    }
+  ],
+  "counts": {
+    "updated": 32,
+    "source-only": 0,
+    "unresolved": 55,
+    "failed": 2
+  },
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "inputSHA256": "a5d0445e7b8ae0a0e59a3df0b8f0755f33832842d94b7399647b62d75b6eb918",
+  "manifestSHA256": "ae509f37e50d2ab583a768971973f63ec814db88b547ba5f43ec838ac4bc092e",
+  "synopsisRulesSHA256": "8bda83257a362a451ce850b64286e3d7acc1b0c6f9064786512c557317040528",
+  "extractorSHA256": "f8ecb7bb6273111b0b6ae40b9482f38e174f548bd175d0649ab46496f3b7cfb3"
+}
