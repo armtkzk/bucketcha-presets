@@ -1,0 +1,173 @@
+{
+  "shelfID": "jp.shinsho-taisho.2008-2026",
+  "books": [
+    {
+      "id": "shinsho-taisho-2009",
+      "title": "ルポ 貧困大国アメリカ",
+      "isbn13": "9784004311126",
+      "sourceURL": "https://www.iwanami.co.jp/book/b225900.html",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784004311126",
+        "pageTitle": "ルポ 貧困大国アメリカ",
+        "htmlFinalURL": "https://www.iwanami.co.jp/book/b225900.html",
+        "htmlSHA256": "f633752c353c5ab290e11911bd20f4bb411da0808efc0e2e174a1ecaf5001147",
+        "htmlFetchedAt": "2026-12-13T16:46:37.487975+00:00",
+        "coverFinalURL": "https://hondana-image.s3.amazonaws.com/book/image/225900/middle_30ba6b19-7607-4bb0-b927-f9e45e755ed3.jpg",
+        "coverFetchedAt": "2026-12-13T16:48:49.854531+00:00",
+        "coverSHA256": "759b3b80be7c0db6bb5ed53f1aef4f334a67b3509d0b0315bbd9b8f196a68b97",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          319,
+          525
+        ],
+        "coverBytes": 50767,
+        "descriptionCharacters": 145,
+        "descriptionSelector": "#bookcontent > .wrap.cms"
+      }
+    },
+    {
+      "id": "shinsho-taisho-2018",
+      "title": "バッタを倒しにアフリカへ",
+      "isbn13": "9784334039899",
+      "sourceURL": "https://books.kobunsha.com/book/b10124789.html",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784334039899",
+        "pageTitle": "バッタを倒しにアフリカへ",
+        "htmlFinalURL": "https://books.kobunsha.com/book/b10124789.html",
+        "htmlSHA256": "f47ed64b24aa4c119afea3428f273419092aa56ec3e54c3b83b9a2ea41fbee8b",
+        "htmlFetchedAt": "2026-12-13T16:46:37.517938+00:00",
+        "coverFinalURL": "https://hondana-image.s3.amazonaws.com/book/image/10124789/adb2c062-8b62-4988-be12-92d9f9aea5c7.jpg?u=2026113010",
+        "coverFetchedAt": "2026-12-13T16:48:50.324668+00:00",
+        "coverSHA256": "1fe8d53322e108c9559642c17ab7b9dbc42ff91b0b8f30ed8cb9bb1b176edb8d",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          180,
+          285
+        ],
+        "coverBytes": 47432,
+        "descriptionCharacters": 230,
+        "descriptionSelector": "#bookcontent > .wrap.cms"
+      }
+    },
+    {
+      "id": "shinsho-taisho-2020",
+      "title": "独ソ戦",
+      "isbn13": "9784004317852",
+      "sourceURL": "https://www.iwanami.co.jp/book/b458082.html",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784004317852",
+        "pageTitle": "独ソ戦　絶滅戦争の惨禍",
+        "htmlFinalURL": "https://www.iwanami.co.jp/book/b458082.html",
+        "htmlSHA256": "c5d7f2c2a78277c7de9daa61f569568b57482211df0a5187dc7e4a87ac361bf2",
+        "htmlFetchedAt": "2026-12-13T16:46:37.135573+00:00",
+        "coverFinalURL": "https://hondana-image.s3.amazonaws.com/book/image/458082/middle_85cf228e-bc4b-46ab-a4ad-5b6c8f460789.jpg",
+        "coverFetchedAt": "2026-12-13T16:48:49.884686+00:00",
+        "coverSHA256": "4f75ac24321ace3b9749429971e79349727f4cfdb576af322ed683fdb7faeef0",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          325,
+          525
+        ],
+        "coverBytes": 50217,
+        "descriptionCharacters": 149,
+        "descriptionSelector": "#bookcontent > .wrap.cms"
+      }
+    },
+    {
+      "id": "shinsho-taisho-2021",
+      "title": "人新世の「資本論」",
+      "isbn13": "9784087211351",
+      "sourceURL": "https://shinsho.shueisha.co.jp/kikan/1035-a/",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784087211351",
+        "pageTitle": "人新世の「資本論」 - 集英社新書",
+        "htmlFinalURL": "https://shinsho.shueisha.co.jp/kikan/1035-a/",
+        "htmlSHA256": "6dcf7572312876181ca443f633a678f7c883c72ab03a13d17e605c844a5113bc",
+        "htmlFetchedAt": "2026-12-13T23:38:30.593371+00:00",
+        "coverFinalURL": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784087211351/500/9784087211351.jpg",
+        "coverFetchedAt": "2026-12-13T23:39:00.322858+00:00",
+        "coverSHA256": "4d6958ef320ac57232e797995af5dddcb6f566d39bb62bf6b98b882633e39fdd",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          309,
+          500
+        ],
+        "coverBytes": 50455,
+        "descriptionCharacters": 213,
+        "descriptionSelector": ".product_contents"
+      }
+    },
+    {
+      "id": "shinsho-taisho-2025",
+      "title": "なぜ働いていると本が読めなくなるのか",
+      "isbn13": "9784087213126",
+      "sourceURL": "https://shinsho.shueisha.co.jp/kikan/1212-b/",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784087213126",
+        "pageTitle": "なぜ働いていると本が読めなくなるのか - 集英社新書",
+        "htmlFinalURL": "https://shinsho.shueisha.co.jp/kikan/1212-b/",
+        "htmlSHA256": "ab8750067e74b2f83c0b48f82ce0a5cbada8db75a79905a8a3eec8c1d259fe2f",
+        "htmlFetchedAt": "2026-12-13T23:37:21.761581+00:00",
+        "coverFinalURL": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784087213126/500/9784087213126.jpg",
+        "coverFetchedAt": "2026-12-13T23:39:00.231592+00:00",
+        "coverSHA256": "88c06e463440da737af4638b464781d37aef152f66a0d57641020c66af3be872",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          310,
+          500
+        ],
+        "coverBytes": 73808,
+        "descriptionCharacters": 249,
+        "descriptionSelector": ".product_contents"
+      }
+    }
+  ],
+  "counts": {
+    "updated": 5,
+    "source-only": 0,
+    "unresolved": 0,
+    "failed": 0
+  },
+  "inputSHA256": "5ed8f795cec3782962cec3eb67914c4815181e4a2cdb1ae29abf2440d45347ea",
+  "manifestSHA256": "48f8b3ae3ded225932cefa2340a3689bf332c106c7694f84961dacf3f306519a",
+  "extractorSHA256": "ba415c8caba44e42b50b2f1b611ec59389d298a86d70c1267805f3ad3951ffeb",
+  "synopsisRulesSHA256": "4eecf2afc89f4fbc6121c820bc631300ffbe777caf46017f4297c0d551f7f4e2",
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "fullBaselineSHA256": "bc7e53a8716a6068feca44f7fc75b4d909950a60da936dc8bf00173e870433b2",
+  "baselineCommit": "eae84e371ed97738d5006bff3a4f4952343bff23"
+}

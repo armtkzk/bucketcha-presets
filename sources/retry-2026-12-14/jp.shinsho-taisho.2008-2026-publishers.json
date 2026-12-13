@@ -1,0 +1,79 @@
+{
+  "shelfID": "jp.shinsho-taisho.2008-2026",
+  "policy": "Retry only 189 unresolved rows; preserve editions, all other metadata, and previous successful updates.",
+  "books": [
+    {
+      "id": "shinsho-taisho-2009",
+      "isbn13": "9784004311126",
+      "sourceURL": "https://www.iwanami.co.jp/book/b225900.html",
+      "note": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "previousResearch": {
+        "id": "shinsho-taisho-2009",
+        "isbn13": "9784004311126",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784004311126",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      },
+      "retryCandidateURL": "https://www.iwanami.co.jp/book/b225900.html"
+    },
+    {
+      "id": "shinsho-taisho-2018",
+      "isbn13": "9784334039899",
+      "sourceURL": "https://books.kobunsha.com/book/b10124789.html",
+      "note": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "previousResearch": {
+        "id": "shinsho-taisho-2018",
+        "isbn13": "9784334039899",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784334039899",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      },
+      "retryCandidateURL": "https://books.kobunsha.com/book/b10124789.html"
+    },
+    {
+      "id": "shinsho-taisho-2020",
+      "isbn13": "9784004317852",
+      "sourceURL": "https://www.iwanami.co.jp/book/b458082.html",
+      "note": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "previousResearch": {
+        "id": "shinsho-taisho-2020",
+        "isbn13": "9784004317852",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784004317852",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      },
+      "retryCandidateURL": "https://www.iwanami.co.jp/book/b458082.html"
+    },
+    {
+      "id": "shinsho-taisho-2021",
+      "isbn13": "9784087211351",
+      "sourceURL": "https://shinsho.shueisha.co.jp/kikan/1035-a/",
+      "note": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "previousResearch": {
+        "id": "shinsho-taisho-2021",
+        "isbn13": "9784087211351",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-721135-1&title=books.shueisha.co.jp",
+        "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-721135-1&title=books.shueisha.co.jp"
+      },
+      "retryCandidateURL": "https://shinsho.shueisha.co.jp/kikan/1035-a/"
+    },
+    {
+      "id": "shinsho-taisho-2025",
+      "isbn13": "9784087213126",
+      "sourceURL": "https://shinsho.shueisha.co.jp/kikan/1212-b/",
+      "note": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "previousResearch": {
+        "id": "shinsho-taisho-2025",
+        "isbn13": "9784087213126",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents_amp.html?isbn=978-4-08-721312-6",
+        "attemptedURL": "https://www.shueisha.co.jp/books/items/contents_amp.html?isbn=978-4-08-721312-6"
+      },
+      "retryCandidateURL": "https://shinsho.shueisha.co.jp/kikan/1212-b/"
+    }
+  ]
+}
