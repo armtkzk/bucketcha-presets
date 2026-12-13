@@ -1,0 +1,443 @@
+{
+  "shelfID": "jp.japan-sf.1980-2026",
+  "books": [
+    {
+      "id": "japan-sf-1980-1",
+      "title": "太陽風交点",
+      "isbn13": null,
+      "sourceURL": null,
+      "resolutionNote": "既存ISBN-13未設定。版の推定やISBN追加は行わず保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1981-1",
+      "title": "吉里吉里人",
+      "isbn13": "9784103023128",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/302312/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1983-1",
+      "title": "童夢",
+      "isbn13": "9784575930320",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1984-1",
+      "title": "幻詩狩り",
+      "isbn13": "9784125000466",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.chuko.co.jp/product/500046/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1985-1",
+      "title": "首都消失 上",
+      "isbn13": "9784191530560",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1986-1",
+      "title": "笑い宇宙の旅芸人",
+      "isbn13": "9784191233218",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1987-1",
+      "title": "帝都物語 1",
+      "isbn13": "9784047778016",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1988-1",
+      "title": "岬一郎の抵抗 上",
+      "isbn13": "9784620103532",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1988-2",
+      "title": "快男児押川春浪",
+      "isbn13": "9784893520227",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1989-1",
+      "title": "上弦の月を喰べる獅子",
+      "isbn13": "9784152034076",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1990-1",
+      "title": "アド・バード",
+      "isbn13": "9784087727364",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1991-1",
+      "title": "サラマンダー殲滅",
+      "isbn13": "9784257032939",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1992-1",
+      "title": "朝のガスパール",
+      "isbn13": "9784022564832",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 候補ページ検証結果: Publisher has no cover artwork",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1993-1",
+      "title": "ヴィーナス・シティ",
+      "isbn13": "9784152035387",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1994-1",
+      "title": "戦争を演じた神々たち",
+      "isbn13": "9784893662552",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1994-2",
+      "title": "女性状無意識（テクノガイネーシス）",
+      "isbn13": "9784326152896",
+      "sourceURL": "https://www.keisoshobo.co.jp/book/b26852.html",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784326152896",
+        "pageTitle": "女性状無意識＜テクノガイネーシス＞",
+        "htmlFinalURL": "https://www.keisoshobo.co.jp/book/b26852.html",
+        "htmlSHA256": "0016d4601b93acb5941ff4d49e16de779f04fd54a64cb8e825ea500ffff909e1",
+        "htmlFetchedAt": "2026-12-13T16:48:47.011081+00:00",
+        "coverFinalURL": "https://hondana-image.s3.amazonaws.com/book/image/26852/normal_a99f4cbe-f26a-4cff-bb20-02b3e4ea89c1.jpg",
+        "coverFetchedAt": "2026-12-13T23:34:05.685987+00:00",
+        "coverSHA256": "318c0bcc3b97023101aa2da5965d6b38e47bf4c006bebf586c7290b34d551c59",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          200,
+          297
+        ],
+        "coverBytes": 51386,
+        "descriptionCharacters": 95,
+        "descriptionSelector": "#bookSample"
+      }
+    },
+    {
+      "id": "japan-sf-1995-1",
+      "title": "言壷",
+      "isbn13": "9784120023804",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.chuko.co.jp/product/002380/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1997-1",
+      "title": "蒲生邸事件",
+      "isbn13": "9784620105512",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1998-1",
+      "title": "BRAIN VALLEY 上",
+      "isbn13": "9784048730600",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 候補ページ検証結果: HTTP 404: https://store.kadokawa.co.jp/shop/g/g199999873060/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1999-1",
+      "title": "チグリスとユーフラテス",
+      "isbn13": "9784087743777",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2000-1",
+      "title": "日本SF論争史",
+      "isbn13": "9784326800445",
+      "sourceURL": "https://www.keisoshobo.co.jp/book/b25124.html",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784326800445",
+        "pageTitle": "日本SF論争史",
+        "htmlFinalURL": "https://www.keisoshobo.co.jp/book/b25124.html",
+        "htmlSHA256": "2e7ba6ed947f692ef368ea7395ec1441671e3f3bc8a71ce7d827800d6e70ae3a",
+        "htmlFetchedAt": "2026-12-13T16:48:46.186421+00:00",
+        "coverFinalURL": "https://hondana-image.s3.amazonaws.com/book/image/25124/normal_51f084cd-2ec8-49e0-99bc-5663b103c11b.gif",
+        "coverFetchedAt": "2026-12-13T23:34:05.687197+00:00",
+        "coverSHA256": "051b204a2405feacebf038b5ce11f1e572400e75aa752605809874da420ff1bd",
+        "coverContentType": "image/gif",
+        "coverDimensions": [
+          200,
+          287
+        ],
+        "coverBytes": 41001,
+        "descriptionCharacters": 344,
+        "descriptionSelector": "#bookSample"
+      }
+    },
+    {
+      "id": "japan-sf-2001-1",
+      "title": "かめくん",
+      "isbn13": "9784199050305",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2002-2",
+      "title": "傀儡后",
+      "isbn13": "9784152084125",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2003-1",
+      "title": "マルドゥック・スクランブル",
+      "isbn13": "9784150307219",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2006-1",
+      "title": "バルバラ異界 1",
+      "isbn13": "9784091670410",
+      "sourceURL": "https://www.shogakukan.co.jp/books/09167041",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784091670410",
+        "pageTitle": "バルバラ異界　1",
+        "htmlFinalURL": "https://www.shogakukan.co.jp/books/09167041",
+        "htmlSHA256": "810fd3b91cd5f78921e8e1251db00b3ee44310c69099f19e3a9a41634c75ed89",
+        "htmlFetchedAt": "2026-12-13T23:34:45.651616+00:00",
+        "coverFinalURL": "https://www.shogakukan.co.jp/thumbnail/books/09167041",
+        "coverFetchedAt": "2026-12-13T23:36:03.742944+00:00",
+        "coverSHA256": "9e05d535bdce371d7b80e7ac3ed77edeee58ea885e6644f85de2ee7479dcf67d",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          140,
+          196
+        ],
+        "coverBytes": 40892,
+        "descriptionCharacters": 136,
+        "descriptionSelector": "#primary-synopsis"
+      }
+    },
+    {
+      "id": "japan-sf-2007-1",
+      "title": "星新一",
+      "isbn13": "9784104598021",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/459802/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2009-1",
+      "title": "ハーモニー",
+      "isbn13": "9784152089922",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2015-1",
+      "title": "コロンビア・ゼロ",
+      "isbn13": "9784152095534",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2015-2",
+      "title": "突変",
+      "isbn13": "9784198938895",
+      "sourceURL": "https://www.tokuma.jp/book/b502759.html",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784198938895",
+        "pageTitle": "突変",
+        "htmlFinalURL": "https://www.tokuma.jp/book/b502759.html",
+        "htmlSHA256": "77e49e49488bb6dce7a9d30bf6b4c46cfefa842ba57622dd02f0c2f10da5f924",
+        "htmlFetchedAt": "2026-12-13T16:46:38.012754+00:00",
+        "coverFinalURL": "https://hondana-image.s3.amazonaws.com/book/image/502759/b2cf52a9-3af6-4cb5-9e3d-06176a10a4e9.jpg",
+        "coverFetchedAt": "2026-12-13T16:48:51.191879+00:00",
+        "coverSHA256": "84f40f53414e9be47b2317f377e535b2918dd3935433e4831e59694cf8cc4a99",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          200,
+          282
+        ],
+        "coverBytes": 96453,
+        "descriptionCharacters": 194,
+        "descriptionSelector": "#bookSample"
+      }
+    },
+    {
+      "id": "japan-sf-2016-1",
+      "title": "WOMBS 1",
+      "isbn13": "9784091884947",
+      "sourceURL": "https://www.shogakukan.co.jp/books/09188494",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784091884947",
+        "pageTitle": "ＷＯＭＢＳ　１",
+        "htmlFinalURL": "https://www.shogakukan.co.jp/books/09188494",
+        "htmlSHA256": "98b51065a2f1675a9fb49037b6bf275ab41e6633e5b1f815d5569c1f91f8198e",
+        "htmlFetchedAt": "2026-12-13T23:34:45.717651+00:00",
+        "coverFinalURL": "https://www.shogakukan.co.jp/thumbnail/books/09188494",
+        "coverFetchedAt": "2026-12-13T23:36:03.525845+00:00",
+        "coverSHA256": "c66885e0dc8928a8cbfd6379ef0a4ad28123135eaee22e12810fe3269a4dbeb9",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          140,
+          200
+        ],
+        "coverBytes": 21690,
+        "descriptionCharacters": 350,
+        "descriptionSelector": "#primary-synopsis"
+      }
+    },
+    {
+      "id": "japan-sf-2017-1",
+      "title": "ゲームの王国 上",
+      "isbn13": "9784152096791",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2022-2",
+      "title": "残月記",
+      "isbn13": "9784575244649",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    }
+  ],
+  "counts": {
+    "updated": 5,
+    "source-only": 0,
+    "unresolved": 27,
+    "failed": 0
+  },
+  "inputSHA256": "75fdcfd58e7edf4a8c5ebffe485876021b2919164fe0f75eef182298cbbba90e",
+  "manifestSHA256": "11d5f4eec54a1672c6179b9f1f7c865a523a138c4ea7922ab6e3664c04fa1c18",
+  "extractorSHA256": "ba415c8caba44e42b50b2f1b611ec59389d298a86d70c1267805f3ad3951ffeb",
+  "synopsisRulesSHA256": "4eecf2afc89f4fbc6121c820bc631300ffbe777caf46017f4297c0d551f7f4e2",
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "fullBaselineSHA256": "062afc5a279bd2a3166c8c12722a2450cfd56ebb2448762497175dbe159d1370",
+  "baselineCommit": "eae84e371ed97738d5006bff3a4f4952343bff23"
+}
