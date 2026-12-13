@@ -1,0 +1,1789 @@
+{
+  "shelfID": "jp.akutagawa.2000-2026",
+  "books": [
+    {
+      "id": "akutagawa-2000-1",
+      "title": "花腐し",
+      "isbn13": "9784062103794",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000180233",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062103794 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062103794",
+        "pageTitle": "花腐し",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000180233",
+        "htmlSHA256": "47d1d441a2d0aa7d5cfad88cdf1c14523d02aecb8faf69cc2243517abad5138e",
+        "htmlFetchedAt": "2026-12-13T16:19:58.715010+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000180233/ITwvrk9hrHtyLFPeLtzfA0WlfegTjfP9MJf10l4m.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:01.684552+00:00",
+        "coverSHA256": "82e3a434170e40e0b58ec9fff7681f1df533520a01f389f75644077d894c5c8e",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          160,
+          235
+        ],
+        "coverBytes": 6336,
+        "descriptionCharacters": 214,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "akutagawa-2000-2",
+      "title": "きれぎれ",
+      "isbn13": "9784163193304",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163193304",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163193304 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163193304",
+        "pageTitle": "きれぎれ",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163193304",
+        "htmlSHA256": "a6887033c16a69598466ab0090afdabc2720d3d289c4ba16fb66e45081998375",
+        "htmlFetchedAt": "2026-12-13T16:19:59.103277+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/e/4/480/img_e4adcaa173be24393a7bfa6553bf0942153757.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:08.717724+00:00",
+        "coverSHA256": "81c7e37cd7cf9089a01b7d6c1cbb20fde3d8743925a6d88a7f1f93840ae292da",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          699
+        ],
+        "coverBytes": 87218,
+        "descriptionCharacters": 62,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2000-3",
+      "title": "熊の敷石",
+      "isbn13": "9784062106351",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000180484",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062106351 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062106351",
+        "pageTitle": "熊の敷石",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000180484",
+        "htmlSHA256": "9f8d393db517641b9cf1f7b2eeb17db14eb4edf819b74792c41d03d922a517d2",
+        "htmlFetchedAt": "2026-12-13T16:19:58.739845+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000180484/XPsbC09RzTFhMmyoKbHLSy5s8kkdpEGy66NaezeW.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:01.883058+00:00",
+        "coverSHA256": "11c9fd399ac6cff9eb280c8193aad08e5904f384f9eb802edf607a870219a1b1",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          160,
+          234
+        ],
+        "coverBytes": 4640,
+        "descriptionCharacters": 237,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "akutagawa-2000-4",
+      "title": "聖水",
+      "isbn13": "9784163198903",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163198903",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163198903 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163198903",
+        "pageTitle": "聖水",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163198903",
+        "htmlSHA256": "0042a8d6dda0a7ed28cc86ca8ff332ef738eff52db12426a3b84980f22fd237a",
+        "htmlFetchedAt": "2026-12-13T16:19:59.149575+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/2/e/480/img_2e2be18d2eb8ff139eeeb0352ce9856e29699.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:08.621704+00:00",
+        "coverSHA256": "0f52ebcf275485251af9f77e58c8e941d113294e463c1e6264c0829e5dc22245",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          697
+        ],
+        "coverBytes": 64401,
+        "descriptionCharacters": 60,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2001-1",
+      "title": "中陰の花",
+      "isbn13": "9784163205007",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163205007",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163205007 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163205007",
+        "pageTitle": "中陰の花",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163205007",
+        "htmlSHA256": "6143fb792a4d1ca1ff259406d46499ec32c0e70b91f928ec5606b6f1331fa6d7",
+        "htmlFetchedAt": "2026-12-13T16:19:59.204966+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/8/e/480/img_8eaad7fb8a696f31c2430b1f607b4ff2822935.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:08.865638+00:00",
+        "coverSHA256": "99991ee8308eb217cba3115d8c4bf86557a578df24c49833cc6ab88d2aedf10d",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          684
+        ],
+        "coverBytes": 112594,
+        "descriptionCharacters": 60,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2001-2",
+      "title": "猛スピードで母は",
+      "isbn13": "9784163206509",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163206509",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163206509 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163206509",
+        "pageTitle": "猛スピードで母は",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163206509",
+        "htmlSHA256": "6c648d67428bd9abb79e77964eee754598a22e3600a6f4e20de29384ad919469",
+        "htmlFetchedAt": "2026-12-13T16:19:59.217670+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/d/4/480/img_d4dd4b08339071acbcbabc6817d86e71270022.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:08.622055+00:00",
+        "coverSHA256": "b3812a4158c53faa47b27ba7dd5d4772502f765c34f54302d952521ba028ba5e",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          746
+        ],
+        "coverBytes": 147795,
+        "descriptionCharacters": 61,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2002-1",
+      "title": "パーク・ライフ",
+      "isbn13": "9784163211800",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163211800",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163211800 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163211800",
+        "pageTitle": "パーク・ライフ",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163211800",
+        "htmlSHA256": "44352eba192c74d10e18b7ce454f6073a2d42deb5e918ded8f8efec3b5055c12",
+        "htmlFetchedAt": "2026-12-13T16:19:59.253830+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/2/7/480/img_2727c65c1cd0db6fd9e452223fce1f90431641.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:08.654519+00:00",
+        "coverSHA256": "11650e80f9bce433b2e24ffc4bcb22a378270a9575227850d9cd538e942c665e",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          682
+        ],
+        "coverBytes": 139439,
+        "descriptionCharacters": 61,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2002-2",
+      "title": "しょっぱいドライブ",
+      "isbn13": "9784163217604",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163217604",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163217604 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163217604",
+        "pageTitle": "しょっぱいドライブ",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163217604",
+        "htmlSHA256": "1bd6aa67e5d5a530270448f9445947bad5d7cb6f55b0a94dfe8d2ec030128b17",
+        "htmlFetchedAt": "2026-12-13T16:19:59.559492+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/8/4/480/img_84332668cb62e3040f462582fcd6cee3219433.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:08.876689+00:00",
+        "coverSHA256": "011ff1dfdbafed8ac3e5752484c32ec288c2d8592edca382e57942a714ebf993",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          693
+        ],
+        "coverBytes": 89424,
+        "descriptionCharacters": 64,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2003-1",
+      "title": "ハリガネムシ",
+      "isbn13": "9784163223407",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163223407",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163223407 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163223407",
+        "pageTitle": "ハリガネムシ",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163223407",
+        "htmlSHA256": "91d757fa0dc1a27c408c69e78560ab1739207db977c02186010f2998f3cdc40d",
+        "htmlFetchedAt": "2026-12-13T16:19:59.655102+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/e/f/480/img_ef64806d64c150f24cdff8ec5222bbae20653.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:08.680174+00:00",
+        "coverSHA256": "bde43751e18063146f267fa903361a3f81afc9c2f0fb0ac78353e4cb648ef79c",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          722
+        ],
+        "coverBytes": 19030,
+        "descriptionCharacters": 61,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2003-2",
+      "title": "蹴りたい背中",
+      "isbn13": "9784309015705",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309015705/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309015705 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784309015705",
+        "pageTitle": "蹴りたい背中",
+        "htmlFinalURL": "https://www.kawade.co.jp/np/isbn/9784309015705/",
+        "htmlSHA256": "26009483c7aa7e547166a41bab2d9c10e4699c8c8186c61840689265a857c7e6",
+        "htmlFetchedAt": "2026-12-13T16:19:59.281655+00:00",
+        "coverFinalURL": "https://www.kawade.co.jp/img/cover_l/9784309015705.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:08.762853+00:00",
+        "coverSHA256": "102047fac5fff81cd1113c93a1e965eec9431d689454ca6542bef7456d8ae8f6",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          318
+        ],
+        "coverBytes": 67410,
+        "descriptionCharacters": 82,
+        "descriptionSelector": "#bookcnt"
+      }
+    },
+    {
+      "id": "akutagawa-2003-3",
+      "title": "蛇にピアス",
+      "isbn13": "9784087746839",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-774683-9&mode=1",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2004-1",
+      "title": "介護入門",
+      "isbn13": "9784163234601",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163234601",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163234601 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163234601",
+        "pageTitle": "介護入門",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163234601",
+        "htmlSHA256": "2c38a22f334b515d911bd5155c572ec544ba73c84dfec4edbd72cf3d0915328d",
+        "htmlFetchedAt": "2026-12-13T16:19:59.716761+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/7/d/480/img_7dda39ada4e3203553b68f7579373483214012.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:08.906837+00:00",
+        "coverSHA256": "f800ed9b06487991896ea5716cf2b201082fe731f5bd93e02140f0dc0709d82c",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          694
+        ],
+        "coverBytes": 89355,
+        "descriptionCharacters": 61,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2004-2",
+      "title": "グランド・フィナーレ",
+      "isbn13": "9784062127936",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000182594",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062127936 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062127936",
+        "pageTitle": "グランド・フィナーレ",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000182594",
+        "htmlSHA256": "eef1865c1885911920d4162f28e3598422c2fa8b7b74c19a20945c8bd8d9e773",
+        "htmlFetchedAt": "2026-12-13T16:19:59.580460+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000182594/8DijLWZBBspP59Tyop65jlcjdUnGvVm4B4V4rghF.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:39.918137+00:00",
+        "coverSHA256": "7f69fe4d1a885b8658862bd17b8375ae3d73672dc18f71203b331f45b1e0c7f3",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          713
+        ],
+        "coverBytes": 31599,
+        "descriptionCharacters": 96,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "akutagawa-2005-1",
+      "title": "土の中の子供",
+      "isbn13": "9784104588046",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/458804/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2005-2",
+      "title": "沖で待つ",
+      "isbn13": "9784163248509",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163248509",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163248509 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163248509",
+        "pageTitle": "沖で待つ",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163248509",
+        "htmlSHA256": "bee6ad1dd9d62699e25a0d91b008c196c44eeadaa4acc70050393618c8afc8b4",
+        "htmlFetchedAt": "2026-12-13T16:19:59.848800+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/8/f/480/img_8f58f38785e0f383045bd59ca6e1ceec217771.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:08.839946+00:00",
+        "coverSHA256": "6eac8b100b6a912b9b56cdb4c7f2d43a7cb5bb5c4df25e2b23ec486f7d9739fc",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          685
+        ],
+        "coverBytes": 84905,
+        "descriptionCharacters": 60,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2006-1",
+      "title": "八月の路上に捨てる",
+      "isbn13": "9784163254005",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163254005",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163254005 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163254005",
+        "pageTitle": "八月の路上に捨てる",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163254005",
+        "htmlSHA256": "a8a1c2312e5f06818af25452f8aa45b1621e6dbc464e4e1d02026f047ebd0ed2",
+        "htmlFetchedAt": "2026-12-13T16:20:00.215787+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/7/a/480/img_7aad3d9fec87c57b7326bda7bdcb1781227052.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:08.876221+00:00",
+        "coverSHA256": "6b313df4670a2fe5ee0de513e85f768c88f863254a60bfbc64ec70347189fa81",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          740
+        ],
+        "coverBytes": 96178,
+        "descriptionCharacters": 61,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2006-2",
+      "title": "ひとり日和",
+      "isbn13": "9784309018089",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309018089/",
+      "resolutionNote": "公式候補の抽出・検証に失敗。既存3項目を保持。Publisher has no cover artwork",
+      "status": "failed",
+      "reason": "Publisher has no cover artwork",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2007-1",
+      "title": "アサッテの人",
+      "isbn13": "9784062142144",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000184006",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062142144 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062142144",
+        "pageTitle": "アサッテの人",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000184006",
+        "htmlSHA256": "02835fd1666af8cea9ac86bde52e35603fd66b9f9482cd485a88a054da3297e7",
+        "htmlFetchedAt": "2026-12-13T16:24:34.500554+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000184006/3NagnVSr8TFbKF5H2H1KzK57tlBRXaC6lw2FQzeh.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:42.504009+00:00",
+        "coverSHA256": "adf9baf33bc4c2162c8d851d2feb9eefb8cfab19f1d167ef71c617fac5fd2fec",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          710
+        ],
+        "coverBytes": 33403,
+        "descriptionCharacters": 222,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "akutagawa-2007-2",
+      "title": "乳と卵",
+      "isbn13": "9784163270104",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163270104",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163270104 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163270104",
+        "pageTitle": "乳と卵",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163270104",
+        "htmlSHA256": "97243fd2d77d85959d8db18175760b809889142205f699c25eaf43daa0c6ee5e",
+        "htmlFetchedAt": "2026-12-13T16:20:00.207255+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/e/5/480/img_e564c349080b3c059454228a4ed45317152929.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:08.817356+00:00",
+        "coverSHA256": "5189f808907c68798007dc8ddd48a157b868cb96cf0fe688526a81b3cee9c177",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          699
+        ],
+        "coverBytes": 47379,
+        "descriptionCharacters": 61,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2008-1",
+      "title": "時が滲む朝",
+      "isbn13": "9784163273600",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163273600",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163273600 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163273600",
+        "pageTitle": "時が滲む朝",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163273600",
+        "htmlSHA256": "6e2b9d2165642ecf6ee5786e05007a17ba1dd4a40eb25d751ad13618edb47ff6",
+        "htmlFetchedAt": "2026-12-13T16:20:00.229668+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/5/c/480/img_5c358d1fe61d3f7d1726c9bfe80926e2294056.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:08.920790+00:00",
+        "coverSHA256": "4fa3875e49298d08d39f0a51dba35b8fd61b96dac60b2a0f243db584871ccd2c",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          695
+        ],
+        "coverBytes": 101033,
+        "descriptionCharacters": 61,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2008-2",
+      "title": "ポトスライムの舟",
+      "isbn13": "9784062152877",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000185062",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062152877 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062152877",
+        "pageTitle": "ポトスライムの舟",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000185062",
+        "htmlSHA256": "57b2849f8a5680a70660b0bd770b512c619beb071824a18e8aed5aa14a8a6df3",
+        "htmlFetchedAt": "2026-12-13T16:24:34.572518+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000185062/ygxSfs7YYl4sFHoImQcQBFPVT2ykMGLFBLJOSkQy.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:42.649028+00:00",
+        "coverSHA256": "c40f4a6b55c1e4286717fbf371d6688044fe126d57ec7955b0b4887909f07976",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          500,
+          737
+        ],
+        "coverBytes": 75046,
+        "descriptionCharacters": 160,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "akutagawa-2009-1",
+      "title": "終の住処",
+      "isbn13": "9784103177111",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/317711/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2010-1",
+      "title": "乙女の密告",
+      "isbn13": "9784103276616",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/327661/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2010-2",
+      "title": "苦役列車",
+      "isbn13": "9784103032328",
+      "sourceURL": "https://www.shinchosha.co.jp/book/303232/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103032328 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784103032328",
+        "pageTitle": "苦役列車",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/303232/",
+        "htmlSHA256": "18b2988e3f1b99d6073d15d11b0603b227af3d7b2ef85565c2451f50b86a72bb",
+        "htmlFetchedAt": "2026-12-13T16:20:00.149473+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/303232/303232_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:08.904824+00:00",
+        "coverSHA256": "696e31d798a570778066cb4b5947669334ac0cc1edb8230eee4cfa1c79769e41",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          338,
+          500
+        ],
+        "coverBytes": 21310,
+        "descriptionCharacters": 153,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "akutagawa-2010-3",
+      "title": "きことわ",
+      "isbn13": "9784103284628",
+      "sourceURL": "https://www.shinchosha.co.jp/book/328462/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103284628 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784103284628",
+        "pageTitle": "きことわ",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/328462/",
+        "htmlSHA256": "ed64d9b225a93c9cdc198576a5b16a2ff2d33b645d6d25823be82363d5b15606",
+        "htmlFetchedAt": "2026-12-13T16:20:00.350624+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/328462/328462_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.044709+00:00",
+        "coverSHA256": "5f61de835138d535f8018da3db711aab780e6a4b2c03142c683673681d2e3f0e",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          340,
+          500
+        ],
+        "coverBytes": 49582,
+        "descriptionCharacters": 152,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "akutagawa-2011-1",
+      "title": "共喰い",
+      "isbn13": "9784087714470",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2011-2",
+      "title": "道化師の蝶",
+      "isbn13": "9784062175616",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000187320",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062175616 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062175616",
+        "pageTitle": "道化師の蝶",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000187320",
+        "htmlSHA256": "1dd2e85af937bc6217069cce10d8a769d76a2b35a21a995aec14b15c4377da84",
+        "htmlFetchedAt": "2026-12-13T16:20:00.125432+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000187320/StlQ7ly8nOzXXxfrYktKOpIB1TAQe0vIS864EvvP.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:01.998835+00:00",
+        "coverSHA256": "1c696214723f2010eb9e6f594db1661f077d33b0ab0e568c655b81be06012152",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          927
+        ],
+        "coverBytes": 117024,
+        "descriptionCharacters": 289,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "akutagawa-2012-1",
+      "title": "冥土めぐり",
+      "isbn13": "9784309021225",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309021225/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309021225 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784309021225",
+        "pageTitle": "冥土めぐり",
+        "htmlFinalURL": "https://www.kawade.co.jp/np/isbn/9784309021225/",
+        "htmlSHA256": "e1a97b384e8865010011415e761369906b197c91c4e3355fe05252204effd0c6",
+        "htmlFetchedAt": "2026-12-13T16:20:00.060686+00:00",
+        "coverFinalURL": "https://www.kawade.co.jp/img/cover_l/9784309021225.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.069320+00:00",
+        "coverSHA256": "0aa2e58bfbce24f65d45588bf6cc9727a5c1747b341a2d49d7c2aa4e687f8bda",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          216,
+          316
+        ],
+        "coverBytes": 99849,
+        "descriptionCharacters": 88,
+        "descriptionSelector": "#bookcnt"
+      }
+    },
+    {
+      "id": "akutagawa-2012-2",
+      "title": "abさんご",
+      "isbn13": "9784163820002",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163820002",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163820002 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163820002",
+        "pageTitle": "abさんご",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163820002",
+        "htmlSHA256": "ce7cb37ec5021e9117c854b0057ef00a09be7c8b0c7e139fbf8dc0018ad416b8",
+        "htmlFetchedAt": "2026-12-13T16:20:00.380284+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/f/6/480/img_f6fe409c65aaf8a39b8025e8edd7f246122285.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.090169+00:00",
+        "coverSHA256": "a97cbb6957fdbe9d76aa3af3561a80e30bac2b08a7ddd50fc7feab03ed614959",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          691
+        ],
+        "coverBytes": 35206,
+        "descriptionCharacters": 533,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2013-1",
+      "title": "爪と目",
+      "isbn13": "9784103345114",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/334511/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2013-2",
+      "title": "穴",
+      "isbn13": "9784103336426",
+      "sourceURL": "https://www.shinchosha.co.jp/book/333642/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103336426 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784103336426",
+        "pageTitle": "穴",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/333642/",
+        "htmlSHA256": "7ad9b91631617ab22dc038bb1f8eb3f031bc69ff58d186f8d4af889989ac8196",
+        "htmlFetchedAt": "2026-12-13T16:20:00.639683+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/333642/333642_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.195431+00:00",
+        "coverSHA256": "7f2326c6b2bb9054637f35d00b1c277528aaaacea4e3691a948dd11f1746fd4f",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          342,
+          500
+        ],
+        "coverBytes": 53700,
+        "descriptionCharacters": 150,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "akutagawa-2014-1",
+      "title": "春の庭",
+      "isbn13": "9784163901015",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163901015",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163901015 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163901015",
+        "pageTitle": "春の庭",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163901015",
+        "htmlSHA256": "411206775855bec02b29a7e5266c4b355fc9c81f1f5cf50b47354bb561884657",
+        "htmlFetchedAt": "2026-12-13T16:20:00.678730+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/8/6/480/img_86a799f4b1e715e880357c123257dbd03864769.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.157823+00:00",
+        "coverSHA256": "710f0420599e427f352e78093f29077ee7e38d211fb6f87b449eb630e51fb887",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          695
+        ],
+        "coverBytes": 111342,
+        "descriptionCharacters": 230,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2014-2",
+      "title": "九年前の祈り",
+      "isbn13": "9784062192927",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000189034",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062192927 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062192927",
+        "pageTitle": "九年前の祈り",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000189034",
+        "htmlSHA256": "d61d379441751d9a59258749dc625163ffd40853f79338889a7dceda532a6b73",
+        "htmlFetchedAt": "2026-12-13T16:20:00.604924+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000189034/Q9jAhKVFE2pJnXnCkC7eIDpOC83mB9gz29XEqZdj.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:01.999086+00:00",
+        "coverSHA256": "1d862f534b0e67895da0135b2b51784790e4da695a22e0c439e9b0d49ad8cad0",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          940
+        ],
+        "coverBytes": 83273,
+        "descriptionCharacters": 226,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "akutagawa-2015-1",
+      "title": "火花",
+      "isbn13": "9784163902302",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163902302",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163902302 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163902302",
+        "pageTitle": "火花",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163902302",
+        "htmlSHA256": "c05e8de1771279f074d34864023a9cc8fd0648e99a97029e0d5ae85f32afbad1",
+        "htmlFetchedAt": "2026-12-13T16:20:00.703281+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/c/4/480/img_c42d99dd1230626954f38a8a3d631f15790400.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.128192+00:00",
+        "coverSHA256": "f57f3bf95195e4a2c2670a71125a8ee3751b9e3ac9fe9dbf3b0f1a518dd98b54",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          688
+        ],
+        "coverBytes": 106660,
+        "descriptionCharacters": 149,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2015-2",
+      "title": "スクラップ・アンド・ビルド",
+      "isbn13": "9784163903408",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163903408",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163903408 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163903408",
+        "pageTitle": "スクラップ・アンド・ビルド",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163903408",
+        "htmlSHA256": "088b549e5a1387e50e70f3ae8bd9811b2e98650d9fb8f4050008234641e0e217",
+        "htmlFetchedAt": "2026-12-13T16:20:00.800329+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/7/e/480/img_7e2c41b48dbc2968f6735685bc02d62c1240560.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.231672+00:00",
+        "coverSHA256": "16c142e5c2a02029ab90d449f6c5531701947a0eafa647b69411cac8fd433a2f",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          689
+        ],
+        "coverBytes": 85846,
+        "descriptionCharacters": 145,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2015-3",
+      "title": "異類婚姻譚",
+      "isbn13": "9784062199001",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000189633",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062199001 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062199001",
+        "pageTitle": "異類婚姻譚",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000189633",
+        "htmlSHA256": "1f6a0c52a5cd592bf8c2e7600d36f808e087c15a75bfe3f844dc5f96e91ff490",
+        "htmlFetchedAt": "2026-12-13T16:20:00.652184+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000189633/DYiMquVGXMSXM4gRHRSSUoWKcDPAOQUjO1o10X1W.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:02.183885+00:00",
+        "coverSHA256": "3de8697218547ed067ca6fb0f708a918d6dbbd31d593e670e7a197986d0e68e8",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          944
+        ],
+        "coverBytes": 31082,
+        "descriptionCharacters": 146,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "akutagawa-2015-4",
+      "title": "死んでいない者",
+      "isbn13": "9784163904122",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163904122",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163904122 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163904122",
+        "pageTitle": "死んでいない者",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163904122",
+        "htmlSHA256": "4190a21298c9f7618e5a33355f5856196d71db4f3fbb809a2ae671ef967f5c2b",
+        "htmlFetchedAt": "2026-12-13T16:20:00.861837+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/9/2/480/img_9277859d80f9ea5b8694390ea47681de737736.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.231879+00:00",
+        "coverSHA256": "e5296809135a65873daecd49c4dfe63143489d0e26f77cfa6d35375499d03cce",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          693
+        ],
+        "coverBytes": 94934,
+        "descriptionCharacters": 124,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2016-1",
+      "title": "コンビニ人間",
+      "isbn13": "9784163906188",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163906188",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163906188 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163906188",
+        "pageTitle": "コンビニ人間",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163906188",
+        "htmlSHA256": "371106003cc5dd3a6bf696cf74e499c23db0e82cff23c312e9062d98c9f620ea",
+        "htmlFetchedAt": "2026-12-13T16:20:00.901841+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/6/6/480/img_6663d32d659a067806075a109135fdb3926234.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.180112+00:00",
+        "coverSHA256": "16325353697b880b3228a0c8e14ccc1451ae9add6f5fc8030979511428b7b7f8",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          695
+        ],
+        "coverBytes": 135191,
+        "descriptionCharacters": 366,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2016-2",
+      "title": "しんせかい",
+      "isbn13": "9784103503613",
+      "sourceURL": "https://www.shinchosha.co.jp/book/350361/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103503613 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784103503613",
+        "pageTitle": "しんせかい",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/350361/",
+        "htmlSHA256": "4610710dbdc4f481723204fac3e60e28bee5af188035a27a0238fdf5cf2cd8f7",
+        "htmlFetchedAt": "2026-12-13T16:20:01.238492+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/350361/350361_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.243555+00:00",
+        "coverSHA256": "4b7bde7921136b3a03e319d7620babfc68c9eba3dcbcff552f11c20fdb74a9de",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          337,
+          500
+        ],
+        "coverBytes": 104680,
+        "descriptionCharacters": 159,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "akutagawa-2017-1",
+      "title": "影裏",
+      "isbn13": "9784163907284",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163907284",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163907284 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163907284",
+        "pageTitle": "影裏",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163907284",
+        "htmlSHA256": "788d845e976a1481c3314c4d7402f171db4dea61e8787adc5815d5991b686d03",
+        "htmlFetchedAt": "2026-12-13T16:20:01.182326+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/9/1/480/img_91ca9d63cd640746afb0cd105cd0d796791687.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.214135+00:00",
+        "coverSHA256": "9d536b1e1a9f168e1dac2f3650c14dbc5091c868f47f8af2181b2652fcc4eb3f",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          737
+        ],
+        "coverBytes": 130052,
+        "descriptionCharacters": 180,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2017-2",
+      "title": "百年泥",
+      "isbn13": "9784103515319",
+      "sourceURL": "https://www.shinchosha.co.jp/book/351531/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103515319 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784103515319",
+        "pageTitle": "百年泥",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/351531/",
+        "htmlSHA256": "eaa225e6c75d5324eeb0dfef44168a848de86b099bf356dfa67c9adf9ac5cbbe",
+        "htmlFetchedAt": "2026-12-13T16:20:01.258353+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/351531/351531_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.399589+00:00",
+        "coverSHA256": "6637c7375daabe5e1743fdbdca7d9796a131ade3ade2a94a52aae5330574c6c2",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          405,
+          600
+        ],
+        "coverBytes": 208769,
+        "descriptionCharacters": 156,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "akutagawa-2017-3",
+      "title": "おらおらでひとりいぐも",
+      "isbn13": "9784309026374",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309026374/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309026374 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784309026374",
+        "pageTitle": "おらおらでひとりいぐも",
+        "htmlFinalURL": "https://www.kawade.co.jp/np/isbn/9784309026374/",
+        "htmlSHA256": "1f20c73ebbf580d4fcba3e0ff943bcab438a26c01b3053b865cb6be5340b16f9",
+        "htmlFetchedAt": "2026-12-13T16:20:00.822754+00:00",
+        "coverFinalURL": "https://www.kawade.co.jp/img/cover_l/9784309026374.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.282184+00:00",
+        "coverSHA256": "e9bf7a80ec638fd8efe899006a8a427a096f99e7524fa9bd9405bb4e76f37a6a",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          329,
+          480
+        ],
+        "coverBytes": 51164,
+        "descriptionCharacters": 417,
+        "descriptionSelector": "#bookcnt"
+      }
+    },
+    {
+      "id": "akutagawa-2018-1",
+      "title": "送り火",
+      "isbn13": "9784163908731",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163908731",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163908731 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163908731",
+        "pageTitle": "送り火",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163908731",
+        "htmlSHA256": "e7f66f87be363c664cd74ed2b9410861b4cf18b29d26b7aaf7b9566b47b77262",
+        "htmlFetchedAt": "2026-12-13T16:20:01.450121+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/c/e/480/img_ce8e4ccdd29849b17c62b79b576882ce2151983.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.324338+00:00",
+        "coverSHA256": "35037c34c089a690dc3869bf8d9933e4baa66a0cad3473c0eeb9986ec48cc498",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          689
+        ],
+        "coverBytes": 63967,
+        "descriptionCharacters": 511,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2018-2",
+      "title": "ニムロッド",
+      "isbn13": "9784065143476",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000319220",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065143476 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065143476",
+        "pageTitle": "ニムロッド",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000319220",
+        "htmlSHA256": "4af9a809958b045d41d947ac42352b71552b4828487d1aee7bbf90d2da612a7f",
+        "htmlFetchedAt": "2026-12-13T16:26:00.525872+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000319220/dLrYJvyWpCopieOV8QzMTmNip3WRgeCdxisOONSQ.jpg",
+        "coverFetchedAt": "2026-12-13T16:27:30.919951+00:00",
+        "coverSHA256": "d98c45e25c7c2b6208cce95f6074aa0d901aeb44edfe74b8e4d4c3e6b68ecc84",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          954
+        ],
+        "coverBytes": 38676,
+        "descriptionCharacters": 216,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "akutagawa-2018-3",
+      "title": "1R1分34秒",
+      "isbn13": "9784103522713",
+      "sourceURL": "https://www.shinchosha.co.jp/book/352271/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103522713 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784103522713",
+        "pageTitle": "1R1分34秒",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/352271/",
+        "htmlSHA256": "578466e24fa55ffea4dd0ccb2414fc4dcf1c44d8fdc3e41d903fce13e6cef493",
+        "htmlFetchedAt": "2026-12-13T16:20:01.274749+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/352271/352271_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.418485+00:00",
+        "coverSHA256": "9aaa9c09cf6185a9e041f75480309cc6ec8cf157c54ae894e02ecb46b34d3080",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          439,
+          600
+        ],
+        "coverBytes": 152072,
+        "descriptionCharacters": 151,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "akutagawa-2019-1",
+      "title": "むらさきのスカートの女",
+      "isbn13": "9784022516121",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2019-2",
+      "title": "背高泡立草",
+      "isbn13": "9784087717105",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771710-5",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2020-1",
+      "title": "首里の馬",
+      "isbn13": "9784103533818",
+      "sourceURL": "https://www.shinchosha.co.jp/book/353381/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103533818 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784103533818",
+        "pageTitle": "首里の馬",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/353381/",
+        "htmlSHA256": "59f1387bcbc45833813c8ac4c6bc88890591334da8cb75a24659fd42496cc970",
+        "htmlFetchedAt": "2026-12-13T16:20:01.325406+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/353381/353381_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.554230+00:00",
+        "coverSHA256": "a27dd6126611d5c376b030dd44f8e4981d640c3624535df7acfcea42a497304c",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          405,
+          600
+        ],
+        "coverBytes": 251350,
+        "descriptionCharacters": 152,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "akutagawa-2020-2",
+      "title": "破局",
+      "isbn13": "9784309029054",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309029054/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309029054 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784309029054",
+        "pageTitle": "破局",
+        "htmlFinalURL": "https://www.kawade.co.jp/np/isbn/9784309029054/",
+        "htmlSHA256": "7862fdca4df18c85125d3b532c902c6f4c7b73ff1977b77ce26e596628a93272",
+        "htmlFetchedAt": "2026-12-13T16:20:01.093246+00:00",
+        "coverFinalURL": "https://www.kawade.co.jp/img/cover_l/9784309029054.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.945107+00:00",
+        "coverSHA256": "75814cef94159f4eef64de005f054caac84ed015f0a300050bf659c5467987fb",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          500,
+          721
+        ],
+        "coverBytes": 204091,
+        "descriptionCharacters": 93,
+        "descriptionSelector": "#bookcnt"
+      }
+    },
+    {
+      "id": "akutagawa-2020-3",
+      "title": "推し、燃ゆ",
+      "isbn13": "9784309029160",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309029160/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309029160 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784309029160",
+        "pageTitle": "推し、燃ゆ",
+        "htmlFinalURL": "https://www.kawade.co.jp/np/isbn/9784309029160/",
+        "htmlSHA256": "e84d6ba8698f43648549c238d33cec6fa3972d2ed8de67d32f40ef996f9830a7",
+        "htmlFetchedAt": "2026-12-13T16:20:01.106342+00:00",
+        "coverFinalURL": "https://www.kawade.co.jp/img/cover_l/9784309029160.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.588709+00:00",
+        "coverSHA256": "e96547335deba84687f35c180ba16b5505ae1f4208ba66cf03c4127eacd16e5f",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          500,
+          783
+        ],
+        "coverBytes": 141404,
+        "descriptionCharacters": 116,
+        "descriptionSelector": "#bookcnt"
+      }
+    },
+    {
+      "id": "akutagawa-2021-1",
+      "title": "貝に続く場所にて",
+      "isbn13": "9784065241882",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000353872",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065241882 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065241882",
+        "pageTitle": "貝に続く場所にて",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000353872",
+        "htmlSHA256": "b2bac40b9713338b42aeb3901cba29ad4e036de18bd00d6baae6f0a8fc9524cf",
+        "htmlFetchedAt": "2026-12-13T16:20:01.318384+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000353872/IqcpWa2fbvTKjGxQh08BZ8b645U3ryhkdtxPAPo3.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:02.352922+00:00",
+        "coverSHA256": "503fcc7c29f1e46818512f5a7988df00b254eaedf84bc44c78f694ff09c58e70",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          945
+        ],
+        "coverBytes": 71172,
+        "descriptionCharacters": 131,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "akutagawa-2021-2",
+      "title": "彼岸花が咲く島",
+      "isbn13": "9784163913902",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163913902",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163913902 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163913902",
+        "pageTitle": "彼岸花が咲く島",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163913902",
+        "htmlSHA256": "84c934a8f901f7f477b38bd36b41350f9833bc6d5979a155a3335ec12363b599",
+        "htmlFetchedAt": "2026-12-13T16:20:01.974225+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/e/7/480/img_e736edaa30de8dac08a6ed3f3d0c92f01609640.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.576452+00:00",
+        "coverSHA256": "75794cdaf62c9ba6643f91d6cc6680029229908e72090fab0433f700b6b1d675",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          694
+        ],
+        "coverBytes": 85037,
+        "descriptionCharacters": 79,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2021-3",
+      "title": "ブラックボックス",
+      "isbn13": "9784065273654",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000363291",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065273654 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065273654",
+        "pageTitle": "ブラックボックス",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000363291",
+        "htmlSHA256": "7ec81bab698666bce546ca153d364d60e05a1be760076d22be8ee16ba6ca0f95",
+        "htmlFetchedAt": "2026-12-13T16:20:01.508022+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000363291/XCqXqFdC12NgEdfMfZ1BXNfSWGXWwAahfmfP4kb5.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:40.623732+00:00",
+        "coverSHA256": "06dfa1fef417d8ba5d94aafe5f82ccf76df45437d84103d84e3f70c35c903a43",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          934
+        ],
+        "coverBytes": 118841,
+        "descriptionCharacters": 239,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "akutagawa-2022-1",
+      "title": "おいしいごはんが食べられますように",
+      "isbn13": "9784065274095",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000363638",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065274095 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065274095",
+        "pageTitle": "おいしいごはんが食べられますように",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000363638",
+        "htmlSHA256": "dd7ce5e649854b41a61bcd386708f5d710664f29b599f864764bb016af8d509d",
+        "htmlFetchedAt": "2026-12-13T16:20:01.651622+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000363638/J4Jn1mAUTJd4yZXtTPEjogrQRiVNjYbwYnDUlykE.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:40.781006+00:00",
+        "coverSHA256": "5e76845137b2d6ad9845886f931cb4ddd653fe194be92fa38641bf35a204ff4e",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          951
+        ],
+        "coverBytes": 48014,
+        "descriptionCharacters": 154,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "akutagawa-2022-2",
+      "title": "この世の喜びよ",
+      "isbn13": "9784065296837",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000370361",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065296837 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065296837",
+        "pageTitle": "この世の喜びよ",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000370361",
+        "htmlSHA256": "b7b6689c5c5b2cb1ffa5e2e0658e8f74f820a4f12c74de224e7cd8c195d6600a",
+        "htmlFetchedAt": "2026-12-13T16:26:00.531362+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000370361/xp7WBhznMMPVSNCEZEqGOyDKLH9FCDMJ6za67YCj.jpg",
+        "coverFetchedAt": "2026-12-13T16:27:30.756763+00:00",
+        "coverSHA256": "858ec0849eb082c2f0cc3febaf1c168fee4273ff9705a54974415c6c56ce1c26",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          934
+        ],
+        "coverBytes": 38713,
+        "descriptionCharacters": 387,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "akutagawa-2022-3",
+      "title": "荒地の家族",
+      "isbn13": "9784103541127",
+      "sourceURL": "https://www.shinchosha.co.jp/book/354112/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103541127 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784103541127",
+        "pageTitle": "荒地の家族",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/354112/",
+        "htmlSHA256": "5c14da56ee3f1c5c66cbf45dfbdbe128fd9c1ee3e88ce51d7df73a4580a76716",
+        "htmlFetchedAt": "2026-12-13T16:20:01.875766+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/354112/354112_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.688415+00:00",
+        "coverSHA256": "86e76eb1554342949e822435e1c5dd6e75d58cb134374d36e898527300af1533",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          405,
+          600
+        ],
+        "coverBytes": 167346,
+        "descriptionCharacters": 153,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "akutagawa-2023-1",
+      "title": "ハンチバック",
+      "isbn13": "9784163917122",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163917122",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163917122 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163917122",
+        "pageTitle": "ハンチバック",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163917122",
+        "htmlSHA256": "653df0e29d99b0b3f832f0c5901d912b75ec32458c90864ba99b326aca2a8e60",
+        "htmlFetchedAt": "2026-12-13T16:20:02.217310+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/8/e/480/img_8eae81001c74b26a2516f02fd91ca2d3221572.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.602829+00:00",
+        "coverSHA256": "ebcc56e82517f8cd972c1b5b8818237f0512a3104705a356002168377979d4c3",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          744
+        ],
+        "coverBytes": 47398,
+        "descriptionCharacters": 148,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "akutagawa-2023-2",
+      "title": "東京都同情塔",
+      "isbn13": "9784103555117",
+      "sourceURL": "https://www.shinchosha.co.jp/book/355511/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103555117 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784103555117",
+        "pageTitle": "東京都同情塔",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/355511/",
+        "htmlSHA256": "e192aa6a066fae72b44ce56e5188d48dd829fb0db85b300c886b1c2d21d823eb",
+        "htmlFetchedAt": "2026-12-13T16:20:01.698908+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/355511/355511_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.872591+00:00",
+        "coverSHA256": "c0aae91cb96ee2879f95ce0b3660338d0eb10e1349a6203a6fc866557d4dadde",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          405,
+          600
+        ],
+        "coverBytes": 184864,
+        "descriptionCharacters": 149,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "akutagawa-2024-1",
+      "title": "サンショウウオの四十九日",
+      "isbn13": "9784103557319",
+      "sourceURL": "https://www.shinchosha.co.jp/book/355731/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103557319 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784103557319",
+        "pageTitle": "サンショウウオの四十九日",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/355731/",
+        "htmlSHA256": "234043607643bdbc85e5a51509f0e15a6712df06722283d7a7af4206fd121279",
+        "htmlFetchedAt": "2026-12-13T16:20:01.710656+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/355731/355731_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.736179+00:00",
+        "coverSHA256": "8b1eff676088bf9d91bdfffc244132a267c565a27bd76d486158530895f89838",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          402,
+          600
+        ],
+        "coverBytes": 36097,
+        "descriptionCharacters": 150,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "akutagawa-2024-2",
+      "title": "バリ山行",
+      "isbn13": "9784065369609",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000398207",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065369609 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065369609",
+        "pageTitle": "バリ山行",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000398207",
+        "htmlSHA256": "8d707259bf0c382a554e2c21e9b59244db33348ffda10004d0e55c6c52cc394b",
+        "htmlFetchedAt": "2026-12-13T16:20:01.775311+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000398207/QpD1AX0ZrYrtEOU1PECJ8cWz5StG4FP8CnvFuZVF.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:02.624842+00:00",
+        "coverSHA256": "aab0d71f8efb4dcaf547b0066b6be55b3a2ef518eba82acbf20675c748a6399f",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          947
+        ],
+        "coverBytes": 124418,
+        "descriptionCharacters": 360,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "akutagawa-2024-3",
+      "title": "DTOPIA",
+      "isbn13": "9784309039282",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309039282/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309039282 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784309039282",
+        "pageTitle": "ＤＴＯＰＩＡ",
+        "htmlFinalURL": "https://www.kawade.co.jp/np/isbn/9784309039282/",
+        "htmlSHA256": "3a33e2f7ad583b6a8e8cec6886b25836d6e8706c67494467863b514e8954f046",
+        "htmlFetchedAt": "2026-12-13T16:20:01.722386+00:00",
+        "coverFinalURL": "https://www.kawade.co.jp/img/cover_l/9784309039282.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.991018+00:00",
+        "coverSHA256": "3fea6cc354768b1b35ee986789f3fe59e4be55e871666a34a717d1ddfec4f543",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          500,
+          724
+        ],
+        "coverBytes": 287991,
+        "descriptionCharacters": 656,
+        "descriptionSelector": "#bookcnt"
+      }
+    },
+    {
+      "id": "akutagawa-2024-4",
+      "title": "ゲーテはすべてを言った",
+      "isbn13": "9784022520395",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 502: https://publications.asahi.com/product/25150.html",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2025-1",
+      "title": "時の家",
+      "isbn13": "9784065412275",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000419253",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065412275 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065412275",
+        "pageTitle": "時の家",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000419253",
+        "htmlSHA256": "996c8c71e47a5e7907aa99b465626603615df3d1db6eb3f1ac3fd48ffe384ba7",
+        "htmlFetchedAt": "2026-12-13T16:20:02.374660+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000419253/8hDmUf61qMAZFd6tdhWZCU08udRm0S5Gls3VkQk4.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:40.792290+00:00",
+        "coverSHA256": "ce86ea38f98571ff2bedd0ceef4efe9a340346a10328cb10ad0d5b0fe7901b1c",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          936
+        ],
+        "coverBytes": 100291,
+        "descriptionCharacters": 116,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "akutagawa-2025-2",
+      "title": "叫び",
+      "isbn13": "9784103567516",
+      "sourceURL": "https://www.shinchosha.co.jp/book/356751/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103567516 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784103567516",
+        "pageTitle": "叫び",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/356751/",
+        "htmlSHA256": "7121b76f51268117619eb81a48d923775d92e34e3573a542ec808b027cf34284",
+        "htmlFetchedAt": "2026-12-13T16:20:02.887563+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/356751/356751_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:09.983163+00:00",
+        "coverSHA256": "75442e2be5f944b66d8e1bbab9795704cfc6c34e852fd5b9a083a19717baca54",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          397,
+          600
+        ],
+        "coverBytes": 50551,
+        "descriptionCharacters": 150,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "akutagawa-2026-1",
+      "title": "ゾンビ回収婦",
+      "isbn13": "9784065441121",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000428611",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065441121 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065441121",
+        "pageTitle": "ゾンビ回収婦",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000428611",
+        "htmlSHA256": "460ea5e860fde8c5d97dcf48747b2450cfe85f62c16dcb564b7d891f0d516912",
+        "htmlFetchedAt": "2026-12-13T16:20:02.294070+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000428611/lRoM2Ysu6vT8xyck7BTfBkgcYSBXamqrqZer9nee.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:02.721362+00:00",
+        "coverSHA256": "64fb18bb8a1cb4bef271a268841bfe403f4f11d0b3e9aa599db317bd3bf4b4a3",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          930
+        ],
+        "coverBytes": 82183,
+        "descriptionCharacters": 242,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    }
+  ],
+  "counts": {
+    "updated": 55,
+    "source-only": 0,
+    "unresolved": 9,
+    "failed": 1
+  },
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "inputSHA256": "3f00cdc29197d60e4c0f093bea4cb8e12665aba062e38bd5e7aa93097b10f25c",
+  "manifestSHA256": "290d3b518e455615d62d2ee34582950dee52ea3856f56fb0b4c5d316a63c1bd0",
+  "synopsisRulesSHA256": "8bda83257a362a451ce850b64286e3d7acc1b0c6f9064786512c557317040528",
+  "extractorSHA256": "f8ecb7bb6273111b0b6ae40b9482f38e174f548bd175d0649ab46496f3b7cfb3"
+}

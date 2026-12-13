@@ -1,0 +1,463 @@
+{
+  "shelfID": "jp.akutagawa.2000-2026",
+  "policy": "Preserve editions and all metadata except sourceURL, coverImageURL and bookDescription. URLs reviewed by Codex; extraction uses fixed code.",
+  "books": [
+    {
+      "id": "akutagawa-2000-1",
+      "isbn13": "9784062103794",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000180233",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062103794 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000180233"
+    },
+    {
+      "id": "akutagawa-2000-2",
+      "isbn13": "9784163193304",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163193304",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163193304 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163193304"
+    },
+    {
+      "id": "akutagawa-2000-3",
+      "isbn13": "9784062106351",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000180484",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062106351 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000180484"
+    },
+    {
+      "id": "akutagawa-2000-4",
+      "isbn13": "9784163198903",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163198903",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163198903 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163198903"
+    },
+    {
+      "id": "akutagawa-2001-1",
+      "isbn13": "9784163205007",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163205007",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163205007 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163205007"
+    },
+    {
+      "id": "akutagawa-2001-2",
+      "isbn13": "9784163206509",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163206509",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163206509 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163206509"
+    },
+    {
+      "id": "akutagawa-2002-1",
+      "isbn13": "9784163211800",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163211800",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163211800 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163211800"
+    },
+    {
+      "id": "akutagawa-2002-2",
+      "isbn13": "9784163217604",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163217604",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163217604 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163217604"
+    },
+    {
+      "id": "akutagawa-2003-1",
+      "isbn13": "9784163223407",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163223407",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163223407 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163223407"
+    },
+    {
+      "id": "akutagawa-2003-2",
+      "isbn13": "9784309015705",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309015705/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309015705 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309015705/"
+    },
+    {
+      "id": "akutagawa-2003-3",
+      "isbn13": "9784087746839",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-774683-9&mode=1",
+      "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-774683-9&mode=1"
+    },
+    {
+      "id": "akutagawa-2004-1",
+      "isbn13": "9784163234601",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163234601",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163234601 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163234601"
+    },
+    {
+      "id": "akutagawa-2004-2",
+      "isbn13": "9784062127936",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000182594",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062127936 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000182594"
+    },
+    {
+      "id": "akutagawa-2005-1",
+      "isbn13": "9784104588046",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/458804/",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/458804/"
+    },
+    {
+      "id": "akutagawa-2005-2",
+      "isbn13": "9784163248509",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163248509",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163248509 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163248509"
+    },
+    {
+      "id": "akutagawa-2006-1",
+      "isbn13": "9784163254005",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163254005",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163254005 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163254005"
+    },
+    {
+      "id": "akutagawa-2006-2",
+      "isbn13": "9784309018089",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309018089/",
+      "note": "公式候補の抽出・検証に失敗。既存3項目を保持。Publisher has no cover artwork",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309018089/"
+    },
+    {
+      "id": "akutagawa-2007-1",
+      "isbn13": "9784062142144",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000184006",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062142144 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000184006"
+    },
+    {
+      "id": "akutagawa-2007-2",
+      "isbn13": "9784163270104",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163270104",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163270104 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163270104"
+    },
+    {
+      "id": "akutagawa-2008-1",
+      "isbn13": "9784163273600",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163273600",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163273600 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163273600"
+    },
+    {
+      "id": "akutagawa-2008-2",
+      "isbn13": "9784062152877",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000185062",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062152877 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000185062"
+    },
+    {
+      "id": "akutagawa-2009-1",
+      "isbn13": "9784103177111",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/317711/",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/317711/"
+    },
+    {
+      "id": "akutagawa-2010-1",
+      "isbn13": "9784103276616",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/327661/",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/327661/"
+    },
+    {
+      "id": "akutagawa-2010-2",
+      "isbn13": "9784103032328",
+      "sourceURL": "https://www.shinchosha.co.jp/book/303232/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103032328 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/303232/"
+    },
+    {
+      "id": "akutagawa-2010-3",
+      "isbn13": "9784103284628",
+      "sourceURL": "https://www.shinchosha.co.jp/book/328462/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103284628 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/328462/"
+    },
+    {
+      "id": "akutagawa-2011-1",
+      "isbn13": "9784087714470",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784087714470",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "akutagawa-2011-2",
+      "isbn13": "9784062175616",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000187320",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062175616 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000187320"
+    },
+    {
+      "id": "akutagawa-2012-1",
+      "isbn13": "9784309021225",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309021225/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309021225 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309021225/"
+    },
+    {
+      "id": "akutagawa-2012-2",
+      "isbn13": "9784163820002",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163820002",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163820002 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163820002"
+    },
+    {
+      "id": "akutagawa-2013-1",
+      "isbn13": "9784103345114",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/334511/",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/334511/"
+    },
+    {
+      "id": "akutagawa-2013-2",
+      "isbn13": "9784103336426",
+      "sourceURL": "https://www.shinchosha.co.jp/book/333642/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103336426 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/333642/"
+    },
+    {
+      "id": "akutagawa-2014-1",
+      "isbn13": "9784163901015",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163901015",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163901015 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163901015"
+    },
+    {
+      "id": "akutagawa-2014-2",
+      "isbn13": "9784062192927",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000189034",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062192927 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000189034"
+    },
+    {
+      "id": "akutagawa-2015-1",
+      "isbn13": "9784163902302",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163902302",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163902302 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163902302"
+    },
+    {
+      "id": "akutagawa-2015-2",
+      "isbn13": "9784163903408",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163903408",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163903408 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163903408"
+    },
+    {
+      "id": "akutagawa-2015-3",
+      "isbn13": "9784062199001",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000189633",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062199001 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000189633"
+    },
+    {
+      "id": "akutagawa-2015-4",
+      "isbn13": "9784163904122",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163904122",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163904122 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163904122"
+    },
+    {
+      "id": "akutagawa-2016-1",
+      "isbn13": "9784163906188",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163906188",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163906188 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163906188"
+    },
+    {
+      "id": "akutagawa-2016-2",
+      "isbn13": "9784103503613",
+      "sourceURL": "https://www.shinchosha.co.jp/book/350361/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103503613 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/350361/"
+    },
+    {
+      "id": "akutagawa-2017-1",
+      "isbn13": "9784163907284",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163907284",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163907284 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163907284"
+    },
+    {
+      "id": "akutagawa-2017-2",
+      "isbn13": "9784103515319",
+      "sourceURL": "https://www.shinchosha.co.jp/book/351531/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103515319 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/351531/"
+    },
+    {
+      "id": "akutagawa-2017-3",
+      "isbn13": "9784309026374",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309026374/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309026374 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309026374/"
+    },
+    {
+      "id": "akutagawa-2018-1",
+      "isbn13": "9784163908731",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163908731",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163908731 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163908731"
+    },
+    {
+      "id": "akutagawa-2018-2",
+      "isbn13": "9784065143476",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000319220",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065143476 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000319220"
+    },
+    {
+      "id": "akutagawa-2018-3",
+      "isbn13": "9784103522713",
+      "sourceURL": "https://www.shinchosha.co.jp/book/352271/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103522713 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/352271/"
+    },
+    {
+      "id": "akutagawa-2019-1",
+      "isbn13": "9784022516121",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784022516121",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "akutagawa-2019-2",
+      "isbn13": "9784087717105",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771710-5",
+      "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771710-5"
+    },
+    {
+      "id": "akutagawa-2020-1",
+      "isbn13": "9784103533818",
+      "sourceURL": "https://www.shinchosha.co.jp/book/353381/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103533818 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/353381/"
+    },
+    {
+      "id": "akutagawa-2020-2",
+      "isbn13": "9784309029054",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309029054/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309029054 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309029054/"
+    },
+    {
+      "id": "akutagawa-2020-3",
+      "isbn13": "9784309029160",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309029160/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309029160 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309029160/"
+    },
+    {
+      "id": "akutagawa-2021-1",
+      "isbn13": "9784065241882",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000353872",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065241882 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000353872"
+    },
+    {
+      "id": "akutagawa-2021-2",
+      "isbn13": "9784163913902",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163913902",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163913902 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163913902"
+    },
+    {
+      "id": "akutagawa-2021-3",
+      "isbn13": "9784065273654",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000363291",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065273654 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000363291"
+    },
+    {
+      "id": "akutagawa-2022-1",
+      "isbn13": "9784065274095",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000363638",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065274095 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000363638"
+    },
+    {
+      "id": "akutagawa-2022-2",
+      "isbn13": "9784065296837",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000370361",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065296837 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000370361"
+    },
+    {
+      "id": "akutagawa-2022-3",
+      "isbn13": "9784103541127",
+      "sourceURL": "https://www.shinchosha.co.jp/book/354112/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103541127 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/354112/"
+    },
+    {
+      "id": "akutagawa-2023-1",
+      "isbn13": "9784163917122",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163917122",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163917122 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163917122"
+    },
+    {
+      "id": "akutagawa-2023-2",
+      "isbn13": "9784103555117",
+      "sourceURL": "https://www.shinchosha.co.jp/book/355511/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103555117 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/355511/"
+    },
+    {
+      "id": "akutagawa-2024-1",
+      "isbn13": "9784103557319",
+      "sourceURL": "https://www.shinchosha.co.jp/book/355731/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103557319 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/355731/"
+    },
+    {
+      "id": "akutagawa-2024-2",
+      "isbn13": "9784065369609",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000398207",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065369609 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000398207"
+    },
+    {
+      "id": "akutagawa-2024-3",
+      "isbn13": "9784309039282",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309039282/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309039282 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309039282/"
+    },
+    {
+      "id": "akutagawa-2024-4",
+      "isbn13": "9784022520395",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 502: https://publications.asahi.com/product/25150.html",
+      "attemptedURL": "https://publications.asahi.com/product/25150.html"
+    },
+    {
+      "id": "akutagawa-2025-1",
+      "isbn13": "9784065412275",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000419253",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065412275 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000419253"
+    },
+    {
+      "id": "akutagawa-2025-2",
+      "isbn13": "9784103567516",
+      "sourceURL": "https://www.shinchosha.co.jp/book/356751/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103567516 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/356751/"
+    },
+    {
+      "id": "akutagawa-2026-1",
+      "isbn13": "9784065441121",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000428611",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065441121 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000428611"
+    }
+  ]
+}
