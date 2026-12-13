@@ -1,0 +1,443 @@
+{
+  "shelfID": "jp.yamamoto-shugoro.1988-2026",
+  "policy": "Retry only 189 unresolved rows; preserve editions, all other metadata, and previous successful updates.",
+  "books": [
+    {
+      "id": "yamamoto-shugoro-1988-1",
+      "isbn13": "9784103606024",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/360602/",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-1988-1",
+        "isbn13": "9784103606024",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/360602/",
+        "attemptedURL": "https://www.shinchosha.co.jp/book/360602/"
+      },
+      "retryResearchURL": "https://www.shinchosha.co.jp/book/360602/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.shinchosha.co.jp/book/360602/"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-1989-1",
+      "isbn13": "9784120017759",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.chuko.co.jp/product/001775/",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-1989-1",
+        "isbn13": "9784120017759",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.chuko.co.jp/product/001775/",
+        "attemptedURL": "https://www.chuko.co.jp/product/001775/"
+      },
+      "retryResearchURL": "https://www.chuko.co.jp/product/001775/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.chuko.co.jp/product/001775/"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-1990-1",
+      "isbn13": "9784106027147",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/602714/",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-1990-1",
+        "isbn13": "9784106027147",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/602714/",
+        "attemptedURL": "https://www.shinchosha.co.jp/book/602714/"
+      },
+      "retryResearchURL": "https://www.shinchosha.co.jp/book/602714/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.shinchosha.co.jp/book/602714/"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-1991-1",
+      "isbn13": "9784152034649",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-1991-1",
+        "isbn13": "9784152034649",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152034649",
+        "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152034649",
+        "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784152034649"
+      },
+      "retryResearchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152034649",
+      "retryResearchResult": {
+        "error": "dict() got multiple values for keyword argument 'status'"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-1992-1",
+      "isbn13": "9784620104478",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-1992-1",
+        "isbn13": "9784620104478",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784620104478",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-1993-1",
+      "isbn13": "9784575231175",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-1993-1",
+        "isbn13": "9784575231175",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784575231175",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-1994-1",
+      "isbn13": "9784087740455",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-1994-1",
+        "isbn13": "9784087740455",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784087740455",
+        "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784087740455"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-1995-1",
+      "isbn13": "9784103314073",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/331407/",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-1995-1",
+        "isbn13": "9784103314073",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/331407/",
+        "attemptedURL": "https://www.shinchosha.co.jp/book/331407/"
+      },
+      "retryResearchURL": "https://www.shinchosha.co.jp/book/331407/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.shinchosha.co.jp/book/331407/"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-1996-1",
+      "isbn13": "9784106027420",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/602742/",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-1996-1",
+        "isbn13": "9784106027420",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/602742/",
+        "attemptedURL": "https://www.shinchosha.co.jp/book/602742/"
+      },
+      "retryResearchURL": "https://www.shinchosha.co.jp/book/602742/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.shinchosha.co.jp/book/602742/"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-1997-2",
+      "isbn13": "9784575232660",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-1997-2",
+        "isbn13": "9784575232660",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784575232660",
+        "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784575232660"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2000-1",
+      "isbn13": "9784048731942",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 候補ページ検証結果: HTTP 404: https://store.kadokawa.co.jp/shop/g/g199999873194/",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-2000-1",
+        "isbn13": "9784048731942",
+        "sourceURL": "https://www.kadokawa.co.jp/product/199999873194/",
+        "note": "公式候補の抽出・検証に失敗。既存3項目を保持。Missing or ambiguous field: .book-text .hide-text",
+        "attemptedURL": "https://www.kadokawa.co.jp/product/199999873194/"
+      },
+      "retryCandidateURL": "https://store.kadokawa.co.jp/shop/g/g199999873194/",
+      "retryResult": "HTTP 404: https://store.kadokawa.co.jp/shop/g/g199999873194/"
+    },
+    {
+      "id": "yamamoto-shugoro-2001-1",
+      "isbn13": "9784104393015",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/439301/",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-2001-1",
+        "isbn13": "9784104393015",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/439301/",
+        "attemptedURL": "https://www.shinchosha.co.jp/book/439301/"
+      },
+      "retryResearchURL": "https://www.shinchosha.co.jp/book/439301/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.shinchosha.co.jp/book/439301/"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2001-2",
+      "isbn13": "9784087752816",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-2001-2",
+        "isbn13": "9784087752816",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784087752816",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2002-2",
+      "isbn13": "9784834250619",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-2002-2",
+        "isbn13": "9784834250619",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784834250619",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2003-1",
+      "isbn13": "9784120033087",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.chuko.co.jp/product/003308/",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-2003-1",
+        "isbn13": "9784120033087",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.chuko.co.jp/product/003308/",
+        "attemptedURL": "https://www.chuko.co.jp/product/003308/"
+      },
+      "retryResearchURL": "https://www.chuko.co.jp/product/003308/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.chuko.co.jp/product/003308/"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2005-1",
+      "isbn13": "9784334924461",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-2005-1",
+        "isbn13": "9784334924461",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784334924461",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2005-2",
+      "isbn13": "9784104750016",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/475001/",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-2005-2",
+        "isbn13": "9784104750016",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/475001/",
+        "attemptedURL": "https://www.shinchosha.co.jp/book/475001/"
+      },
+      "retryResearchURL": "https://www.shinchosha.co.jp/book/475001/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.shinchosha.co.jp/book/475001/"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2006-1",
+      "isbn13": "9784120037054",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.chuko.co.jp/product/003705/",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-2006-1",
+        "isbn13": "9784120037054",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.chuko.co.jp/product/003705/",
+        "attemptedURL": "https://www.chuko.co.jp/product/003705/"
+      },
+      "retryResearchURL": "https://www.chuko.co.jp/product/003705/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.chuko.co.jp/product/003705/"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2007-1",
+      "isbn13": "9784103971078",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/397107/",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-2007-1",
+        "isbn13": "9784103971078",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/397107/",
+        "attemptedURL": "https://www.shinchosha.co.jp/book/397107/"
+      },
+      "retryResearchURL": "https://www.shinchosha.co.jp/book/397107/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.shinchosha.co.jp/book/397107/"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2010-2",
+      "isbn13": "9784087713374",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-2010-2",
+        "isbn13": "9784087713374",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784087713374",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2011-1",
+      "isbn13": "9784103259213",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/325921/",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-2011-1",
+        "isbn13": "9784103259213",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/325921/",
+        "attemptedURL": "https://www.shinchosha.co.jp/book/325921/"
+      },
+      "retryResearchURL": "https://www.shinchosha.co.jp/book/325921/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.shinchosha.co.jp/book/325921/"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2012-1",
+      "isbn13": "9784103317517",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/331751/",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-2012-1",
+        "isbn13": "9784103317517",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/331751/",
+        "attemptedURL": "https://www.shinchosha.co.jp/book/331751/"
+      },
+      "retryResearchURL": "https://www.shinchosha.co.jp/book/331751/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.shinchosha.co.jp/book/331751/"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2014-1",
+      "isbn13": "9784103014744",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/301474/",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-2014-1",
+        "isbn13": "9784103014744",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/301474/",
+        "attemptedURL": "https://www.shinchosha.co.jp/book/301474/"
+      },
+      "retryResearchURL": "https://www.shinchosha.co.jp/book/301474/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.shinchosha.co.jp/book/301474/"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2016-1",
+      "isbn13": "9784087716375",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771637-5",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-2016-1",
+        "isbn13": "9784087716375",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771637-5",
+        "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771637-5"
+      },
+      "retryResearchURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771637-5",
+      "retryResearchResult": {
+        "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771637-5"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2017-1",
+      "isbn13": "9784104190041",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/419004/",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-2017-1",
+        "isbn13": "9784104190041",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/419004/",
+        "attemptedURL": "https://www.shinchosha.co.jp/book/419004/"
+      },
+      "retryResearchURL": "https://www.shinchosha.co.jp/book/419004/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.shinchosha.co.jp/book/419004/"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2018-1",
+      "isbn13": "9784152096791",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-2018-1",
+        "isbn13": "9784152096791",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152096791",
+        "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152096791",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      },
+      "retryResearchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152096791",
+      "retryResearchResult": {
+        "error": "dict() got multiple values for keyword argument 'status'"
+      }
+    },
+    {
+      "id": "yamamoto-shugoro-2019-1",
+      "isbn13": "9784334912567",
+      "sourceURL": "https://books.kobunsha.com/book/b10129503.html",
+      "note": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "previousResearch": {
+        "id": "yamamoto-shugoro-2019-1",
+        "isbn13": "9784334912567",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784334912567",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      },
+      "retryCandidateURL": "https://books.kobunsha.com/book/b10129503.html"
+    }
+  ]
+}

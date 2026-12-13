@@ -1,0 +1,309 @@
+{
+  "shelfID": "jp.yamamoto-shugoro.1988-2026",
+  "books": [
+    {
+      "id": "yamamoto-shugoro-1988-1",
+      "title": "異人たちとの夏",
+      "isbn13": "9784103606024",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/360602/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1989-1",
+      "title": "TUGUMI つぐみ",
+      "isbn13": "9784120017759",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.chuko.co.jp/product/001775/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1990-1",
+      "title": "エトロフ発緊急電",
+      "isbn13": "9784106027147",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/602714/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1991-1",
+      "title": "ダック・コール",
+      "isbn13": "9784152034649",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1992-1",
+      "title": "砂のクロニクル",
+      "isbn13": "9784620104478",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1993-1",
+      "title": "火車",
+      "isbn13": "9784575231175",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1994-1",
+      "title": "一九三四年冬―乱歩",
+      "isbn13": "9784087740455",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1995-1",
+      "title": "閉鎖病棟",
+      "isbn13": "9784103314073",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/331407/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1996-1",
+      "title": "家族狩り",
+      "isbn13": "9784106027420",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/602742/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-1997-2",
+      "title": "ゴサインタン",
+      "isbn13": "9784575232660",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2000-1",
+      "title": "ぼっけえ、きょうてえ",
+      "isbn13": "9784048731942",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 候補ページ検証結果: HTTP 404: https://store.kadokawa.co.jp/shop/g/g199999873194/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2001-1",
+      "title": "五年の梅",
+      "isbn13": "9784104393015",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/439301/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2001-2",
+      "title": "白い薔薇の淵まで",
+      "isbn13": "9784087752816",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2002-2",
+      "title": "泳ぐのに、安全でも適切でもありません",
+      "isbn13": "9784834250619",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2003-1",
+      "title": "覘き小平次",
+      "isbn13": "9784120033087",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.chuko.co.jp/product/003308/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2005-1",
+      "title": "明日の記憶",
+      "isbn13": "9784334924461",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2005-2",
+      "title": "君たちに明日はない",
+      "isbn13": "9784104750016",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/475001/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2006-1",
+      "title": "安徳天皇漂海記",
+      "isbn13": "9784120037054",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.chuko.co.jp/product/003705/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2007-1",
+      "title": "中庭の出来事",
+      "isbn13": "9784103971078",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/397107/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2010-2",
+      "title": "光媒の花",
+      "isbn13": "9784087713374",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2011-1",
+      "title": "ふがいない僕は空を見た",
+      "isbn13": "9784103259213",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/325921/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2012-1",
+      "title": "楽園のカンヴァス",
+      "isbn13": "9784103317517",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/331751/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2014-1",
+      "title": "満願",
+      "isbn13": "9784103014744",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/301474/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2016-1",
+      "title": "ユートピア",
+      "isbn13": "9784087716375",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771637-5",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2017-1",
+      "title": "明るい夜に出かけて",
+      "isbn13": "9784104190041",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/419004/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2018-1",
+      "title": "ゲームの王国 上",
+      "isbn13": "9784152096791",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "yamamoto-shugoro-2019-1",
+      "title": "平場の月",
+      "isbn13": "9784334912567",
+      "sourceURL": "https://books.kobunsha.com/book/b10129503.html",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784334912567",
+        "pageTitle": "平場の月",
+        "htmlFinalURL": "https://books.kobunsha.com/book/b10129503.html",
+        "htmlSHA256": "de0c84835bad72ec937672687c43b3f2ae51f2e75cf2dbb5394ab0cced8c6ed5",
+        "htmlFetchedAt": "2026-12-13T16:46:38.362096+00:00",
+        "coverFinalURL": "https://hondana-image.s3.amazonaws.com/book/image/10129503/d05a7c92-4310-4e80-a2bd-57aee876e6ca.jpg?u=2026113010",
+        "coverFetchedAt": "2026-12-13T16:48:50.909432+00:00",
+        "coverSHA256": "8c8e10d324c0385bf865934593593decb7dddb0aef5c4415ce7ee0c40b550cc4",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          180,
+          261
+        ],
+        "coverBytes": 46255,
+        "descriptionCharacters": 256,
+        "descriptionSelector": "#bookcontent > .wrap.cms"
+      }
+    }
+  ],
+  "counts": {
+    "updated": 1,
+    "source-only": 0,
+    "unresolved": 26,
+    "failed": 0
+  },
+  "inputSHA256": "44573f610a024a29039100e043d69e7db4c1cd99f362f1a607fd12eba30d4b1d",
+  "manifestSHA256": "4af415e321e598c1b23a9390b667f282229d4183324e95d22042570290b7413a",
+  "extractorSHA256": "ba415c8caba44e42b50b2f1b611ec59389d298a86d70c1267805f3ad3951ffeb",
+  "synopsisRulesSHA256": "4eecf2afc89f4fbc6121c820bc631300ffbe777caf46017f4297c0d551f7f4e2",
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "fullBaselineSHA256": "27e11d87f9d680fca64aab23706b3fbacf9912f7659be8643bc81b4d55cd166f",
+  "baselineCommit": "eae84e371ed97738d5006bff3a4f4952343bff23"
+}
