@@ -1,0 +1,470 @@
+{
+  "shelfID": "jp.manga-taisho.2008-2026",
+  "books": [
+    {
+      "id": "manga-taisho-2008",
+      "title": "岳 1",
+      "isbn13": "9784091875716",
+      "sourceURL": null,
+      "resolutionNote": "公式候補の抽出・検証に失敗。既存3項目を保持。Missing or ambiguous product ISBN",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "manga-taisho-2009",
+      "title": "ちはやふる 1",
+      "isbn13": "9784063192391",
+      "sourceURL": "https://www.kodansha.co.jp/comic/products/0000031259",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784063192391 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784063192391",
+        "pageTitle": "ちはやふる（１）",
+        "htmlFinalURL": "https://www.kodansha.co.jp/comic/products/0000031259",
+        "htmlSHA256": "20a681c8ff3b18d0efc089283692c888f1b7b4ab8bf0d9da5861df1268fed933",
+        "htmlFetchedAt": "2026-12-13T16:19:54.104190+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000031259/qaU0TMS4SSFWt7mHEI9xvUF4LZJECx97OY1uP507.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:00.532890+00:00",
+        "coverSHA256": "7a465000947db37f5b73d9d0212b2e8e1f5d1725f79a49ebf4c5e18e472a10e8",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          983
+        ],
+        "coverBytes": 76909,
+        "descriptionCharacters": 198,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "manga-taisho-2010",
+      "title": "テルマエ・ロマエ I",
+      "isbn13": "9784047261273",
+      "sourceURL": "https://www.kadokawa.co.jp/product/200909000408/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784047261273 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784047261273",
+        "pageTitle": "テルマエ・ロマエ　Ｉ",
+        "htmlFinalURL": "https://www.kadokawa.co.jp/product/200909000408/",
+        "htmlSHA256": "0d5c9198240b598df2d20201625e9441fc36a69b1bc966f9c5c3d98aa1489520",
+        "htmlFetchedAt": "2026-12-13T16:19:53.940702+00:00",
+        "coverFinalURL": "https://cdn.kdkw.jp/cover_1000/200909/200909000408.webp",
+        "coverFetchedAt": "2026-12-13T16:29:40.572169+00:00",
+        "coverSHA256": "159033e97c177219699c8307df83d7f6ea5d1b74b16d657fe251d41c7eb57975",
+        "coverContentType": "image/webp",
+        "coverDimensions": [
+          180,
+          259
+        ],
+        "coverBytes": 7186,
+        "descriptionCharacters": 27,
+        "descriptionSelector": ".book-text .hide-text"
+      }
+    },
+    {
+      "id": "manga-taisho-2011",
+      "title": "3月のライオン 1",
+      "isbn13": "9784592145110",
+      "sourceURL": "https://www.hakusensha.co.jp/comicslist/43152/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784592145110 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784592145110",
+        "pageTitle": "３月のライオン 1",
+        "htmlFinalURL": "https://www.hakusensha.co.jp/comicslist/43152/",
+        "htmlSHA256": "d89582d83ef53c246794b186d5fb2b1fd4bed5591b6bdbd3f63807119793257b",
+        "htmlFetchedAt": "2026-12-13T16:19:54.699860+00:00",
+        "coverFinalURL": "https://www.hakusensha.co.jp/wp_hakusensha/postimage/2016/09/lion1.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:00.554655+00:00",
+        "coverSHA256": "66f275c1bb60049c28570a89afa0ce2a5c51d1a2f42b5bf5504c4bffcd10b7b8",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          280,
+          398
+        ],
+        "coverBytes": 53118,
+        "descriptionCharacters": 90,
+        "descriptionSelector": ".detailInnerTxt > p.txt5.mtC:not(.linkStyle3)"
+      }
+    },
+    {
+      "id": "manga-taisho-2012",
+      "title": "銀の匙 Silver Spoon 1",
+      "isbn13": "9784091231802",
+      "sourceURL": "https://shogakukan-comic.jp/book?isbn=9784091231802",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784091231802 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784091231802",
+        "pageTitle": "銀の匙　Ｓｉｌｖｅｒ　Ｓｐｏｏｎ １",
+        "htmlFinalURL": "https://shogakukan-comic.jp/book?isbn=9784091231802",
+        "htmlSHA256": "b9b28d72917e3e5aceda095a5671a29e06ce695ca4eb70b1510bda263a2265a7",
+        "htmlFetchedAt": "2026-12-13T16:19:54.098344+00:00",
+        "coverFinalURL": "https://shogakukan-comic.jp/book-images/w400/books/9784091231802.jpg",
+        "coverFetchedAt": "2026-12-13T16:32:54.554688+00:00",
+        "coverSHA256": "35d17fbf83f5543fd3c259bd52243647c1ebdbcf8bb188a201bf11c0406b415a",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          400,
+          628
+        ],
+        "coverBytes": 59040,
+        "descriptionCharacters": 186,
+        "descriptionSelector": "dl.description:has(> dt:-soup-contains(\"内容紹介\")) > dd > div"
+      }
+    },
+    {
+      "id": "manga-taisho-2013",
+      "title": "海街diary 1",
+      "isbn13": "9784091670250",
+      "sourceURL": "https://shogakukan-comic.jp/book?isbn=9784091670250",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784091670250 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784091670250",
+        "pageTitle": "海街diary 1",
+        "htmlFinalURL": "https://shogakukan-comic.jp/book?isbn=9784091670250",
+        "htmlSHA256": "8b96aca0a99c70a3656d4794996db2f493dc2a547135bbe402180d4a3cd1844f",
+        "htmlFetchedAt": "2026-12-13T16:22:48.149548+00:00",
+        "coverFinalURL": "https://shogakukan-comic.jp/book-images/w400/books/9784091670250.jpg",
+        "coverFetchedAt": "2026-12-13T16:32:54.486256+00:00",
+        "coverSHA256": "8d1f00f925074b3f0d786e8e5b479b0833f9c5cec3996f075169d08a72513a91",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          140,
+          196
+        ],
+        "coverBytes": 33697,
+        "descriptionCharacters": 148,
+        "descriptionSelector": "dl.description:has(> dt:-soup-contains(\"内容紹介\")) > dd > div"
+      }
+    },
+    {
+      "id": "manga-taisho-2014",
+      "title": "乙嫁語り 1",
+      "isbn13": "9784047260764",
+      "sourceURL": "https://www.kadokawa.co.jp/product/200908000221/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784047260764 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784047260764",
+        "pageTitle": "乙嫁語り　１巻",
+        "htmlFinalURL": "https://www.kadokawa.co.jp/product/200908000221/",
+        "htmlSHA256": "8e3bf7b3db9ee1c60d493ce2bb3201005474e28f5b349a33237032eabdbd5915",
+        "htmlFetchedAt": "2026-12-13T16:19:54.604051+00:00",
+        "coverFinalURL": "https://cdn.kdkw.jp/cover_1000/200908/200908000221.webp",
+        "coverFetchedAt": "2026-12-13T16:29:40.661441+00:00",
+        "coverSHA256": "6b3e315c050255220b8db549cf15359121574dcebacc493fc4d2ed6f938a2f72",
+        "coverContentType": "image/webp",
+        "coverDimensions": [
+          180,
+          258
+        ],
+        "coverBytes": 14852,
+        "descriptionCharacters": 24,
+        "descriptionSelector": ".book-text .hide-text"
+      }
+    },
+    {
+      "id": "manga-taisho-2015",
+      "title": "かくかくしかじか 1",
+      "isbn13": "9784087824575",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-782457-5&mode=1",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "manga-taisho-2016",
+      "title": "ゴールデンカムイ 1",
+      "isbn13": "9784088900827",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-890082-7&mode=1",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "manga-taisho-2017",
+      "title": "響 ～小説家になる方法～ 1",
+      "isbn13": "9784091867698",
+      "sourceURL": null,
+      "resolutionNote": "公式候補の抽出・検証に失敗。既存3項目を保持。Missing or ambiguous product ISBN",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "manga-taisho-2018",
+      "title": "BEASTARS 1",
+      "isbn13": "9784253227544",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.akitashoten.co.jp/comics/4253227546",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "manga-taisho-2019",
+      "title": "彼方のアストラ 1",
+      "isbn13": "9784088808437",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880843-7",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "manga-taisho-2020",
+      "title": "ブルーピリオド 1",
+      "isbn13": "9784065105863",
+      "sourceURL": "https://www.kodansha.co.jp/comic/products/0000052420",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065105863 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065105863",
+        "pageTitle": "ブルーピリオド（１）",
+        "htmlFinalURL": "https://www.kodansha.co.jp/comic/products/0000052420",
+        "htmlSHA256": "046b7ac9f0e4adf45dd0745adaead0d086f002e83dabcd8a3d697a78b1c10b95",
+        "htmlFetchedAt": "2026-12-13T16:19:54.649368+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000052420/dCmbvPIfmfqU85pAju1W7tcRcLpoFpLhedfDUqo7.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:00.681686+00:00",
+        "coverSHA256": "e17270acf0478a8937b6a071193cfc3cc54765225964101fc40e66bafcc7897e",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          908
+        ],
+        "coverBytes": 109309,
+        "descriptionCharacters": 174,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "manga-taisho-2021",
+      "title": "葬送のフリーレン 1",
+      "isbn13": "9784098501809",
+      "sourceURL": "https://shogakukan-comic.jp/book?isbn=9784098501809",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784098501809 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784098501809",
+        "pageTitle": "葬送のフリーレン １",
+        "htmlFinalURL": "https://shogakukan-comic.jp/book?isbn=9784098501809",
+        "htmlSHA256": "613edc5451f3e0abed24f56fe77e90d44651f81617c577da44c7851164a850f3",
+        "htmlFetchedAt": "2026-12-13T16:22:48.221321+00:00",
+        "coverFinalURL": "https://shogakukan-comic.jp/book-images/w400/books/9784098501809.jpg",
+        "coverFetchedAt": "2026-12-13T16:32:54.555772+00:00",
+        "coverSHA256": "f6c6e4bfcadec487c1aa382aa8e149db9d191f42fe2264f71b28e586c0ad233f",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          400,
+          628
+        ],
+        "coverBytes": 141808,
+        "descriptionCharacters": 173,
+        "descriptionSelector": "dl.description:has(> dt:-soup-contains(\"内容紹介\")) > dd > div"
+      }
+    },
+    {
+      "id": "manga-taisho-2022",
+      "title": "ダーウィン事変 1",
+      "isbn13": "9784065213988",
+      "sourceURL": "https://www.kodansha.co.jp/comic/products/0000346125",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065213988 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065213988",
+        "pageTitle": "ダーウィン事変（１）",
+        "htmlFinalURL": "https://www.kodansha.co.jp/comic/products/0000346125",
+        "htmlSHA256": "d958766e4eef42c44a9d1979b1a7853ffa6d13822cd719152c3dc8c7f3b95aff",
+        "htmlFetchedAt": "2026-12-13T16:19:54.455361+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000346125/tj22E5u4fRzsP2M2Apt27pc4kTIQL5rUDN1JwOuV.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:00.686062+00:00",
+        "coverSHA256": "e54332b6b7205a51e75e4444984a913e7936bd90e7cb1f85931e4a7353cbfaeb",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          920
+        ],
+        "coverBytes": 111365,
+        "descriptionCharacters": 406,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "manga-taisho-2023",
+      "title": "これ描いて死ね 1",
+      "isbn13": "9784098511433",
+      "sourceURL": "https://shogakukan-comic.jp/book?isbn=9784098511433",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784098511433 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784098511433",
+        "pageTitle": "これ描いて死ね １",
+        "htmlFinalURL": "https://shogakukan-comic.jp/book?isbn=9784098511433",
+        "htmlSHA256": "0b09e092f41daad75e204426a417c4f6c5e890428ad2a0466a2c51bb1b9851d1",
+        "htmlFetchedAt": "2026-12-13T16:19:54.328339+00:00",
+        "coverFinalURL": "https://shogakukan-comic.jp/book-images/w400/books/9784098511433.jpg",
+        "coverFetchedAt": "2026-12-13T16:32:54.580621+00:00",
+        "coverSHA256": "14612f7353b8842bda86c264a748675eaf01b2f0cefd05c1e02df053491564bd",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          400,
+          567
+        ],
+        "coverBytes": 79681,
+        "descriptionCharacters": 529,
+        "descriptionSelector": "dl.description:has(> dt:-soup-contains(\"内容紹介\")) > dd > div"
+      }
+    },
+    {
+      "id": "manga-taisho-2024",
+      "title": "君と宇宙を歩くために 1",
+      "isbn13": "9784065334874",
+      "sourceURL": "https://www.kodansha.co.jp/comic/products/0000382042",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065334874 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065334874",
+        "pageTitle": "君と宇宙を歩くために（１）",
+        "htmlFinalURL": "https://www.kodansha.co.jp/comic/products/0000382042",
+        "htmlSHA256": "de22f97f0ad81230cf8ba05ed30994e773c61c42d7914512c4db99e55365475c",
+        "htmlFetchedAt": "2026-12-13T16:19:54.589592+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000382042/j5EZt5gtKIrMkcQhU51OAoPTBJ5683T29jEyGabu.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:00.793610+00:00",
+        "coverSHA256": "58813d7217ffaebe9b4d9638cbd62e47d221dfe9fb91db2d65bd64262fa3d7af",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          911
+        ],
+        "coverBytes": 92977,
+        "descriptionCharacters": 196,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "manga-taisho-2025",
+      "title": "ありす、宇宙までも 1",
+      "isbn13": "9784098630158",
+      "sourceURL": "https://shogakukan-comic.jp/book?isbn=9784098630158",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784098630158 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784098630158",
+        "pageTitle": "ありす、宇宙までも １",
+        "htmlFinalURL": "https://shogakukan-comic.jp/book?isbn=9784098630158",
+        "htmlSHA256": "d973653d444080c5e434efaa6a86341c3673bd628a173f18d4fa81529c4c8ed6",
+        "htmlFetchedAt": "2026-12-13T16:22:48.408557+00:00",
+        "coverFinalURL": "https://shogakukan-comic.jp/book-images/w400/books/9784098630158.jpg",
+        "coverFetchedAt": "2026-12-13T16:32:54.556027+00:00",
+        "coverSHA256": "a5f75a5f2e7253d38c7e81cfbf8cf028694554a98d1d5a39d40a9a79ce0531a0",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          400,
+          567
+        ],
+        "coverBytes": 75532,
+        "descriptionCharacters": 329,
+        "descriptionSelector": "dl.description:has(> dt:-soup-contains(\"内容紹介\")) > dd > div"
+      }
+    },
+    {
+      "id": "manga-taisho-2026",
+      "title": "本なら売るほど 1",
+      "isbn13": "9784047381070",
+      "sourceURL": "https://www.kadokawa.co.jp/product/322405000881/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784047381070 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784047381070",
+        "pageTitle": "本なら売るほど １",
+        "htmlFinalURL": "https://www.kadokawa.co.jp/product/322405000881/",
+        "htmlSHA256": "7ed9acb21278b7d52e23da252a974ef07cc5da596907613077ea97fbce46ed12",
+        "htmlFetchedAt": "2026-12-13T16:19:54.387047+00:00",
+        "coverFinalURL": "https://cdn.kdkw.jp/cover_1000/322405/322405000881.webp",
+        "coverFetchedAt": "2026-12-13T16:29:41.112676+00:00",
+        "coverSHA256": "6ae0273ce94216d4298e47e8eb5d09adb6bee0f4819e3f757d390a117220f9ed",
+        "coverContentType": "image/webp",
+        "coverDimensions": [
+          703,
+          1000
+        ],
+        "coverBytes": 116206,
+        "descriptionCharacters": 220,
+        "descriptionSelector": ".book-text .hide-text"
+      }
+    }
+  ],
+  "counts": {
+    "updated": 13,
+    "source-only": 0,
+    "unresolved": 6,
+    "failed": 0
+  },
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "inputSHA256": "024695d1554a12e91684458c668202ebe405a9ea225b50714405dd8dc61eeb86",
+  "manifestSHA256": "e21ddd34354dcc054daf3187f15e00af97b80d7d6733afb7d66170ee50d52275",
+  "synopsisRulesSHA256": "8bda83257a362a451ce850b64286e3d7acc1b0c6f9064786512c557317040528",
+  "extractorSHA256": "f8ecb7bb6273111b0b6ae40b9482f38e174f548bd175d0649ab46496f3b7cfb3"
+}

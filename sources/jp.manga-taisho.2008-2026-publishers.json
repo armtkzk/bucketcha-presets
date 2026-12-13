@@ -1,0 +1,139 @@
+{
+  "shelfID": "jp.manga-taisho.2008-2026",
+  "policy": "Preserve editions and all metadata except sourceURL, coverImageURL and bookDescription. URLs reviewed by Codex; extraction uses fixed code.",
+  "books": [
+    {
+      "id": "manga-taisho-2008",
+      "isbn13": "9784091875716",
+      "sourceURL": null,
+      "note": "公式候補の抽出・検証に失敗。既存3項目を保持。Missing or ambiguous product ISBN",
+      "attemptedURL": "https://shogakukan-comic.jp/book?isbn=9784091875716"
+    },
+    {
+      "id": "manga-taisho-2009",
+      "isbn13": "9784063192391",
+      "sourceURL": "https://www.kodansha.co.jp/comic/products/0000031259",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784063192391 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/comic/products/0000031259"
+    },
+    {
+      "id": "manga-taisho-2010",
+      "isbn13": "9784047261273",
+      "sourceURL": "https://www.kadokawa.co.jp/product/200909000408/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784047261273 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kadokawa.co.jp/product/200909000408/"
+    },
+    {
+      "id": "manga-taisho-2011",
+      "isbn13": "9784592145110",
+      "sourceURL": "https://www.hakusensha.co.jp/comicslist/43152/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784592145110 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hakusensha.co.jp/comicslist/43152/"
+    },
+    {
+      "id": "manga-taisho-2012",
+      "isbn13": "9784091231802",
+      "sourceURL": "https://shogakukan-comic.jp/book?isbn=9784091231802",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784091231802 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://shogakukan-comic.jp/book?isbn=9784091231802"
+    },
+    {
+      "id": "manga-taisho-2013",
+      "isbn13": "9784091670250",
+      "sourceURL": "https://shogakukan-comic.jp/book?isbn=9784091670250",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784091670250 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://shogakukan-comic.jp/book?isbn=9784091670250"
+    },
+    {
+      "id": "manga-taisho-2014",
+      "isbn13": "9784047260764",
+      "sourceURL": "https://www.kadokawa.co.jp/product/200908000221/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784047260764 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kadokawa.co.jp/product/200908000221/"
+    },
+    {
+      "id": "manga-taisho-2015",
+      "isbn13": "9784087824575",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-782457-5&mode=1",
+      "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-782457-5&mode=1"
+    },
+    {
+      "id": "manga-taisho-2016",
+      "isbn13": "9784088900827",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-890082-7&mode=1",
+      "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-890082-7&mode=1"
+    },
+    {
+      "id": "manga-taisho-2017",
+      "isbn13": "9784091867698",
+      "sourceURL": null,
+      "note": "公式候補の抽出・検証に失敗。既存3項目を保持。Missing or ambiguous product ISBN",
+      "attemptedURL": "https://shogakukan-comic.jp/book?isbn=9784091867698"
+    },
+    {
+      "id": "manga-taisho-2018",
+      "isbn13": "9784253227544",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.akitashoten.co.jp/comics/4253227546",
+      "attemptedURL": "https://www.akitashoten.co.jp/comics/4253227546"
+    },
+    {
+      "id": "manga-taisho-2019",
+      "isbn13": "9784088808437",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880843-7",
+      "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880843-7"
+    },
+    {
+      "id": "manga-taisho-2020",
+      "isbn13": "9784065105863",
+      "sourceURL": "https://www.kodansha.co.jp/comic/products/0000052420",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065105863 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/comic/products/0000052420"
+    },
+    {
+      "id": "manga-taisho-2021",
+      "isbn13": "9784098501809",
+      "sourceURL": "https://shogakukan-comic.jp/book?isbn=9784098501809",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784098501809 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://shogakukan-comic.jp/book?isbn=9784098501809"
+    },
+    {
+      "id": "manga-taisho-2022",
+      "isbn13": "9784065213988",
+      "sourceURL": "https://www.kodansha.co.jp/comic/products/0000346125",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065213988 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/comic/products/0000346125"
+    },
+    {
+      "id": "manga-taisho-2023",
+      "isbn13": "9784098511433",
+      "sourceURL": "https://shogakukan-comic.jp/book?isbn=9784098511433",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784098511433 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://shogakukan-comic.jp/book?isbn=9784098511433"
+    },
+    {
+      "id": "manga-taisho-2024",
+      "isbn13": "9784065334874",
+      "sourceURL": "https://www.kodansha.co.jp/comic/products/0000382042",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065334874 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/comic/products/0000382042"
+    },
+    {
+      "id": "manga-taisho-2025",
+      "isbn13": "9784098630158",
+      "sourceURL": "https://shogakukan-comic.jp/book?isbn=9784098630158",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784098630158 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://shogakukan-comic.jp/book?isbn=9784098630158"
+    },
+    {
+      "id": "manga-taisho-2026",
+      "isbn13": "9784047381070",
+      "sourceURL": "https://www.kadokawa.co.jp/product/322405000881/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784047381070 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kadokawa.co.jp/product/322405000881/"
+    }
+  ]
+}
