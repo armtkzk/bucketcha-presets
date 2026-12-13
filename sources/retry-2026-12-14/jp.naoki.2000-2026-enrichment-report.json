@@ -1,0 +1,210 @@
+{
+  "shelfID": "jp.naoki.2000-2026",
+  "books": [
+    {
+      "id": "naoki-2000-1",
+      "title": "虹の谷の五月",
+      "isbn13": "9784087744675",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "naoki-2001-2",
+      "title": "肩ごしの恋人",
+      "isbn13": "9784838712984",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "naoki-2008-2",
+      "title": "利休にたずねよ",
+      "isbn13": "9784569702766",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "naoki-2009-3",
+      "title": "ほかならぬ人へ",
+      "isbn13": "9784396633288",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "naoki-2010-3",
+      "title": "漂砂のうたう",
+      "isbn13": "9784087713732",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "naoki-2011-2",
+      "title": "蜩ノ記",
+      "isbn13": "9784396633738",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "naoki-2012-2",
+      "title": "等伯 上",
+      "isbn13": "9784532171131",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "naoki-2013-1",
+      "title": "ホテルローヤル",
+      "isbn13": "9784087714920",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771492-0&mode=1",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "naoki-2016-1",
+      "title": "海の見える理髪店",
+      "isbn13": "9784087716535",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771653-5&mode=1",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "naoki-2017-1",
+      "title": "月の満ち欠け",
+      "isbn13": "9784000014083",
+      "sourceURL": "https://www.iwanami.co.jp/book/b283991.html",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784000014083",
+        "pageTitle": "月の満ち欠け（単行本）",
+        "htmlFinalURL": "https://www.iwanami.co.jp/book/b283991.html",
+        "htmlSHA256": "d71700ae6876eccfdcce9395fcab9057ccfa40d81d358dd07e9ae0868b18f9c3",
+        "htmlFetchedAt": "2026-12-13T16:46:37.655119+00:00",
+        "coverFinalURL": "https://hondana-image.s3.amazonaws.com/book/image/283991/middle_54840561-741c-4a99-ac11-dcc56f2c978c.jpg",
+        "coverFetchedAt": "2026-12-13T16:50:20.854893+00:00",
+        "coverSHA256": "0a96d030c25d6428b9753c714aa7b6f26ebc0174d0f88f6aa51e947fc3db877e",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          350,
+          497
+        ],
+        "coverBytes": 137523,
+        "descriptionCharacters": 166,
+        "descriptionSelector": "#bookcontent > .wrap.cms"
+      }
+    },
+    {
+      "id": "naoki-2020-2",
+      "title": "心淋し川",
+      "isbn13": "9784087717273",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771727-3",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "naoki-2021-3",
+      "title": "塞王の楯",
+      "isbn13": "9784087717310",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?jdcn=08771731014732000000",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "naoki-2022-2",
+      "title": "地図と拳",
+      "isbn13": "9784087718010",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents_amp.html?isbn=978-4-08-771801-0",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "naoki-2024-1",
+      "title": "ツミデミック",
+      "isbn13": "9784334101398",
+      "sourceURL": "https://books.kobunsha.com/book/b10125362.html",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784334101398",
+        "pageTitle": "ツミデミック",
+        "htmlFinalURL": "https://books.kobunsha.com/book/b10125362.html",
+        "htmlSHA256": "e405edb0e696678e36422205b9e46b784895b3242a89000d006438f27f4cb48c",
+        "htmlFetchedAt": "2026-12-13T16:46:38.056798+00:00",
+        "coverFinalURL": "https://hondana-image.s3.amazonaws.com/book/image/10125362/de092ff3-c006-4fa7-bc4b-b61f823806e7.jpg?u=2026113010",
+        "coverFetchedAt": "2026-12-13T16:48:51.791261+00:00",
+        "coverSHA256": "7285b01144652c5a1ff9c552dc22790b5e1b56cc55584b705eadbc021f7fbc7f",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          180,
+          255
+        ],
+        "coverBytes": 43977,
+        "descriptionCharacters": 238,
+        "descriptionSelector": "#bookcontent > .wrap.cms"
+      }
+    },
+    {
+      "id": "naoki-2026-1",
+      "title": "けんぐゎい",
+      "isbn13": "9784334109523",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 候補ページ検証結果: Cover response is not an image",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    }
+  ],
+  "counts": {
+    "updated": 2,
+    "source-only": 0,
+    "unresolved": 13,
+    "failed": 0
+  },
+  "inputSHA256": "0ebae99b0a2e1d19bdb60a933b375002c25478e00d95afad4e717aca8d18cfd8",
+  "manifestSHA256": "3d9a00a17a5edf8f060b4168c623a21b1d503959a7adf3d85543d2b9ec71c143",
+  "extractorSHA256": "ba415c8caba44e42b50b2f1b611ec59389d298a86d70c1267805f3ad3951ffeb",
+  "synopsisRulesSHA256": "4eecf2afc89f4fbc6121c820bc631300ffbe777caf46017f4297c0d551f7f4e2",
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "fullBaselineSHA256": "670236fdd304e321f29e793d633d590c1fa8d5ec84453671d0edb5d99f99988b",
+  "baselineCommit": "eae84e371ed97738d5006bff3a4f4952343bff23"
+}
