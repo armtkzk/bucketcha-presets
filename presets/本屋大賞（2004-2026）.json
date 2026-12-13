@@ -1,7 +1,7 @@
 {
   "id": "jp.honya-taisho.2004-2026",
   "title": "本屋大賞（2004–2026）",
-  "description": "2004年から2026年までの本屋大賞（大賞）受賞作全23作品。原則として初出単行本を採用し、分冊作品の書誌情報は第1巻を代表とする。",
+  "description": "本屋大賞は、全国の書店員有志によって創設され、2004年から毎年開催されている文学賞である。全国の新刊書店（オンライン書店を含む）で働く書店員が、自ら読んだ作品の中から、読者に薦めたい、最も売りたいと思う作品を投票によって選出する。書店員の視点を通じて優れた作品を発掘し、読者と作品の出会いを促進するとともに、出版文化および書店業界の活性化を図ることを目的とする。本コレクションには、2004年の第1回から2026年の第23回までの大賞受賞作全23作品を収録している。書誌情報は原則として初出単行本に準拠し、複数巻で構成される作品については第1巻を代表として採用する。",
   "books": [
     {
       "id": "honya-taisho-2004",
@@ -41,9 +41,9 @@
       "isbn10": "4594049664",
       "publishedDate": "2005-06",
       "pageCount": 449,
-      "bookDescription": "それはまるで、独楽の芯のようにきっちりと、ど真ん中に突き刺さっている。東京の中心に。日本の中心に。ボクらの憧れの中心に。この話は、かつて、それを目指すために上京したオトンと、ボクと、オカンのちいさな話です。",
-      "coverImageURL": "https://ndlsearch.ndl.go.jp/thumbnail/9784594049669.jpg",
-      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007805204"
+      "bookDescription": "オカン。ボクの一番大切な人。ボクのために自分の人生を生きた人──。四歳のときにオトンと別居、筑豊の小さな炭鉱町で、ボクとオカンは一緒に暮らした。やがてボクは上京し、東京でボロボロの日々。還暦を過ぎたオカンは、ひとりガンと闘っていた。「東京でまた一緒に住もうか？」。ボクが一番恐れていたことが、ぐるぐる近づいて来る──。大切な人との記憶、喪失の悲しみを綴った傑作。",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/127571/127571_l.jpg",
+      "sourceURL": "https://www.shinchosha.co.jp/book/127571/"
     },
     {
       "id": "honya-taisho-2007",
@@ -55,9 +55,9 @@
       "isbn10": "4062135620",
       "publishedDate": "2006-08-26",
       "pageCount": 228,
-      "bookDescription": null,
-      "coverImageURL": "https://thumbnail-s.images.books.or.jp/9784062135627.jpg",
-      "sourceURL": "https://www.books.or.jp/book-details/9784062135627"
+      "bookDescription": "「速くなる」 ――ただそれだけを目指して走る。 白い広い何もない、虚空に向かって……。 春野台高校陸上部。とくに強豪でもないこの部に入部した2人のスプリンター。ひたすらに走る、そのことが次第に2人を変え、そして、部を変える――。「おまえらがマジで競うようになったら、ウチはすげえチームになるよ」思わず胸が熱くなる、とびきりの陸上青春小説、誕生。 第28回吉川英治文学新人賞受賞 2007年本屋大賞受賞",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000183361/X45qAMMfswQ1I8bRCIni8SqzYOEHMbTQ9Stdzsho.jpg",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000183361"
     },
     {
       "id": "honya-taisho-2008",
@@ -83,9 +83,9 @@
       "isbn10": "4575236284",
       "publishedDate": "2008-08",
       "pageCount": 268,
-      "bookDescription": "「愛美は事故で死んだのではありません。このクラスの生徒に殺されたのです」 わが子を亡くした女性教師が、終業式のＨＲで犯人である２人の少年を自ら裁いた－。様々な立場の人物が語る言葉が、事件の真相を解き明かす。２００９年本屋大賞受賞作。（提供元: サピエ図書館資料検索）",
-      "coverImageURL": "https://ndlsearch.ndl.go.jp/thumbnail/9784575236286.jpg",
-      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009436048"
+      "bookDescription": null,
+      "coverImageURL": "https://fr.futabasha.co.jp/special/minatokanae/news/wp-content/uploads/2023/03/kokuhaku-sp-box.jpg",
+      "sourceURL": "https://fr.futabasha.co.jp/special/minatokanae/news/kokuhaku_sp_release/"
     },
     {
       "id": "honya-taisho-2010",
@@ -111,9 +111,9 @@
       "isbn10": "409386280X",
       "publishedDate": "2010-09",
       "pageCount": 255,
-      "bookDescription": "ミステリ界に新たなヒーロー誕生！ 主人公は、国立署の新米警部である宝生麗子ですが、彼女と事件の話をするうちに真犯人を特定するのは、なんと日本初！？の安楽椅子探偵、執事の影山です。 彼は、いくつもの企業を擁する世界的に有名な「宝生グループ」、宝生家のお嬢様麗子のお抱え運転手です。本当は、プロの探偵か野球選手になりたかったという影山は、謎を解明しない麗子に時に容赦ない暴言を吐きながら、事件の核心に迫っていきます。 本格ものの謎解きを満喫でき、ユーモアたっぷりのふたりの掛け合いが楽しい連作ミステリです。",
-      "coverImageURL": "https://ndlsearch.ndl.go.jp/thumbnail/9784093862806.jpg",
-      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000010976060"
+      "bookDescription": "執事とお嬢様刑事が、６つの事件を名推理！ ミステリ界に新たなヒーロー誕生！ 主人公は、国立署の新米警部である宝生麗子ですが、彼女と事件の話をするうちに真犯人を特定するのは、なんと日本初！？の安楽椅子探偵、執事の影山です。 彼は、いくつもの企業を擁する世界的に有名な「宝生グループ」、宝生家のお嬢様麗子のお抱え運転手です。本当は、プロの探偵か野球選手になりたかったという影山は、謎を解明しない麗子に時に容赦ない暴言を吐きながら、事件の核心に迫っていきます。 本格ものの謎解きを満喫でき、ユーモアたっぷりのふたりの掛け合いが楽しい連作ミステリです。",
+      "coverImageURL": "https://www.shogakukan.co.jp/thumbnail/snsbooks/09386280",
+      "sourceURL": "https://www.shogakukan.co.jp/books/09386280"
     },
     {
       "id": "honya-taisho-2012",
@@ -125,9 +125,9 @@
       "isbn10": "4334927769",
       "publishedDate": "2011-09",
       "pageCount": 259,
-      "bookDescription": "玄武書房に勤める馬締光也（マジメ ミツヤ）は、営業部きっての変人として、持て余されていた。そんな時、定年間近の辞書編集部の荒木から、声をかけられる。 「きみは『右』を説明しろと言われたらどうする？」周りから見れば変人でも、人とは違う視点で物事を捉え、整理しようとする馬締は、辞書編集部が求める人材であった。そして馬締は荒木たちが新たに作ろうとしている新しい辞書、『大渡海』を編むメンバーとして迎えられる。ベテラン編集者、日本語を研究に人生を捧げる老学者、徐々に辞書に愛情を持ち続けるチャラい同僚。そして出会った運命の女性。 馬締は個性的なメンバーに囲まれながら、日本語という大海原を渡るための舟を編みはじめる。そして長い歳月を辞書とともにすごすことに――。 三浦しをんの、日本語への敬意と愛に満ちた最新長編小説。",
-      "coverImageURL": "https://ndlsearch.ndl.go.jp/thumbnail/9784334927769.jpg",
-      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000011275493"
+      "bookDescription": "This million-selling novel follows the lengthy process of compiling a dictionary, bringing a genuine sense of drama to the lives of people who immerse themselves day after day in the constant flux of language.",
+      "coverImageURL": "https://en.kobunsha.com/wp-content/themes/kobunsha/cover/9784334927769.jpg",
+      "sourceURL": "https://en.kobunsha.com/books/9784334927769/"
     },
     {
       "id": "honya-taisho-2013",
@@ -139,9 +139,9 @@
       "isbn10": "4062175649",
       "publishedDate": "2012-07-12",
       "pageCount": 380,
-      "bookDescription": "敗戦の夏、国岡鐡造は借金以外なにもかも失っていた－。２０世紀の産業を興し、戦争の火種となった巨大エネルギー・石油。その石油を武器に変えて世界と闘った男とはいったい何者か。実在の人物をモデルにした歴史経済小説。",
-      "coverImageURL": "https://ndlsearch.ndl.go.jp/thumbnail/90357800000000164857.jpg",
-      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I023775806"
+      "bookDescription": "２０１３年本屋大賞受賞！第１位に輝いた、ノンフィクションノベルの最高傑作！「私が、『この小説のモデルとなった出光佐三という偉大な男の生き様を、一人でも多くの日本人に知ってもらいたい！』と強く思ったように、『海賊とよばれた男』を読んでくれた書店員の皆さんもまた同じ気持ちを抱いてくれたのかもしれません。全国の書店員の皆さま、本当にありがとうございました」（著者・百田尚樹さん）",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000187323/4BWD15FcGYSZCT5gVGX2lhSImuep3ZWydQhjazmG.jpg",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000187323"
     },
     {
       "id": "honya-taisho-2014",
@@ -210,8 +210,8 @@
       "publishedDate": "2017-05-09",
       "pageCount": 558,
       "bookDescription": null,
-      "coverImageURL": "https://thumbnail-s.images.books.or.jp/9784591153321.jpg",
-      "sourceURL": "https://www.books.or.jp/book-details/9784591153321"
+      "coverImageURL": "https://www.poplar.co.jp/pr/kagami/images/kiminovel01.jpg",
+      "sourceURL": "https://www.poplar.co.jp/pr/kagami/"
     },
     {
       "id": "honya-taisho-2019",
@@ -252,8 +252,8 @@
       "publishedDate": "2020-04-21",
       "pageCount": 272,
       "bookDescription": null,
-      "coverImageURL": "https://thumbnail-s.images.books.or.jp/9784120052989.jpg",
-      "sourceURL": "https://www.books.or.jp/book-details/9784120052989"
+      "coverImageURL": null,
+      "sourceURL": "https://www.chuko.co.jp/tanko/2020/04/005298.html"
     },
     {
       "id": "honya-taisho-2022",
@@ -266,8 +266,8 @@
       "publishedDate": "2021-11-17",
       "pageCount": 496,
       "bookDescription": null,
-      "coverImageURL": "https://thumbnail-s.images.books.or.jp/9784152100641.jpg",
-      "sourceURL": "https://www.books.or.jp/book-details/9784152100641"
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/613877.jpg",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210064/"
     },
     {
       "id": "honya-taisho-2023",
@@ -280,8 +280,8 @@
       "publishedDate": "2022-08-04",
       "pageCount": 352,
       "bookDescription": null,
-      "coverImageURL": "https://thumbnail-s.images.books.or.jp/9784065281499.jpg",
-      "sourceURL": "https://www.books.or.jp/book-details/9784065281499"
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000366625/giMf3VbpjBFPDwg0VHhzrTChUktOsMLUN9RSQGGp.jpg",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000366625"
     },
     {
       "id": "honya-taisho-2024",
@@ -307,9 +307,9 @@
       "isbn10": "4065350263",
       "publishedDate": "2024-05-22",
       "pageCount": 304,
-      "bookDescription": null,
-      "coverImageURL": "https://thumbnail-s.images.books.or.jp/9784065350263.jpg",
-      "sourceURL": "https://www.books.or.jp/book-details/9784065350263"
+      "bookDescription": "☆２０２５年本屋大賞受賞作☆ 【第8回未来屋小説大賞】 【第1回あの本、読みました？大賞】 一緒に生きよう。あなたがいると、きっとおいしい。 やさしくも、せつない。この物語は、心にそっと寄り添ってくれる。 最愛の弟が急死した。29歳の誕生日を祝ったばかりだった。姉の野宮薫子は遺志に従い弟の元恋人・小野寺せつなと会うことになる。無愛想なせつなに憤る薫子だったが、疲労がたたりその場で倒れてしまう。 実は離婚をきっかけに荒んだ生活を送っていた薫子。家まで送り届けてくれたせつなに振る舞われたのは、それまでの彼女の態度からは想像もしなかったような優しい手料理だった。久しぶりの温かな食事に身体がほぐれてい………",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000386916/kLTcTzINysPM1ZQsOJwMr7H7HZuqcJAIdGZopwxq.jpg",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000386916"
     },
     {
       "id": "honya-taisho-2026",
@@ -321,9 +321,9 @@
       "isbn10": "4296121049",
       "publishedDate": "2025-09-03",
       "pageCount": 448,
-      "bookDescription": null,
-      "coverImageURL": "https://thumbnail-s.images.books.or.jp/9784296121045.jpg",
-      "sourceURL": "https://www.books.or.jp/book-details/9784296121045"
+      "bookDescription": "沈みゆく列島で、“界隈”は沸騰する――。 あるアイドルグループの運営に参画することになった、家族と離れて暮らす男。内向的で繊細な気質ゆえ積み重なる心労を癒やしたい大学生。仲間と楽しく舞台俳優を応援していたが、とある報道で状況が一変する女。ファンダム経済を仕掛ける側、のめり込む側、かつてのめり込んでいた側――世代も立場も異なる３つの視点から、人の心を動かす“物語”の功罪を炙り出す。 「神がいないこの国で人を操るには、“物語”を使うのが一番いいんですよ」",
+      "coverImageURL": "https://bookplus.nikkei.com/atcl/catalog/25/07/10/02104/9784296121045.jpg",
+      "sourceURL": "https://bookplus.nikkei.com/atcl/catalog/25/07/10/02104/"
     }
   ],
   "region": "JP"
