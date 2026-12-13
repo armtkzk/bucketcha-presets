@@ -1,0 +1,485 @@
+{
+  "shelfID": "jp.naoki.2000-2026",
+  "policy": "Preserve editions and all metadata except sourceURL, coverImageURL and bookDescription. URLs reviewed by Codex; extraction uses fixed code.",
+  "books": [
+    {
+      "id": "naoki-2000-1",
+      "isbn13": "9784087744675",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784087744675",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "naoki-2000-2",
+      "isbn13": "9784062100540",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000179919",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062100540 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000179919"
+    },
+    {
+      "id": "naoki-2000-3",
+      "isbn13": "9784163196305",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163196305",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163196305 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163196305"
+    },
+    {
+      "id": "naoki-2000-4",
+      "isbn13": "9784104075034",
+      "sourceURL": "https://www.shinchosha.co.jp/book/407503/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784104075034 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/407503/"
+    },
+    {
+      "id": "naoki-2001-1",
+      "isbn13": "9784163200606",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163200606",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163200606 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163200606"
+    },
+    {
+      "id": "naoki-2001-2",
+      "isbn13": "9784838712984",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784838712984",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "naoki-2001-3",
+      "isbn13": "9784163204307",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163204307",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163204307 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163204307"
+    },
+    {
+      "id": "naoki-2002-1",
+      "isbn13": "9784163206806",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163206806",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163206806 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163206806"
+    },
+    {
+      "id": "naoki-2003-1",
+      "isbn13": "9784163216508",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163216508",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163216508 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163216508"
+    },
+    {
+      "id": "naoki-2003-2",
+      "isbn13": "9784104595013",
+      "sourceURL": "https://www.shinchosha.co.jp/book/459501/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784104595013 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/459501/"
+    },
+    {
+      "id": "naoki-2003-3",
+      "isbn13": "9784048735018",
+      "sourceURL": "https://www.kadokawa.co.jp/product/200308000119/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784048735018 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kadokawa.co.jp/product/200308000119/"
+    },
+    {
+      "id": "naoki-2003-4",
+      "isbn13": "9784103808060",
+      "sourceURL": "https://www.shinchosha.co.jp/book/380806/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103808060 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/380806/"
+    },
+    {
+      "id": "naoki-2004-1",
+      "isbn13": "9784163225708",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163225708",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163225708 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163225708"
+    },
+    {
+      "id": "naoki-2004-2",
+      "isbn13": "9784163228709",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163228709",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163228709 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163228709"
+    },
+    {
+      "id": "naoki-2004-3",
+      "isbn13": "9784163235103",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163235103",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163235103 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163235103"
+    },
+    {
+      "id": "naoki-2005-1",
+      "isbn13": "9784163238401",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163238401",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163238401 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163238401"
+    },
+    {
+      "id": "naoki-2005-2",
+      "isbn13": "9784163238609",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163238609",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163238609 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163238609"
+    },
+    {
+      "id": "naoki-2006-1",
+      "isbn13": "9784163249209",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163249209",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163249209 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163249209"
+    },
+    {
+      "id": "naoki-2006-2",
+      "isbn13": "9784163246703",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163246703",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163246703 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163246703"
+    },
+    {
+      "id": "naoki-2007-1",
+      "isbn13": "9784344012950",
+      "sourceURL": "https://www.gentosha.co.jp/book/detail/9784344012950/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784344012950 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.gentosha.co.jp/book/detail/9784344012950/"
+    },
+    {
+      "id": "naoki-2007-2",
+      "isbn13": "9784163264301",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163264301",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163264301 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163264301"
+    },
+    {
+      "id": "naoki-2008-1",
+      "isbn13": "9784104731022",
+      "sourceURL": "https://www.shinchosha.co.jp/book/473102/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784104731022 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/473102/"
+    },
+    {
+      "id": "naoki-2008-2",
+      "isbn13": "9784569702766",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784569702766",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "naoki-2008-3",
+      "isbn13": "9784163276403",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163276403",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163276403 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163276403"
+    },
+    {
+      "id": "naoki-2009-1",
+      "isbn13": "9784163280806",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163280806",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163280806 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163280806"
+    },
+    {
+      "id": "naoki-2009-2",
+      "isbn13": "9784163283302",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163283302",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163283302 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163283302"
+    },
+    {
+      "id": "naoki-2009-3",
+      "isbn13": "9784396633288",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784396633288",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "naoki-2010-1",
+      "isbn13": "9784163292304",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163292304",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163292304 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163292304"
+    },
+    {
+      "id": "naoki-2010-2",
+      "isbn13": "9784163295602",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163295602",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163295602 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163295602"
+    },
+    {
+      "id": "naoki-2010-3",
+      "isbn13": "9784087713732",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784087713732",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "naoki-2011-1",
+      "isbn13": "9784093862929",
+      "sourceURL": "https://shogakukan-comic.jp/book?isbn=9784093862929",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784093862929 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://shogakukan-comic.jp/book?isbn=9784093862929"
+    },
+    {
+      "id": "naoki-2011-2",
+      "isbn13": "9784396633738",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784396633738",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "naoki-2012-1",
+      "isbn13": "9784163813509",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163813509",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163813509 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163813509"
+    },
+    {
+      "id": "naoki-2012-2",
+      "isbn13": "9784532171131",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784532171131",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "naoki-2012-3",
+      "isbn13": "9784103330615",
+      "sourceURL": "https://www.shinchosha.co.jp/book/333061/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103330615 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/333061/"
+    },
+    {
+      "id": "naoki-2013-1",
+      "isbn13": "9784087714920",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771492-0&mode=1",
+      "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771492-0&mode=1"
+    },
+    {
+      "id": "naoki-2013-2",
+      "isbn13": "9784344024465",
+      "sourceURL": "https://www.gentosha.co.jp/book/detail/9784344024465/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784344024465 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.gentosha.co.jp/book/detail/9784344024465/"
+    },
+    {
+      "id": "naoki-2013-3",
+      "isbn13": "9784062185004",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000188253",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062185004 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000188253"
+    },
+    {
+      "id": "naoki-2014-1",
+      "isbn13": "9784041106846",
+      "sourceURL": "https://www.kadokawa.co.jp/product/321301000074/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784041106846 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kadokawa.co.jp/product/321301000074/"
+    },
+    {
+      "id": "naoki-2014-2",
+      "isbn13": "9784093863926",
+      "sourceURL": "https://shogakukan-comic.jp/book?isbn=9784093863926",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784093863926 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://shogakukan-comic.jp/book?isbn=9784093863926"
+    },
+    {
+      "id": "naoki-2015-1",
+      "isbn13": "9784062194853",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000189227",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062194853 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000189227"
+    },
+    {
+      "id": "naoki-2015-2",
+      "isbn13": "9784163902920",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163902920",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163902920 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163902920"
+    },
+    {
+      "id": "naoki-2016-1",
+      "isbn13": "9784087716535",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771653-5&mode=1",
+      "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771653-5&mode=1"
+    },
+    {
+      "id": "naoki-2016-2",
+      "isbn13": "9784344030039",
+      "sourceURL": "https://www.gentosha.co.jp/book/detail/9784344030039/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784344030039 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.gentosha.co.jp/book/detail/9784344030039/"
+    },
+    {
+      "id": "naoki-2017-1",
+      "isbn13": "9784000014083",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784000014083",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "naoki-2017-2",
+      "isbn13": "9784062207508",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000190479",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062207508 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000190479"
+    },
+    {
+      "id": "naoki-2018-1",
+      "isbn13": "9784163908410",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163908410",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163908410 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163908410"
+    },
+    {
+      "id": "naoki-2018-2",
+      "isbn13": "9784065118634",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000310700",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065118634 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000310700"
+    },
+    {
+      "id": "naoki-2019-1",
+      "isbn13": "9784163909875",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163909875",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163909875 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163909875"
+    },
+    {
+      "id": "naoki-2019-2",
+      "isbn13": "9784163910413",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163910413",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163910413 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163910413"
+    },
+    {
+      "id": "naoki-2020-1",
+      "isbn13": "9784163912042",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163912042",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163912042 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163912042"
+    },
+    {
+      "id": "naoki-2020-2",
+      "isbn13": "9784087717273",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771727-3",
+      "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771727-3"
+    },
+    {
+      "id": "naoki-2021-1",
+      "isbn13": "9784041096987",
+      "sourceURL": "https://www.kadokawa.co.jp/product/322003000419/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784041096987 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kadokawa.co.jp/product/322003000419/"
+    },
+    {
+      "id": "naoki-2021-2",
+      "isbn13": "9784163913650",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163913650",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163913650 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163913650"
+    },
+    {
+      "id": "naoki-2021-3",
+      "isbn13": "9784087717310",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?jdcn=08771731014732000000",
+      "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08771731014732000000"
+    },
+    {
+      "id": "naoki-2021-4",
+      "isbn13": "9784041113936",
+      "sourceURL": "https://www.kadokawa.co.jp/product/322101000890/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784041113936 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kadokawa.co.jp/product/322101000890/"
+    },
+    {
+      "id": "naoki-2022-1",
+      "isbn13": "9784163915418",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163915418",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163915418 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163915418"
+    },
+    {
+      "id": "naoki-2022-2",
+      "isbn13": "9784087718010",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents_amp.html?isbn=978-4-08-771801-0",
+      "attemptedURL": "https://www.shueisha.co.jp/books/items/contents_amp.html?isbn=978-4-08-771801-0"
+    },
+    {
+      "id": "naoki-2022-3",
+      "isbn13": "9784103341949",
+      "sourceURL": "https://www.shinchosha.co.jp/book/334194/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103341949 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/334194/"
+    },
+    {
+      "id": "naoki-2023-1",
+      "isbn13": "9784163916958",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163916958",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163916958 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163916958"
+    },
+    {
+      "id": "naoki-2023-2",
+      "isbn13": "9784103520238",
+      "sourceURL": "https://www.shinchosha.co.jp/book/352023/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103520238 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/352023/"
+    },
+    {
+      "id": "naoki-2023-3",
+      "isbn13": "9784103553410",
+      "sourceURL": "https://www.shinchosha.co.jp/book/355341/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103553410 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/355341/"
+    },
+    {
+      "id": "naoki-2023-4",
+      "isbn13": "9784163917320",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163917320",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163917320 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163917320"
+    },
+    {
+      "id": "naoki-2024-1",
+      "isbn13": "9784334101398",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784334101398",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "naoki-2024-2",
+      "isbn13": "9784103362142",
+      "sourceURL": "https://www.shinchosha.co.jp/book/336214/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103362142 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/336214/"
+    },
+    {
+      "id": "naoki-2025-1",
+      "isbn13": "9784488029364",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488029364/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488029364 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.tsogen.co.jp/np/isbn/9784488029364/"
+    },
+    {
+      "id": "naoki-2026-1",
+      "isbn13": "9784334109523",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784334109523",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    }
+  ]
+}
