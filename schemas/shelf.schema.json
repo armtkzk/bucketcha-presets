@@ -155,11 +155,19 @@
     "language": {
       "type": "string",
       "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$"
+    },
+    "description": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
     }
   },
   "required": [
     "id",
     "title",
+    "description",
     "language",
     "books"
   ],
