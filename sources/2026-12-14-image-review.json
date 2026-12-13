@@ -1,0 +1,3762 @@
+{
+  "method": "Codex visually reviewed six contact sheets and a corrected sheet of 11 main product covers. Publisher logos, social cards and No Image placeholders were rejected. All accepted bytes decoded with Pillow.",
+  "books": [
+    {
+      "shelfID": "jp.pulitzer-fiction.2000-2026",
+      "id": "pulitzer-fiction-2000-1",
+      "isbn13": "9784105900199",
+      "title": "停電の夜に",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/590019/590019_xl.jpg",
+      "coverSHA256": "e2d5b58651fd43951223cf7ae4a2270bf75b46f873fd593bde71515efb212714",
+      "dimensions": [
+        406,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.pulitzer-fiction.2000-2026",
+      "id": "pulitzer-fiction-2008-1",
+      "isbn13": "9784105900892",
+      "title": "オスカー・ワオの短く凄まじい人生",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/590089/590089_xl.jpg",
+      "coverSHA256": "d29129dfd3293841516d60cb83ee12ce33522078427b1cae3a196ad7e5b232fe",
+      "dimensions": [
+        346,
+        500
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.pulitzer-fiction.2000-2026",
+      "id": "pulitzer-fiction-2013-1",
+      "isbn13": "9784102181812",
+      "title": "半島の密使 上",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/218181/218181_xl.jpg",
+      "coverSHA256": "caf7e82489c26255ec14ac939d020957b84d33fa85bd6d3ccf007088a62acc56",
+      "dimensions": [
+        351,
+        500
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.pulitzer-fiction.2000-2026",
+      "id": "pulitzer-fiction-2014-1",
+      "isbn13": "9784309207070",
+      "title": "ゴールドフィンチ 1",
+      "coverImageURL": "https://www.kawade.co.jp/img/cover_l/9784309207070.jpg",
+      "coverSHA256": "b94615533e3f4b81c92c74dc8dde7f762ae770d0202ef94a62b93c2b54076176",
+      "dimensions": [
+        216,
+        312
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.pulitzer-fiction.2000-2026",
+      "id": "pulitzer-fiction-2017-1",
+      "isbn13": "9784152097309",
+      "title": "地下鉄道",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/5209730.jpg",
+      "coverSHA256": "3a6ecdb44f5d73021ff71364354c3845fef950e14bb5d292e95c9e83c26739c0",
+      "dimensions": [
+        758,
+        1095
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.pulitzer-fiction.2000-2026",
+      "id": "pulitzer-fiction-2018-1",
+      "isbn13": "9784152098771",
+      "title": "レス",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/612767.jpg",
+      "coverSHA256": "4cc38697ca6843b65806e29f9feaef99ad57eb5598ba15d55bb198f2b75e83c0",
+      "dimensions": [
+        1763,
+        2560
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.pulitzer-fiction.2000-2026",
+      "id": "pulitzer-fiction-2019-1",
+      "isbn13": "9784105058760",
+      "title": "オーバーストーリー",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/505876/505876_xl.jpg",
+      "coverSHA256": "0b55f11cb44087eaedeea63284c25b1a1cb5cb799bce5cf46feb56ae23521e70",
+      "dimensions": [
+        416,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.pulitzer-fiction.2000-2026",
+      "id": "pulitzer-fiction-2020-1",
+      "isbn13": "9784152099785",
+      "title": "ニッケル・ボーイズ",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/613064.jpg",
+      "coverSHA256": "00f88ddca3569e16a6854ba2eb1e6d839c8f97732182ab6b842d3386f95a56b9",
+      "dimensions": [
+        1758,
+        2560
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.pulitzer-fiction.2000-2026",
+      "id": "pulitzer-fiction-2023-1",
+      "isbn13": "9784152102362",
+      "title": "トラスト",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/614289.jpg",
+      "coverSHA256": "19a44f6b8e0ea7f93949696fcdc4cda6402ba97a76c806a9d1049e64360717d8",
+      "dimensions": [
+        1761,
+        2560
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.pulitzer-fiction.2000-2026",
+      "id": "pulitzer-fiction-2025-1",
+      "isbn13": "9784309209289",
+      "title": "ジェイムズ",
+      "coverImageURL": "https://www.kawade.co.jp/img/cover_l/9784309209289.jpg",
+      "coverSHA256": "32527f5fc883eb81ccef0a94ff2f7cb808a21c202930de6f9d2a7271980e6688",
+      "dimensions": [
+        500,
+        739
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.honya-translation.2012-2026",
+      "id": "honya-translation-2012-1",
+      "isbn13": "9784488013363",
+      "title": "犯罪",
+      "coverImageURL": "https://www.tsogen.co.jp/img/cover_image_l/1336.jpg",
+      "coverSHA256": "3778b4073173ba968b0d0863e80b8ad96a370a35890bdb60cb752d9196f19ec2",
+      "dimensions": [
+        218,
+        321
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.honya-translation.2012-2026",
+      "id": "honya-translation-2014-1",
+      "isbn13": "9784488016555",
+      "title": "HHhH プラハ、1942年",
+      "coverImageURL": "https://www.tsogen.co.jp/img/cover_image_l/1655.jpg",
+      "coverSHA256": "17d41922b08298ae226afe4e1f51e3341df7677bdc08b77f3eba1f8f79b2c440",
+      "dimensions": [
+        218,
+        321
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.honya-translation.2012-2026",
+      "id": "honya-translation-2015-1",
+      "isbn13": "9784167901967",
+      "title": "その女アレックス",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/b/8/480/img_b8e26d5875c1166c97b21d755089d52310024531.jpg",
+      "coverSHA256": "af541714848a18b2441250f5acc56aa0b13e606cd2c0ae546db675f54a1c7298",
+      "dimensions": [
+        480,
+        685
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.honya-translation.2012-2026",
+      "id": "honya-translation-2016-1",
+      "isbn13": "9784152095701",
+      "title": "書店主フィクリーのものがたり",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/611580.jpg",
+      "coverSHA256": "bc04e3975210a66cc5d0d402cef3d88edad629e86bd0d15b412fb28e1ad78aa5",
+      "dimensions": [
+        1767,
+        2560
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.honya-translation.2012-2026",
+      "id": "honya-translation-2017-1",
+      "isbn13": "9784105069919",
+      "title": "ハリネズミの願い",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/506991/506991_xl.jpg",
+      "coverSHA256": "8a4a5e2b1b3bd23b77047185abf1d84aca33d1e85dce43fb90d1e4df96fcb0fb",
+      "dimensions": [
+        301,
+        450
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.honya-translation.2012-2026",
+      "id": "honya-translation-2019-1",
+      "isbn13": "9784488265076",
+      "title": "カササギ殺人事件〈上〉",
+      "coverImageURL": "https://www.tsogen.co.jp/img/cover_image_l/26507.jpg",
+      "coverSHA256": "3480eec44cc3f5a27597602db09198be54f4609f746135a9cdca5dc89a27a4e5",
+      "dimensions": [
+        218,
+        306
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.honya-translation.2012-2026",
+      "id": "honya-translation-2021-1",
+      "isbn13": "9784152099198",
+      "title": "ザリガニの鳴くところ",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/5209919.jpg",
+      "coverSHA256": "aca7c336ee0b431d024d17c62a9753ca76f5140929de4cab460db466858c4cfe",
+      "dimensions": [
+        737,
+        1065
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.honya-translation.2012-2026",
+      "id": "honya-translation-2023-1",
+      "isbn13": "9784152101570",
+      "title": "われら闇より天を見る",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/614061.jpg",
+      "coverSHA256": "e3763589f0a7b8a64199340d0aaddde9b0619ee6d598ed6d184a2cd1c88dc2c6",
+      "dimensions": [
+        1778,
+        2560
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.honya-translation.2012-2026",
+      "id": "honya-translation-2025-1",
+      "isbn13": "9784152103499",
+      "title": "フォース・ウィング 上",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/1/0005210349.jpg",
+      "coverSHA256": "c3873d579fbcf94373c3a4cb7e66cf70b68dfa93e32226ba3e9234a58239a1e9",
+      "dimensions": [
+        1110,
+        1599
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.honya-translation.2012-2026",
+      "id": "honya-translation-2026-1",
+      "isbn13": "9784065354162",
+      "title": "空、はてしない青 上",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000388937/psd2tTt5PSxWmzKRLy8brWtYhnp87zvz6bCFSgSG.jpg",
+      "coverSHA256": "1903c9ac733cd51d722baf58a06ee533e5073925e55f2b7fb2a3f47453811f89",
+      "dimensions": [
+        640,
+        918
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1907-1",
+      "isbn13": "9784102200612",
+      "title": "ジャングル・ブック",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/220061/220061_xl.jpg",
+      "coverSHA256": "fee2fdf0a1153103f9ebc70d2d169e1381e231732dcd7cea69357a9b32433073",
+      "dimensions": [
+        316,
+        450
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1911-1",
+      "isbn13": "9784102013014",
+      "title": "青い鳥",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/201301/201301_xl.jpg",
+      "coverSHA256": "0564d1c698e7f3f06564fa2ae9474e3acc44ff872dd5b74dfd4acf9f2bb661e1",
+      "dimensions": [
+        422,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1913-1",
+      "isbn13": "9784476180275",
+      "title": "ギタンジャリ",
+      "coverImageURL": "https://daisanbunmei.co.jp/book_img_l/18027.jpg",
+      "coverSHA256": "a00287480d4ea3ecac5740ab0388aacefcf6a61b91566b4da75fc0080fa88795",
+      "dimensions": [
+        460,
+        735
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1925-1",
+      "isbn13": "9784334752811",
+      "title": "ピグマリオン",
+      "coverImageURL": "https://data.kotensinyaku.jp/wp/uploads/20251215183252/cover179.png",
+      "coverSHA256": "d8be01619e8534689fa81329bb02c6bfebe068067badcbbe45895bda91414e96",
+      "dimensions": [
+        200,
+        289
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1938-1",
+      "isbn13": "9784102099018",
+      "title": "大地 1",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/209901/209901_xl.jpg",
+      "coverSHA256": "b3045b564a75c771321dc7b38b15725921642b2ed17529331476938fd875e7ed",
+      "dimensions": [
+        422,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1946-1",
+      "isbn13": "9784102001035",
+      "title": "車輪の下",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/200103/200103_xl.jpg",
+      "coverSHA256": "6088ea53f2566711bbd9f62c3b07701933e3ad32fe51c6787d2d2dfc2e8f4a36",
+      "dimensions": [
+        423,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1947-1",
+      "isbn13": "9784102045039",
+      "title": "狭き門",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/204503/204503_xl.jpg",
+      "coverSHA256": "daadca6fdddab2202f8029c77404099cfada809339ebfc3e6db610023b64a0dc",
+      "dimensions": [
+        422,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1952-1",
+      "isbn13": "9784061975699",
+      "title": "テレーズ・デスケルウ",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000168374/ArC7jbXbZbneMwhMPifxyyKexcSjVjntpBTWg1FH.jpg",
+      "coverSHA256": "62e453b29e9b4bc6cbb2fe7cef97be80962724de479ede3abd0ff2bb16655577",
+      "dimensions": [
+        160,
+        231
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1953-1",
+      "isbn13": "9784309462134",
+      "title": "第二次世界大戦 1",
+      "coverImageURL": "https://www.kawade.co.jp/img/cover_l/9784309462134.jpg",
+      "coverSHA256": "d7711763d9922a34b890dbf01eeb34b747cdb90cc53382f0cee65dfafe2fec08",
+      "dimensions": [
+        218,
+        308
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1954-1",
+      "isbn13": "9784102100189",
+      "title": "老人と海",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/210018/210018_xl.jpg",
+      "coverSHA256": "88e4222982ccbf77ba8877fdbddcd2ab5c60fbb93f1c1ecbc5958d5c66064c69",
+      "dimensions": [
+        422,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1957-1",
+      "isbn13": "9784102114018",
+      "title": "異邦人",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/211401/211401_xl.jpg",
+      "coverSHA256": "750f2d8e3a1a8649f9a46a28bddc05c25b41063c9d1e97d491b80974e5404eba",
+      "dimensions": [
+        422,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1962-1",
+      "isbn13": "9784102101094",
+      "title": "怒りの葡萄 上",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/210109/210109_xl.jpg",
+      "coverSHA256": "86bcbd58e0a0c67bbc4637d69c2e149d55b0fce3f01d6071c7a42bc76b00adb2",
+      "dimensions": [
+        351,
+        500
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1968-1",
+      "isbn13": "9784101002446",
+      "title": "雪国",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/100244/100244_xl.jpg",
+      "coverSHA256": "83ebe3308fe6c8de3c8bd4ce54c73ec0a403d434d53b7e0df3c2cb60fc29116a",
+      "dimensions": [
+        422,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1970-1",
+      "isbn13": "9784102132012",
+      "title": "イワン・デニーソヴィチの一日",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/213201/213201_xl.jpg",
+      "coverSHA256": "e15053a0897b1dc4c6b7e23da2c580c32796e738ee5b3188a8fe7b19627f5cb7",
+      "dimensions": [
+        422,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1982-1",
+      "isbn13": "9784105090111",
+      "title": "百年の孤独",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/509011/509011_xl.jpg",
+      "coverSHA256": "64da2e721227790c01a1536821352e558e4cca12ab822ea78678b6946142c439",
+      "dimensions": [
+        351,
+        500
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1983-1",
+      "isbn13": "9784151200908",
+      "title": "蠅の王〔新訳版〕",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/612042.jpg",
+      "coverSHA256": "4ee0da2f0eadaa12df34ff3e257ee0879d84cb3e5c476859d6394f2f97273761",
+      "dimensions": [
+        1724,
+        2560
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1988-1",
+      "isbn13": "9784336053770",
+      "title": "張り出し窓の街",
+      "coverImageURL": "https://www.kokusho.co.jp/img/cover_l/9784336053770.jpg",
+      "coverSHA256": "e7ca1173eda7714196d2eb3af547ffb70b8fb31d38e0d4abdf5e0ed739b02b0a",
+      "dimensions": [
+        210,
+        308
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1991-1",
+      "isbn13": "9784622046004",
+      "title": "バーガーの娘 1",
+      "coverImageURL": "https://www.msz.co.jp/fileadmin/res/cover/04/04600_1.jpg",
+      "coverSHA256": "dbc2b0c3ce7f5bf76d71b9297971a4c9ecea4ae35ece29f98a4520b606dea9ae",
+      "dimensions": [
+        670,
+        970
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1994-1",
+      "isbn13": "9784101126104",
+      "title": "個人的な体験",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/112610/112610_xl.jpg",
+      "coverSHA256": "d6c6e2a9de7aedf2861905435a86d98fae2d1b2ef74c3f662fa8d718bd8cf96f",
+      "dimensions": [
+        422,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1998-1",
+      "isbn13": "9784309467115",
+      "title": "白の闇",
+      "coverImageURL": "https://www.kawade.co.jp/img/cover_l/9784309467115.jpg",
+      "coverSHA256": "fd189b7ace476af43245577e70a09aa2451a20f7e87a9cc1323855d07251ac86",
+      "dimensions": [
+        500,
+        710
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-1999-1",
+      "isbn13": "9784309709642",
+      "title": "ブリキの太鼓",
+      "coverImageURL": "https://www.kawade.co.jp/img/cover_l/9784309709642.jpg",
+      "coverSHA256": "a0e256e12a1d69fa36066bb5524cd6f108b70f945515a92828f18cc08445f891",
+      "dimensions": [
+        218,
+        316
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-2002-1",
+      "isbn13": "9784336045201",
+      "title": "運命ではなく",
+      "coverImageURL": "https://www.kokusho.co.jp/img/cover_l/9784336045201.jpg",
+      "coverSHA256": "2abe39d1c707c848175f7ccbca191a4f33f446097c4b6c22e0adcd411a80551d",
+      "dimensions": [
+        218,
+        316
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-2005-1",
+      "isbn13": "9784105180027",
+      "title": "ハロルド・ピンター全集（全3巻）",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/518002/518002_xl.jpg",
+      "coverSHA256": "484f9f8b4edefab395ab48919de37f5e317067f3f6a9027687777553ea0672f7",
+      "dimensions": [
+        192,
+        280
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-2009-1",
+      "isbn13": "9784384043501",
+      "title": "息のブランコ",
+      "coverImageURL": "https://www.sanshusha.co.jp/imgs/cover/104350.jpg",
+      "coverSHA256": "58ddb96d8facc494e812436aee740119c15a345ae079dcb5a5e797ccbd6ca920",
+      "dimensions": [
+        214,
+        317
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-2013-1",
+      "isbn13": "9784105901066",
+      "title": "ディア・ライフ",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/590106/590106_xl.jpg",
+      "coverSHA256": "81c0820b48e1686f0dafab87e7604d3dfd08f5e7463800dc757f79470ba7ed1a",
+      "dimensions": [
+        336,
+        500
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-2017-1",
+      "isbn13": "9784151200038",
+      "title": "日の名残り",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/610268.jpg",
+      "coverSHA256": "59cf33e8da8626b87628ad3ef82d7e1b7bd9325667975d8bf46469c7ca957cbe",
+      "dimensions": [
+        600,
+        881
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-2019-1",
+      "isbn13": "9784384050004",
+      "title": "不安",
+      "coverImageURL": "https://www.sanshusha.co.jp/imgs/cover/105000.jpg",
+      "coverSHA256": "f977e0a141fb8e4197144489f7ad76054120bc49ed0a56e35a302694bce99a41",
+      "dimensions": [
+        1081,
+        1525
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-2020-1",
+      "isbn13": "9784046053664",
+      "title": "野生のアイリス",
+      "coverImageURL": "https://cdn.kdkw.jp/cover_1000/322104/322104000621.webp",
+      "coverSHA256": "48fe5912cb93337378ebd933e51ae7f5b2326c352d998e30e797add2f20056c8",
+      "dimensions": [
+        564,
+        1000
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-2022-1",
+      "isbn13": "9784151200205",
+      "title": "シンプルな情熱",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/614148.jpg",
+      "coverSHA256": "44594657b7afa89c7426bc34a13e2fca1bd579feffd06b8bd425fbb45c30395d",
+      "dimensions": [
+        1727,
+        2560
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-2023-1",
+      "isbn13": "9784336076441",
+      "title": "朝と夕",
+      "coverImageURL": "https://www.kokusho.co.jp/img/cover_l/9784336076441.jpg",
+      "coverSHA256": "1bd3d2521571a5d4c00d65e9beff18ffcab44fd40f57831e1769d66befd72ffb",
+      "dimensions": [
+        471,
+        700
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-2025-1",
+      "isbn13": "9784151201189",
+      "title": "北は山、南は湖、西は道、東は川〔新訳版〕",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/310118.jpg",
+      "coverSHA256": "91d39664068c78595e4c9e633a5ab80a4634f514f03319bade1972b6eab22d61",
+      "dimensions": [
+        1050,
+        1558
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "id": "nobel-literature-2026-1",
+      "isbn13": "9784863855397",
+      "title": "赤の自伝",
+      "coverImageURL": "https://www.kankanbou.com/files/contents/00000815_eyecatch.jpg?1326368404",
+      "coverSHA256": "196f4323f70bccdc5da4c048d1e83f8c92e9e3955e9e10ab659dad52911a800d",
+      "dimensions": [
+        1000,
+        1450
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.shinsho-taisho.2008-2026",
+      "id": "shinsho-taisho-2008",
+      "isbn13": "9784061498914",
+      "title": "生物と無生物のあいだ",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000147351/zdpZouTYn5u6T05F4nRnIZ96oeVWzdOwRdE7fJ0L.jpg",
+      "coverSHA256": "99c6c7cc088eab8eddcbb9892aac9dd5eb37c5c2986f8eda70ef5de0ae65c322",
+      "dimensions": [
+        640,
+        1061
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.shinsho-taisho.2008-2026",
+      "id": "shinsho-taisho-2010",
+      "isbn13": "9784106103360",
+      "title": "日本辺境論",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/610336/610336_xl.jpg",
+      "coverSHA256": "35e87152ca3117aa7ed82008445f08cce62cf021f6743982d9fae3cf527eeccc",
+      "dimensions": [
+        312,
+        500
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.shinsho-taisho.2008-2026",
+      "id": "shinsho-taisho-2011",
+      "isbn13": "9784344981881",
+      "title": "宇宙は何でできているのか",
+      "coverImageURL": "https://img.gentosha.co.jp/_cover_/9784344981881.jpg?p=book-sd&v=00",
+      "coverSHA256": "d9bf3b6e2c5f70bf97fe39bba57a30709e1425a0a76afd928864f1efe6ae95c0",
+      "dimensions": [
+        476,
+        756
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.shinsho-taisho.2008-2026",
+      "id": "shinsho-taisho-2012",
+      "isbn13": "9784062881005",
+      "title": "ふしぎなキリスト教",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000210586/mdWTVOxPrzxID0B1CFfbAbFdoargECavMkur4qei.jpg",
+      "coverSHA256": "97e2fb98ef40d2a964ea3acde6fc01e427b7eede6cd2d508e389801e3f96d02a",
+      "dimensions": [
+        500,
+        815
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.shinsho-taisho.2008-2026",
+      "id": "shinsho-taisho-2013",
+      "isbn13": "9784062881685",
+      "title": "社会を変えるには",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000210654/qxtUkntQoWXqrDS9vAGXLlB6GWuZR3OSciYAcbIl.jpg",
+      "coverSHA256": "deb7b687c162725408be0eff2aa81a2debf462964dd09339ecf42f3564220077",
+      "dimensions": [
+        640,
+        1026
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.shinsho-taisho.2008-2026",
+      "id": "shinsho-taisho-2014",
+      "isbn13": "9784041105122",
+      "title": "里山資本主義",
+      "coverImageURL": "https://cdn.kdkw.jp/cover_1000/321208/321208000067.webp",
+      "coverSHA256": "fc2daa4e1a85277d0724965152c59c238c28c1df26cbab9c0d5f62a542c667b3",
+      "dimensions": [
+        619,
+        1000
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.shinsho-taisho.2008-2026",
+      "id": "shinsho-taisho-2015",
+      "isbn13": "9784121022820",
+      "title": "地方消滅",
+      "coverImageURL": "https://www.chuko.co.jp/z-general/book-covers/102282.jpg",
+      "coverSHA256": "d4f2e42ee81cc3b392b9721acdb14aaa0ac2f499cf579287d9a4542e989dc8ad",
+      "dimensions": [
+        809,
+        1280
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.shinsho-taisho.2008-2026",
+      "id": "shinsho-taisho-2016",
+      "isbn13": "9784022736314",
+      "title": "京都ぎらい",
+      "coverImageURL": "https://publications.asahi.com/uploads/cover_image_17353_887b9200ce.jpg",
+      "coverSHA256": "b3de52caf56e34723d62353f67c3cc74e6dc66a85fddc19c4fdfcf613c474a65",
+      "dimensions": [
+        280,
+        450
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.shinsho-taisho.2008-2026",
+      "id": "shinsho-taisho-2017",
+      "isbn13": "9784106106637",
+      "title": "言ってはいけない",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/610663/610663_xl.jpg",
+      "coverSHA256": "1f64098d14c6f33a2bcb34e2e2e754fca19a04146101f8cb1a685e1f0ab89226",
+      "dimensions": [
+        376,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.shinsho-taisho.2008-2026",
+      "id": "shinsho-taisho-2019",
+      "isbn13": "9784121024657",
+      "title": "日本軍兵士",
+      "coverImageURL": "https://www.chuko.co.jp/z-general/book-covers/102465.jpg",
+      "coverSHA256": "5a62e6edc7a91379eb345779eb2cc9f3b9849ed4b65155940bd933228f3f03a9",
+      "dimensions": [
+        500,
+        795
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.shinsho-taisho.2008-2026",
+      "id": "shinsho-taisho-2022",
+      "isbn13": "9784121026347",
+      "title": "サラ金の歴史",
+      "coverImageURL": "https://www.chuko.co.jp/z-general/book-covers/102634.jpg",
+      "coverSHA256": "a7d5351bd8f3b3fbf1c4314660a16c78a404463c0acfdae16a114692fb67db31",
+      "dimensions": [
+        757,
+        1200
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.shinsho-taisho.2008-2026",
+      "id": "shinsho-taisho-2023",
+      "isbn13": "9784065274859",
+      "title": "現代思想入門",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000363613/ithVlDD5LArJZdFQlNSGKpqTebWVztZUEsbe0P2D.jpg",
+      "coverSHA256": "025c43c05dc1d556dcfff75cd1569106467198320b9215ae69a6aeec71ff4388",
+      "dimensions": [
+        640,
+        1047
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.shinsho-taisho.2008-2026",
+      "id": "shinsho-taisho-2024",
+      "isbn13": "9784121027566",
+      "title": "言語の本質",
+      "coverImageURL": "https://www.chuko.co.jp/z-general/book-covers/102756.jpg",
+      "coverSHA256": "8e4d3a2171b3812df58d932732a274715562ff5637218f382721f1f5f5d41035",
+      "dimensions": [
+        850,
+        1348
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.shinsho-taisho.2008-2026",
+      "id": "shinsho-taisho-2026",
+      "isbn13": "9784065411957",
+      "title": "カウンセリングとは何か",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000419216/0mifrfej1cw350YkXlBgoOMCM0q2w3ZsdHh8xu4f.jpg",
+      "coverSHA256": "b26c95f04f15455e84907adfb1002fb5bdec370c6ad9cb38cbad30bf8ff6e7e6",
+      "dimensions": [
+        640,
+        1046
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2000-1",
+      "isbn13": "9784062103893",
+      "title": "脳男",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000180243/hVtHkCJSEzWdZDEYSnMFlXMmRckr8GgpoPVDcLsH.jpg",
+      "coverSHA256": "bfc112c1894a0b098ddb27b8a7ba7c93266e39b0e498b1c2f989555b77f1508e",
+      "dimensions": [
+        160,
+        236
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2001-1",
+      "isbn13": "9784062108560",
+      "title": "13階段",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000180696/aZLnQB8zP9rP7YxyIIal5ckSz3vszAOYxhJsoy4h.jpg",
+      "coverSHA256": "e21e14621ee7c8b44e01961c2cc4836c18851c9a087f3b4187ea11ae34220993",
+      "dimensions": [
+        160,
+        234
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2003-1",
+      "isbn13": "9784062120012",
+      "title": "マッチメイク",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000181815/dBxY9qCKbXoNhFvaUjCVzZm7zTEb8DXi2FnOFFvk.jpg",
+      "coverSHA256": "c4e7d19214266a5dab5491e4f7c0428cec3d58fa7c93ba89315de6821503bafa",
+      "dimensions": [
+        160,
+        234
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2003-2",
+      "isbn13": "9784062119894",
+      "title": "翳りゆく夏",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000181803/Bz5wSduRI4BQl4j3Jsjt7qygSBNg5th9IeHIpyS1.jpg",
+      "coverSHA256": "3ebf5a113c2f1d3959c83affd5aacfeed613cac2f9c40013519781fc0298060d",
+      "dimensions": [
+        160,
+        232
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2004-1",
+      "isbn13": "9784062125352",
+      "title": "カタコンベ",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000182340/ceW3kbCPFQ8WRlHLfwTzzXEHiZeI815StHpKAHia.jpg",
+      "coverSHA256": "98043cc50b56e763da0f321353f0e66e899e030d1beaa90f35f1f1eb8b5997b7",
+      "dimensions": [
+        480,
+        692
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2005-1",
+      "isbn13": "9784062130554",
+      "title": "天使のナイフ",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000182855/Ylckcbqawj7D9ZGJTu6Li0f3CSieXYaM3cEI9KMK.jpg",
+      "coverSHA256": "935072e74f9a019697e7a8f42f6bf1a28cb4d646957dd45b9802a61f27bf6ac5",
+      "dimensions": [
+        480,
+        698
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2006-1",
+      "isbn13": "9784062135603",
+      "title": "東京ダモイ",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000183359/QG5hXOfcp4HWJJkWbONo6hLwVy0GJv1tjhRHlNPn.jpg",
+      "coverSHA256": "9c75a92214c33c2351d58ee4db650a7b8490ef16737d0c8a2541c8bb6be6ec39",
+      "dimensions": [
+        480,
+        674
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2007-1",
+      "isbn13": "9784062142342",
+      "title": "沈底魚",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000184025/A5sfswDZwGOoFqcIw1PRqDmoRtobsraukeIX8lC8.jpg",
+      "coverSHA256": "70c82a426527de73057f67860a70f67c85a073adb345e83048998bb0a2e50e00",
+      "dimensions": [
+        500,
+        694
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2008-1",
+      "isbn13": "9784062149181",
+      "title": "誘拐児",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000184700/RaBqHV5xPmlbwy3mlPeB82R6rr4Ya0Dit4mXu8Oi.jpg",
+      "coverSHA256": "f82b1a2d1b4fb4c0ccc47e465c5b0c65ff110600ccbfdede4ee6d46b4f82898e",
+      "dimensions": [
+        500,
+        734
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2009-1",
+      "isbn13": "9784062157063",
+      "title": "プリズン・トリック",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000185476/bMWIQyk620dGlPNUlwIwURPO8NXfxLCQZDJ8XFbJ.jpg",
+      "coverSHA256": "2858582aedd874877d03da0cee40b3c03ab3c8fcb8c64130f8f116d9168bcd5f",
+      "dimensions": [
+        500,
+        717
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2010-1",
+      "isbn13": "9784062164658",
+      "title": "再会",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000186232/HHXlw3ehpJBuSVxLORTf45egGn6R3bmrzwMbrEzM.jpg",
+      "coverSHA256": "9b7a0f0a0305ea0f07fa295e31638a201f6ce9493cc3491753315185678de6f8",
+      "dimensions": [
+        500,
+        722
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2011-2",
+      "isbn13": "9784062171328",
+      "title": "完盗オンサイト",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000186894/HyNaY8nbOUTzEdcvRnfH566FbfCZcVPKRmqCO9MC.jpg",
+      "coverSHA256": "f6eb471eb9effec7a2d934be2aa2ec840799c16bf5228ce15e4937f3342ba075",
+      "dimensions": [
+        640,
+        919
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2012-1",
+      "isbn13": "9784062178501",
+      "title": "カラマーゾフの妹",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000187607/JmSV8sO36d7FJK5ayGuH3b7QOGOFlK55r7UmUeF0.jpg",
+      "coverSHA256": "d404f60c1b26ab4f5e272609aacb1419562b0a074c5b90d0a41de6a74ff02faa",
+      "dimensions": [
+        640,
+        924
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2014-1",
+      "isbn13": "9784062190947",
+      "title": "闇に香る嘘",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000188841/OfDnY6jtBPkhgCD6PJJGNwLRQdcwRrWpE2SBaqCd.jpg",
+      "coverSHA256": "83e2100a53784771aef13cecad7b610093b8cf9317611b37d675bd4b48658adb",
+      "dimensions": [
+        640,
+        898
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2015-1",
+      "isbn13": "9784062196673",
+      "title": "道徳の時間",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000189409/Va60mhHZ1y22hRaecQ4EUReYf6guIbmp6sdJDECr.jpg",
+      "coverSHA256": "b83bb0e8e0cee4e6658c64abe106af4e3253148570214841fde367848a7277d5",
+      "dimensions": [
+        640,
+        911
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2016-1",
+      "isbn13": "9784062202190",
+      "title": "QJKJQ",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000189950/iHEmwaK8NjSpwvTbmL36MAV8jJE7i08igoyWDoYL.jpg",
+      "coverSHA256": "fcaf77f33fd45ffc4226c8d370a1183550bf02a97fd6d0176845d0ecdef3eba0",
+      "dimensions": [
+        640,
+        911
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2018-1",
+      "isbn13": "9784065130605",
+      "title": "到達不能極",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000313539/EXYXfgHg33HYxZI8EnG4E2rYnwRkxYUAXxjtuhBv.jpg",
+      "coverSHA256": "1293763a98264f09d4ef53c5f2c50918fa5b4dcd25308ed03421019254a3c08e",
+      "dimensions": [
+        640,
+        917
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2019-1",
+      "isbn13": "9784065170977",
+      "title": "ノワールをまとう女",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000324753/Xq3BZ7Y4hSx6ZeTVod9YF3hcpKAa30HJKdf5gDK2.jpg",
+      "coverSHA256": "7150a100d27c87840027393ed52f1eef12ccbf33aff0f4f113118ab9da5000bf",
+      "dimensions": [
+        640,
+        925
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2020-1",
+      "isbn13": "9784065211205",
+      "title": "わたしが消える",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000345225/9utxQyeY22x4dg40l7jHDrNQ5Fj8xMF64Qi3aEkA.jpg",
+      "coverSHA256": "a8c04d8986ba542e7704de53a253bc455774bb14923d40cbc079be0a76e7d538",
+      "dimensions": [
+        640,
+        922
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2021-1",
+      "isbn13": "9784065249963",
+      "title": "北緯43度のコールドケース",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000355739/VpxcfMy3BMSJHoHcpdLK35ERA8oNV6YDMAtk1MNT.jpg",
+      "coverSHA256": "15ca75f03fd93b7ba6fc807de3d4348f9a3fe79a6f42ea47783ae03a8bdad548",
+      "dimensions": [
+        640,
+        913
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2021-2",
+      "isbn13": "9784065245620",
+      "title": "老虎残夢",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000354630/R0fMuubdtjIekkIhgKMsNY4BlWjpxINMzjBFxA2T.jpg",
+      "coverSHA256": "229d4cb010b0d8b892ca6e546592127d7f1d97bee4c7ba107575781a7828cccb",
+      "dimensions": [
+        640,
+        923
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2022-1",
+      "isbn13": "9784065289204",
+      "title": "此の世の果ての殺人",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000368583/5tfAL447fT0wfjMg6GF7wa7pix9m5SmeTekE1faa.jpg",
+      "coverSHA256": "947dbd72d5fb31094ba69ba10e316aede9cc610ba32277fda1abc6cf0453eb9a",
+      "dimensions": [
+        640,
+        909
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2023-1",
+      "isbn13": "9784065289211",
+      "title": "蒼天の鳥",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000368584/KEs5BzPmNm63P65eHmmXOlPSdyhiMOowpMYhjxT1.jpg",
+      "coverSHA256": "79cdf151cd3c910750c54490b16cd6784e176282335f06e7ab1b969535473ba0",
+      "dimensions": [
+        640,
+        913
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2024-1",
+      "isbn13": "9784065368312",
+      "title": "遊廓島心中譚",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000397828/HAeprJ0mMVH6fKNZBrXEu7AwE9SvizkNjnBL6YQT.jpg",
+      "coverSHA256": "4849b68134ad73d701eb983e52971e763d2ab447867c0a3fb7f437faa26c5458",
+      "dimensions": [
+        640,
+        916
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2024-2",
+      "isbn13": "9784065361917",
+      "title": "フェイク・マッスル",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000394028/OrCVysnbuMiyZhoklDB2PRjMsFBBvA3OgdZtA8xP.jpg",
+      "coverSHA256": "b41989ffe312ede4168237575dff7b4ed3732e0c1c48fe057de8171328938177",
+      "dimensions": [
+        640,
+        920
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2025-1",
+      "isbn13": "9784065403303",
+      "title": "殺し屋の営業術",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000416893/hzRdC4OtYc3Eayp2ErUoRpZNAEZY5eyYqk9Tv0qq.jpg",
+      "coverSHA256": "61b3f9f314044904e60d29f83eda19cf2f374fa763427820b023af7afc9b4468",
+      "dimensions": [
+        640,
+        917
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "id": "edogawa-ranpo-2026-1",
+      "isbn13": "9784065440292",
+      "title": "弾丸とヒマワリ",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000428098/d8IxB3mwIB7Z5Z53dLUVvuCDllhAzfNdMBcWaolk.jpg",
+      "coverSHA256": "2bd472a2615abd78d5871a9960ed3986a2b89ab4638fe931874f11da025fae8e",
+      "dimensions": [
+        640,
+        905
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.manga-taisho.2008-2026",
+      "id": "manga-taisho-2009",
+      "isbn13": "9784063192391",
+      "title": "ちはやふる 1",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000031259/qaU0TMS4SSFWt7mHEI9xvUF4LZJECx97OY1uP507.jpg",
+      "coverSHA256": "7a465000947db37f5b73d9d0212b2e8e1f5d1725f79a49ebf4c5e18e472a10e8",
+      "dimensions": [
+        640,
+        983
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.manga-taisho.2008-2026",
+      "id": "manga-taisho-2010",
+      "isbn13": "9784047261273",
+      "title": "テルマエ・ロマエ I",
+      "coverImageURL": "https://cdn.kdkw.jp/cover_1000/200909/200909000408.webp",
+      "coverSHA256": "159033e97c177219699c8307df83d7f6ea5d1b74b16d657fe251d41c7eb57975",
+      "dimensions": [
+        180,
+        259
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.manga-taisho.2008-2026",
+      "id": "manga-taisho-2011",
+      "isbn13": "9784592145110",
+      "title": "3月のライオン 1",
+      "coverImageURL": "https://www.hakusensha.co.jp/wp_hakusensha/postimage/2016/09/lion1.jpg",
+      "coverSHA256": "66f275c1bb60049c28570a89afa0ce2a5c51d1a2f42b5bf5504c4bffcd10b7b8",
+      "dimensions": [
+        280,
+        398
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.manga-taisho.2008-2026",
+      "id": "manga-taisho-2012",
+      "isbn13": "9784091231802",
+      "title": "銀の匙 Silver Spoon 1",
+      "coverImageURL": "https://shogakukan-comic.jp/book-images/w400/books/9784091231802.jpg",
+      "coverSHA256": "35d17fbf83f5543fd3c259bd52243647c1ebdbcf8bb188a201bf11c0406b415a",
+      "dimensions": [
+        400,
+        628
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.manga-taisho.2008-2026",
+      "id": "manga-taisho-2013",
+      "isbn13": "9784091670250",
+      "title": "海街diary 1",
+      "coverImageURL": "https://shogakukan-comic.jp/book-images/w400/books/9784091670250.jpg",
+      "coverSHA256": "8d1f00f925074b3f0d786e8e5b479b0833f9c5cec3996f075169d08a72513a91",
+      "dimensions": [
+        140,
+        196
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.manga-taisho.2008-2026",
+      "id": "manga-taisho-2014",
+      "isbn13": "9784047260764",
+      "title": "乙嫁語り 1",
+      "coverImageURL": "https://cdn.kdkw.jp/cover_1000/200908/200908000221.webp",
+      "coverSHA256": "6b3e315c050255220b8db549cf15359121574dcebacc493fc4d2ed6f938a2f72",
+      "dimensions": [
+        180,
+        258
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.manga-taisho.2008-2026",
+      "id": "manga-taisho-2020",
+      "isbn13": "9784065105863",
+      "title": "ブルーピリオド 1",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000052420/dCmbvPIfmfqU85pAju1W7tcRcLpoFpLhedfDUqo7.jpg",
+      "coverSHA256": "e17270acf0478a8937b6a071193cfc3cc54765225964101fc40e66bafcc7897e",
+      "dimensions": [
+        640,
+        908
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.manga-taisho.2008-2026",
+      "id": "manga-taisho-2021",
+      "isbn13": "9784098501809",
+      "title": "葬送のフリーレン 1",
+      "coverImageURL": "https://shogakukan-comic.jp/book-images/w400/books/9784098501809.jpg",
+      "coverSHA256": "f6c6e4bfcadec487c1aa382aa8e149db9d191f42fe2264f71b28e586c0ad233f",
+      "dimensions": [
+        400,
+        628
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.manga-taisho.2008-2026",
+      "id": "manga-taisho-2022",
+      "isbn13": "9784065213988",
+      "title": "ダーウィン事変 1",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000346125/tj22E5u4fRzsP2M2Apt27pc4kTIQL5rUDN1JwOuV.jpg",
+      "coverSHA256": "e54332b6b7205a51e75e4444984a913e7936bd90e7cb1f85931e4a7353cbfaeb",
+      "dimensions": [
+        640,
+        920
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.manga-taisho.2008-2026",
+      "id": "manga-taisho-2023",
+      "isbn13": "9784098511433",
+      "title": "これ描いて死ね 1",
+      "coverImageURL": "https://shogakukan-comic.jp/book-images/w400/books/9784098511433.jpg",
+      "coverSHA256": "14612f7353b8842bda86c264a748675eaf01b2f0cefd05c1e02df053491564bd",
+      "dimensions": [
+        400,
+        567
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.manga-taisho.2008-2026",
+      "id": "manga-taisho-2024",
+      "isbn13": "9784065334874",
+      "title": "君と宇宙を歩くために 1",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000382042/j5EZt5gtKIrMkcQhU51OAoPTBJ5683T29jEyGabu.jpg",
+      "coverSHA256": "58813d7217ffaebe9b4d9638cbd62e47d221dfe9fb91db2d65bd64262fa3d7af",
+      "dimensions": [
+        640,
+        911
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.manga-taisho.2008-2026",
+      "id": "manga-taisho-2025",
+      "isbn13": "9784098630158",
+      "title": "ありす、宇宙までも 1",
+      "coverImageURL": "https://shogakukan-comic.jp/book-images/w400/books/9784098630158.jpg",
+      "coverSHA256": "a5f75a5f2e7253d38c7e81cfbf8cf028694554a98d1d5a39d40a9a79ce0531a0",
+      "dimensions": [
+        400,
+        567
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.manga-taisho.2008-2026",
+      "id": "manga-taisho-2026",
+      "isbn13": "9784047381070",
+      "title": "本なら売るほど 1",
+      "coverImageURL": "https://cdn.kdkw.jp/cover_1000/322405/322405000881.webp",
+      "coverSHA256": "6ae0273ce94216d4298e47e8eb5d09adb6bee0f4819e3f757d390a117220f9ed",
+      "dimensions": [
+        703,
+        1000
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2000-2",
+      "isbn13": "9784062100540",
+      "title": "GO",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000179919/JMPvBeqyCDCpW6neztgiV1rnnZOnzoaRahBFRrQG.jpg",
+      "coverSHA256": "dee79b8fe5a2f1239da41ac77241ebe65c9a2620a95ca9f18c5251ef8f65d7ba",
+      "dimensions": [
+        160,
+        238
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2000-3",
+      "isbn13": "9784163196305",
+      "title": "プラナリア",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/5/3/480/img_53c4fb9be4c4f3028f00e5473204a71e146080.jpg",
+      "coverSHA256": "0ceb1cd300a2f89ad7293e420b83e93b565cc425f0b17436eda0e4e744b268d0",
+      "dimensions": [
+        480,
+        711
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2000-4",
+      "isbn13": "9784104075034",
+      "title": "ビタミンF",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/407503/407503_xl.jpg",
+      "coverSHA256": "d318741fd882fbfa19b768c3afeb1d57df8f5634a0c7d4d4f62ec4eab15e2400",
+      "dimensions": [
+        194,
+        280
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2001-1",
+      "isbn13": "9784163200606",
+      "title": "愛の領分",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/c/7/480/img_c7854aa37f152e2e0ba60c9629ae33d029332.jpg",
+      "coverSHA256": "061a37806f2c9cf4c33d8b9d5542e13d96bfbf7a4872b0c1366d3b0ab4016f52",
+      "dimensions": [
+        480,
+        710
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2001-3",
+      "isbn13": "9784163204307",
+      "title": "あかね空",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/9/d/480/img_9dba51425ebc4bea95e60609419c5d76308019.jpg",
+      "coverSHA256": "c1a920fab502bc51a56861800b64e4d3dc85b2677a84922e5b106239a8d324bf",
+      "dimensions": [
+        480,
+        698
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2002-1",
+      "isbn13": "9784163206806",
+      "title": "生きる",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/4/0/480/img_407ddd62d69b650f1d58020b0509e24e173349.jpg",
+      "coverSHA256": "a867db1e4b2a3f89543cd8a1aedad894d62de455b4cc6cf245085f24602c4e67",
+      "dimensions": [
+        480,
+        703
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2003-1",
+      "isbn13": "9784163216508",
+      "title": "星々の舟",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/1/0/480/img_10c2a6c811bb4625b031ce154ad8fee7310120.jpg",
+      "coverSHA256": "c564e39e952334e260ccb92c29c2094ecd8e13c60e17d3c82c3bcdad67458271",
+      "dimensions": [
+        480,
+        684
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2003-2",
+      "isbn13": "9784104595013",
+      "title": "4TEEN",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/459501/459501_xl.jpg",
+      "coverSHA256": "43ae62bb2998b9ef5375e1f993076b083dfbf72fe355386a0dc97e27b9ee90ae",
+      "dimensions": [
+        189,
+        280
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2003-3",
+      "isbn13": "9784048735018",
+      "title": "後巷説百物語",
+      "coverImageURL": "https://cdn.kdkw.jp/cover_1000/200308/200308000119.webp",
+      "coverSHA256": "5cad8e502e90dc7cb9bf4e5bf53cd075109ba8ce020ad509f5aaa506da974486",
+      "dimensions": [
+        180,
+        259
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2003-4",
+      "isbn13": "9784103808060",
+      "title": "号泣する準備はできていた",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/380806/380806_xl.jpg",
+      "coverSHA256": "c58e5a4ab6d40432e12825c3eee7aa147d5fda4495e94975447ef998151db699",
+      "dimensions": [
+        194,
+        280
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2004-1",
+      "isbn13": "9784163225708",
+      "title": "邂逅の森",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/e/b/480/img_ebe49af82ee0f688f702a387957f467e295710.jpg",
+      "coverSHA256": "5a91c4223f7a91e1977ac594eb41bab8feef9179ccd7b1d3ed9171d67bf5ca13",
+      "dimensions": [
+        480,
+        701
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2004-2",
+      "isbn13": "9784163228709",
+      "title": "空中ブランコ",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/6/d/480/img_6d413aa634ce31e6c4daf33eaa8ab21a291597.jpg",
+      "coverSHA256": "a66a896f1c55dc50dba0096c72ba3f4e42d4792fafa575af870cd32bf1008c04",
+      "dimensions": [
+        480,
+        691
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2004-3",
+      "isbn13": "9784163235103",
+      "title": "対岸の彼女",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/b/c/480/img_bcd1c669017a22356ed23380e1d557d9205067.jpg",
+      "coverSHA256": "699339af0499af5bc9c78dae2203553434036f060dfc2fac71f6d3544e4693e1",
+      "dimensions": [
+        480,
+        689
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2005-1",
+      "isbn13": "9784163238401",
+      "title": "花まんま",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/2/4/480/img_2407b7e737abaeb7fe5305dab0e10647247068.jpg",
+      "coverSHA256": "db3ddc6d4f24b7940df39833030769dfee272980d24da40aa32088ad5c98dd0f",
+      "dimensions": [
+        480,
+        683
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2005-2",
+      "isbn13": "9784163238609",
+      "title": "容疑者Xの献身",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/5/a/480/img_5aa43ab891d97572ea66d46e408918bb110336.jpg",
+      "coverSHA256": "49d75dc76c52e828735a95c6902a4892ef954c3bf2e6c03abff07d998e8bc4ca",
+      "dimensions": [
+        480,
+        707
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2006-1",
+      "isbn13": "9784163249209",
+      "title": "風に舞いあがるビニールシート",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/7/5/480/img_7568753ae49dcd0595f90c8b880c4f1e294632.jpg",
+      "coverSHA256": "61d9d47c32f5f5eb0b788dd35aa64f24554ab40ae6e427773cc9306b1be65590",
+      "dimensions": [
+        480,
+        713
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2006-2",
+      "isbn13": "9784163246703",
+      "title": "まほろ駅前多田便利軒",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/a/8/480/img_a8f47ddfc992fa7f3ede0edfec87a034204879.jpg",
+      "coverSHA256": "01a1bcbab76ed74db62e0d92200ef3ff838e373eb2a979eb13cf37dc52ec947d",
+      "dimensions": [
+        480,
+        716
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2007-1",
+      "isbn13": "9784344012950",
+      "title": "吉原手引草",
+      "coverImageURL": "https://img.gentosha.co.jp/_cover_/9784344012950.jpg?p=book-sd&v=00",
+      "coverSHA256": "9e48d8fae9756f4b67bd4bed89eb854ae58f2e239f9fc24ff2b17e18e4f24e62",
+      "dimensions": [
+        200,
+        289
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2007-2",
+      "isbn13": "9784163264301",
+      "title": "私の男",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/4/4/480/img_447c88b63c15aba8688302c0d4f2b23f780982.jpg",
+      "coverSHA256": "6c1c96491214a58dc877ec416038cb0bffb783e29635b432e847c4f5e059161d",
+      "dimensions": [
+        480,
+        698
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2008-1",
+      "isbn13": "9784104731022",
+      "title": "切羽へ",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/473102/473102_xl.jpg",
+      "coverSHA256": "0ae1c702831639df00ed5aec1e1017aad5098202a73cf9ca555f0f1b02a60068",
+      "dimensions": [
+        339,
+        500
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2008-3",
+      "isbn13": "9784163276403",
+      "title": "悼む人",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/a/e/480/img_ae930c3c1d47b3a947bfee0f3dea4d9d223789.jpg",
+      "coverSHA256": "36fd47cc42fbd926cb6094b9856e589afdf8760892720fa42372dce5887256fd",
+      "dimensions": [
+        480,
+        696
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2009-1",
+      "isbn13": "9784163280806",
+      "title": "鷺と雪",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/f/6/480/img_f616e1a950c6ed17c6b1877354dab406409295.jpg",
+      "coverSHA256": "1f6d902927691999302154be9aea4547927bda91ddcb3ea36a0a6b4f78ee6ace",
+      "dimensions": [
+        480,
+        690
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2009-2",
+      "isbn13": "9784163283302",
+      "title": "廃墟に乞う",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/0/1/480/img_01423ab98ead06f53bc830f0df774287343513.jpg",
+      "coverSHA256": "3ef48f691e975e90cecde598b865ee75df7c14f374f2d63f54d759b4c498e42a",
+      "dimensions": [
+        480,
+        702
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2010-1",
+      "isbn13": "9784163292304",
+      "title": "小さいおうち",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/7/d/480/img_7d1b30046daca9100b60ddb057fc3f8e297732.jpg",
+      "coverSHA256": "eccbd5c257caaf83b136bdcabaef59eb5ff193e2a0172b541b14b43ef7b36b25",
+      "dimensions": [
+        480,
+        675
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2010-2",
+      "isbn13": "9784163295602",
+      "title": "月と蟹",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/0/6/480/img_06b13d41243ca59392ce5f73a2b58fa7327930.jpg",
+      "coverSHA256": "bca625830690469bb87b3ea98d50acea0a67421c2d1c4f6c0ccf1e1175bc3c7d",
+      "dimensions": [
+        480,
+        691
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2011-1",
+      "isbn13": "9784093862929",
+      "title": "下町ロケット",
+      "coverImageURL": "https://shogakukan-comic.jp/book-images/w400/books/9784093862929.jpg",
+      "coverSHA256": "5b815e42f41511680232b0581d3fc98670457d48ace54154a56fedbcb9a30aa8",
+      "dimensions": [
+        400,
+        578
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2012-1",
+      "isbn13": "9784163813509",
+      "title": "鍵のない夢を見る",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/d/a/480/img_da7a7cb3a56675783566beaf657fc94d112869.jpg",
+      "coverSHA256": "722af6e442bc4e03cc8ed336c2dc85eae5821dc08a1ffc726f3b3ee2e5320633",
+      "dimensions": [
+        480,
+        679
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2012-3",
+      "isbn13": "9784103330615",
+      "title": "何者",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/333061/333061_xl.jpg",
+      "coverSHA256": "7b096eda072a23cedb08d33e61ec4393bc89e608cf831f498af3843cf8b8fb4f",
+      "dimensions": [
+        355,
+        500
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2013-2",
+      "isbn13": "9784344024465",
+      "title": "昭和の犬",
+      "coverImageURL": "https://img.gentosha.co.jp/_cover_/9784344024465.jpg?p=book-sd&v=00",
+      "coverSHA256": "4687593a4c89bdfdf587e3253df66956b3524da441e5fdfa80017a5de0554941",
+      "dimensions": [
+        476,
+        705
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2013-3",
+      "isbn13": "9784062185004",
+      "title": "恋歌",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000188253/Z7vFqD0z9jxFHSnVEVfomhx2XXIqLcWV81PHNZPm.jpg",
+      "coverSHA256": "ddff16c0cd8a1a9ede19d479425cbf1cee28ddb3fefbcc962920c8dc66696a1b",
+      "dimensions": [
+        640,
+        916
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2014-1",
+      "isbn13": "9784041106846",
+      "title": "破門",
+      "coverImageURL": "https://cdn.kdkw.jp/cover_1000/321301/321301000074.webp",
+      "coverSHA256": "997fbdc4ed8999a387dc05ac05340b448f460cc849699c43a8a0a255ee630140",
+      "dimensions": [
+        702,
+        1000
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2014-2",
+      "isbn13": "9784093863926",
+      "title": "サラバ！ 上",
+      "coverImageURL": "https://shogakukan-comic.jp/book-images/w400/books/9784093863926.jpg",
+      "coverSHA256": "abadaa6892d89b4eb88a74ab58de5f4d3d1f53772244d9d99fadd4b1d97c5130",
+      "dimensions": [
+        400,
+        584
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2015-1",
+      "isbn13": "9784062194853",
+      "title": "流",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000189227/ekrxT50GX7qxCzdzZAwYXSRp1ZQKBKMDRTEXP6Ia.jpg",
+      "coverSHA256": "7c0eb2ab050594d1fa31c7c32dfde05800a38ff2a4b56bb1d572c352565cb10b",
+      "dimensions": [
+        640,
+        909
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2015-2",
+      "isbn13": "9784163902920",
+      "title": "つまをめとらば",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/b/0/480/img_b0c924531d2c5be2c4b5f0c6867f6ffc821245.jpg",
+      "coverSHA256": "edcbd658e199ce98d14b4bc662f59f7e5946737b480008eb9545c6d56898d3d9",
+      "dimensions": [
+        480,
+        687
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2016-2",
+      "isbn13": "9784344030039",
+      "title": "蜜蜂と遠雷",
+      "coverImageURL": "https://img.gentosha.co.jp/_cover_/9784344030039.jpg?p=book-sd&v=00",
+      "coverSHA256": "3d35cea659299a885f3837e0db04daba3897d536b8e0fbfc3ad2ab7b20eee5f0",
+      "dimensions": [
+        476,
+        695
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2017-2",
+      "isbn13": "9784062207508",
+      "title": "銀河鉄道の父",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000190479/CPZcGrAk9ot5pkkKQcnd7Yp2rK8fXXC4uHPGGfQ4.jpg",
+      "coverSHA256": "4c57e43f6d81f3c627ccf4bfea913c1d81c596948022b8c5db6ad3b2ff54f484",
+      "dimensions": [
+        640,
+        902
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2018-1",
+      "isbn13": "9784163908410",
+      "title": "ファーストラヴ",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/8/8/480/img_8866af2719a8fce0ea4a2aa27bd182e71418922.jpg",
+      "coverSHA256": "05059d0887a61c76fa0316c966d141fbc3e3295f39d453d72666d12308f9d142",
+      "dimensions": [
+        480,
+        699
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2018-2",
+      "isbn13": "9784065118634",
+      "title": "宝島",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000310700/23PyYw9lIBbYZ4sdJhNB6yszF3WC3hexXRXpvHkz.jpg",
+      "coverSHA256": "e8ec9c1a37bb2a026ead4f4bda329d8f4519d00a0c404a345146c6ab71b7acc7",
+      "dimensions": [
+        640,
+        924
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2019-1",
+      "isbn13": "9784163909875",
+      "title": "渦",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/a/a/480/img_aa0ff4c1ec43849c9e7424b1aba8082b834995.jpg",
+      "coverSHA256": "4d05bd808ed4b4ed07ab40fcf32bd7aaf0fe6fc55ab70b58a79c3c1dd9d2ba98",
+      "dimensions": [
+        480,
+        696
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2019-2",
+      "isbn13": "9784163910413",
+      "title": "熱源",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/4/6/480/img_466b8404576b479eb774babf34e4541311266042.jpg",
+      "coverSHA256": "7648e575c525e07caa6dd2b854eb14466e311c2de68408197d942265829875f5",
+      "dimensions": [
+        480,
+        701
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2020-1",
+      "isbn13": "9784163912042",
+      "title": "少年と犬",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/e/3/480/img_e300111a195eb6af6195aee35378962d5165748.jpg",
+      "coverSHA256": "b3a917695264d98f162dbc72d609789c4a55e5fd4cd775cfe77dd31312e8bad8",
+      "dimensions": [
+        480,
+        695
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2021-1",
+      "isbn13": "9784041096987",
+      "title": "テスカトリポカ",
+      "coverImageURL": "https://cdn.kdkw.jp/cover_1000/322003/322003000419.webp",
+      "coverSHA256": "c7199352899645f8cb611f91a67c76cf5dc7930fd21bb237b1226cbc25e1dd58",
+      "dimensions": [
+        719,
+        1000
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2021-2",
+      "isbn13": "9784163913650",
+      "title": "星落ちて、なお",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/0/d/480/img_0d43f221e314d1635d4386234ccfa015755219.jpg",
+      "coverSHA256": "b2502775252aa64f31739a19b35a27a1300fa08dd3981d9f8f209b78105d27ac",
+      "dimensions": [
+        480,
+        698
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2021-4",
+      "isbn13": "9784041113936",
+      "title": "黒牢城",
+      "coverImageURL": "https://cdn.kdkw.jp/cover_1000/322101/322101000890.webp",
+      "coverSHA256": "48c616f809e30d167bda4770831de9bf60c000162b5cb039f0f7ff8dce7312b0",
+      "dimensions": [
+        694,
+        1000
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2022-1",
+      "isbn13": "9784163915418",
+      "title": "夜に星を放つ",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/1/c/480/img_1cc416173a29d5862e798e4c09a09d4b673634.jpg",
+      "coverSHA256": "880ac20e25e083a6cab4c7f325d26780dffe6037a7e04b5d22f6db3b713fd164",
+      "dimensions": [
+        480,
+        697
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2022-3",
+      "isbn13": "9784103341949",
+      "title": "しろがねの葉",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/334194/334194_xl.jpg",
+      "coverSHA256": "d9fe0f34cc91d92969f16884edc16873d7f9296b66e56f4680b7593a06f96f17",
+      "dimensions": [
+        411,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2023-1",
+      "isbn13": "9784163916958",
+      "title": "極楽征夷大将軍",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/2/2/480/img_22a9686a855541786c83706db976f61f490254.jpg",
+      "coverSHA256": "efe77e854c119a101bced25b44f1b79152375bb292dc90763e04f988dd1723a3",
+      "dimensions": [
+        480,
+        699
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2023-2",
+      "isbn13": "9784103520238",
+      "title": "木挽町のあだ討ち",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/352023/352023_xl.jpg",
+      "coverSHA256": "9f9de4c37e745cba7787529a56cf51ecc2b36c90c0d8d4535b63c2d80e3d41c0",
+      "dimensions": [
+        411,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2023-3",
+      "isbn13": "9784103553410",
+      "title": "ともぐい",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/355341/355341_xl.jpg",
+      "coverSHA256": "0849a96a01a630b29d5cde68d097260ed83fdaa0661384a2662e1479f0bb1da6",
+      "dimensions": [
+        411,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2023-4",
+      "isbn13": "9784163917320",
+      "title": "八月の御所グラウンド",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/f/6/480/img_f69fe591776dfea3d7dd073e69d8762d909160.jpg",
+      "coverSHA256": "a69883998ffb54ff567176a0bb44e9c3c846c90f76247a9032474d1bced2a7eb",
+      "dimensions": [
+        480,
+        711
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2024-2",
+      "isbn13": "9784103362142",
+      "title": "藍を継ぐ海",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/336214/336214_xl.jpg",
+      "coverSHA256": "02e1a211c9324cd2d675aa24528ff1c70c17b3c74218a0a314d97e290ca77d0c",
+      "dimensions": [
+        415,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "id": "naoki-2025-1",
+      "isbn13": "9784488029364",
+      "title": "カフェーの帰り道",
+      "coverImageURL": "https://www.tsogen.co.jp/img/cover_image_l/2936.jpg",
+      "coverSHA256": "08913bd268cad51a2534480a4a5d5abb000e795c17435a7951f46d7cae8e1ac5",
+      "dimensions": [
+        218,
+        320
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2000-1",
+      "isbn13": "9784062103794",
+      "title": "花腐し",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000180233/ITwvrk9hrHtyLFPeLtzfA0WlfegTjfP9MJf10l4m.jpg",
+      "coverSHA256": "82e3a434170e40e0b58ec9fff7681f1df533520a01f389f75644077d894c5c8e",
+      "dimensions": [
+        160,
+        235
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2000-2",
+      "isbn13": "9784163193304",
+      "title": "きれぎれ",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/e/4/480/img_e4adcaa173be24393a7bfa6553bf0942153757.jpg",
+      "coverSHA256": "81c7e37cd7cf9089a01b7d6c1cbb20fde3d8743925a6d88a7f1f93840ae292da",
+      "dimensions": [
+        480,
+        699
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2000-3",
+      "isbn13": "9784062106351",
+      "title": "熊の敷石",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000180484/XPsbC09RzTFhMmyoKbHLSy5s8kkdpEGy66NaezeW.jpg",
+      "coverSHA256": "11c9fd399ac6cff9eb280c8193aad08e5904f384f9eb802edf607a870219a1b1",
+      "dimensions": [
+        160,
+        234
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2000-4",
+      "isbn13": "9784163198903",
+      "title": "聖水",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/2/e/480/img_2e2be18d2eb8ff139eeeb0352ce9856e29699.jpg",
+      "coverSHA256": "0f52ebcf275485251af9f77e58c8e941d113294e463c1e6264c0829e5dc22245",
+      "dimensions": [
+        480,
+        697
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2001-1",
+      "isbn13": "9784163205007",
+      "title": "中陰の花",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/8/e/480/img_8eaad7fb8a696f31c2430b1f607b4ff2822935.jpg",
+      "coverSHA256": "99991ee8308eb217cba3115d8c4bf86557a578df24c49833cc6ab88d2aedf10d",
+      "dimensions": [
+        480,
+        684
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2001-2",
+      "isbn13": "9784163206509",
+      "title": "猛スピードで母は",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/d/4/480/img_d4dd4b08339071acbcbabc6817d86e71270022.jpg",
+      "coverSHA256": "b3812a4158c53faa47b27ba7dd5d4772502f765c34f54302d952521ba028ba5e",
+      "dimensions": [
+        480,
+        746
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2002-1",
+      "isbn13": "9784163211800",
+      "title": "パーク・ライフ",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/2/7/480/img_2727c65c1cd0db6fd9e452223fce1f90431641.jpg",
+      "coverSHA256": "11650e80f9bce433b2e24ffc4bcb22a378270a9575227850d9cd538e942c665e",
+      "dimensions": [
+        480,
+        682
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2002-2",
+      "isbn13": "9784163217604",
+      "title": "しょっぱいドライブ",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/8/4/480/img_84332668cb62e3040f462582fcd6cee3219433.jpg",
+      "coverSHA256": "011ff1dfdbafed8ac3e5752484c32ec288c2d8592edca382e57942a714ebf993",
+      "dimensions": [
+        480,
+        693
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2003-1",
+      "isbn13": "9784163223407",
+      "title": "ハリガネムシ",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/e/f/480/img_ef64806d64c150f24cdff8ec5222bbae20653.jpg",
+      "coverSHA256": "bde43751e18063146f267fa903361a3f81afc9c2f0fb0ac78353e4cb648ef79c",
+      "dimensions": [
+        480,
+        722
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2003-2",
+      "isbn13": "9784309015705",
+      "title": "蹴りたい背中",
+      "coverImageURL": "https://www.kawade.co.jp/img/cover_l/9784309015705.jpg",
+      "coverSHA256": "102047fac5fff81cd1113c93a1e965eec9431d689454ca6542bef7456d8ae8f6",
+      "dimensions": [
+        218,
+        318
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2004-1",
+      "isbn13": "9784163234601",
+      "title": "介護入門",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/7/d/480/img_7dda39ada4e3203553b68f7579373483214012.jpg",
+      "coverSHA256": "f800ed9b06487991896ea5716cf2b201082fe731f5bd93e02140f0dc0709d82c",
+      "dimensions": [
+        480,
+        694
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2004-2",
+      "isbn13": "9784062127936",
+      "title": "グランド・フィナーレ",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000182594/8DijLWZBBspP59Tyop65jlcjdUnGvVm4B4V4rghF.jpg",
+      "coverSHA256": "7f69fe4d1a885b8658862bd17b8375ae3d73672dc18f71203b331f45b1e0c7f3",
+      "dimensions": [
+        480,
+        713
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2005-2",
+      "isbn13": "9784163248509",
+      "title": "沖で待つ",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/8/f/480/img_8f58f38785e0f383045bd59ca6e1ceec217771.jpg",
+      "coverSHA256": "6eac8b100b6a912b9b56cdb4c7f2d43a7cb5bb5c4df25e2b23ec486f7d9739fc",
+      "dimensions": [
+        480,
+        685
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2006-1",
+      "isbn13": "9784163254005",
+      "title": "八月の路上に捨てる",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/7/a/480/img_7aad3d9fec87c57b7326bda7bdcb1781227052.jpg",
+      "coverSHA256": "6b313df4670a2fe5ee0de513e85f768c88f863254a60bfbc64ec70347189fa81",
+      "dimensions": [
+        480,
+        740
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2007-1",
+      "isbn13": "9784062142144",
+      "title": "アサッテの人",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000184006/3NagnVSr8TFbKF5H2H1KzK57tlBRXaC6lw2FQzeh.jpg",
+      "coverSHA256": "adf9baf33bc4c2162c8d851d2feb9eefb8cfab19f1d167ef71c617fac5fd2fec",
+      "dimensions": [
+        480,
+        710
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2007-2",
+      "isbn13": "9784163270104",
+      "title": "乳と卵",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/e/5/480/img_e564c349080b3c059454228a4ed45317152929.jpg",
+      "coverSHA256": "5189f808907c68798007dc8ddd48a157b868cb96cf0fe688526a81b3cee9c177",
+      "dimensions": [
+        480,
+        699
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2008-1",
+      "isbn13": "9784163273600",
+      "title": "時が滲む朝",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/5/c/480/img_5c358d1fe61d3f7d1726c9bfe80926e2294056.jpg",
+      "coverSHA256": "4fa3875e49298d08d39f0a51dba35b8fd61b96dac60b2a0f243db584871ccd2c",
+      "dimensions": [
+        480,
+        695
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2008-2",
+      "isbn13": "9784062152877",
+      "title": "ポトスライムの舟",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000185062/ygxSfs7YYl4sFHoImQcQBFPVT2ykMGLFBLJOSkQy.jpg",
+      "coverSHA256": "c40f4a6b55c1e4286717fbf371d6688044fe126d57ec7955b0b4887909f07976",
+      "dimensions": [
+        500,
+        737
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2010-2",
+      "isbn13": "9784103032328",
+      "title": "苦役列車",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/303232/303232_xl.jpg",
+      "coverSHA256": "696e31d798a570778066cb4b5947669334ac0cc1edb8230eee4cfa1c79769e41",
+      "dimensions": [
+        338,
+        500
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2010-3",
+      "isbn13": "9784103284628",
+      "title": "きことわ",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/328462/328462_xl.jpg",
+      "coverSHA256": "5f61de835138d535f8018da3db711aab780e6a4b2c03142c683673681d2e3f0e",
+      "dimensions": [
+        340,
+        500
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2011-2",
+      "isbn13": "9784062175616",
+      "title": "道化師の蝶",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000187320/StlQ7ly8nOzXXxfrYktKOpIB1TAQe0vIS864EvvP.jpg",
+      "coverSHA256": "1c696214723f2010eb9e6f594db1661f077d33b0ab0e568c655b81be06012152",
+      "dimensions": [
+        640,
+        927
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2012-1",
+      "isbn13": "9784309021225",
+      "title": "冥土めぐり",
+      "coverImageURL": "https://www.kawade.co.jp/img/cover_l/9784309021225.jpg",
+      "coverSHA256": "0aa2e58bfbce24f65d45588bf6cc9727a5c1747b341a2d49d7c2aa4e687f8bda",
+      "dimensions": [
+        216,
+        316
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2012-2",
+      "isbn13": "9784163820002",
+      "title": "abさんご",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/f/6/480/img_f6fe409c65aaf8a39b8025e8edd7f246122285.jpg",
+      "coverSHA256": "a97cbb6957fdbe9d76aa3af3561a80e30bac2b08a7ddd50fc7feab03ed614959",
+      "dimensions": [
+        480,
+        691
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2013-2",
+      "isbn13": "9784103336426",
+      "title": "穴",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/333642/333642_xl.jpg",
+      "coverSHA256": "7f2326c6b2bb9054637f35d00b1c277528aaaacea4e3691a948dd11f1746fd4f",
+      "dimensions": [
+        342,
+        500
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2014-1",
+      "isbn13": "9784163901015",
+      "title": "春の庭",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/8/6/480/img_86a799f4b1e715e880357c123257dbd03864769.jpg",
+      "coverSHA256": "710f0420599e427f352e78093f29077ee7e38d211fb6f87b449eb630e51fb887",
+      "dimensions": [
+        480,
+        695
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2014-2",
+      "isbn13": "9784062192927",
+      "title": "九年前の祈り",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000189034/Q9jAhKVFE2pJnXnCkC7eIDpOC83mB9gz29XEqZdj.jpg",
+      "coverSHA256": "1d862f534b0e67895da0135b2b51784790e4da695a22e0c439e9b0d49ad8cad0",
+      "dimensions": [
+        640,
+        940
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2015-1",
+      "isbn13": "9784163902302",
+      "title": "火花",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/c/4/480/img_c42d99dd1230626954f38a8a3d631f15790400.jpg",
+      "coverSHA256": "f57f3bf95195e4a2c2670a71125a8ee3751b9e3ac9fe9dbf3b0f1a518dd98b54",
+      "dimensions": [
+        480,
+        688
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2015-2",
+      "isbn13": "9784163903408",
+      "title": "スクラップ・アンド・ビルド",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/7/e/480/img_7e2c41b48dbc2968f6735685bc02d62c1240560.jpg",
+      "coverSHA256": "16c142e5c2a02029ab90d449f6c5531701947a0eafa647b69411cac8fd433a2f",
+      "dimensions": [
+        480,
+        689
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2015-3",
+      "isbn13": "9784062199001",
+      "title": "異類婚姻譚",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000189633/DYiMquVGXMSXM4gRHRSSUoWKcDPAOQUjO1o10X1W.jpg",
+      "coverSHA256": "3de8697218547ed067ca6fb0f708a918d6dbbd31d593e670e7a197986d0e68e8",
+      "dimensions": [
+        640,
+        944
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2015-4",
+      "isbn13": "9784163904122",
+      "title": "死んでいない者",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/9/2/480/img_9277859d80f9ea5b8694390ea47681de737736.jpg",
+      "coverSHA256": "e5296809135a65873daecd49c4dfe63143489d0e26f77cfa6d35375499d03cce",
+      "dimensions": [
+        480,
+        693
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2016-1",
+      "isbn13": "9784163906188",
+      "title": "コンビニ人間",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/6/6/480/img_6663d32d659a067806075a109135fdb3926234.jpg",
+      "coverSHA256": "16325353697b880b3228a0c8e14ccc1451ae9add6f5fc8030979511428b7b7f8",
+      "dimensions": [
+        480,
+        695
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2016-2",
+      "isbn13": "9784103503613",
+      "title": "しんせかい",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/350361/350361_xl.jpg",
+      "coverSHA256": "4b7bde7921136b3a03e319d7620babfc68c9eba3dcbcff552f11c20fdb74a9de",
+      "dimensions": [
+        337,
+        500
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2017-1",
+      "isbn13": "9784163907284",
+      "title": "影裏",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/9/1/480/img_91ca9d63cd640746afb0cd105cd0d796791687.jpg",
+      "coverSHA256": "9d536b1e1a9f168e1dac2f3650c14dbc5091c868f47f8af2181b2652fcc4eb3f",
+      "dimensions": [
+        480,
+        737
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2017-2",
+      "isbn13": "9784103515319",
+      "title": "百年泥",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/351531/351531_xl.jpg",
+      "coverSHA256": "6637c7375daabe5e1743fdbdca7d9796a131ade3ade2a94a52aae5330574c6c2",
+      "dimensions": [
+        405,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2017-3",
+      "isbn13": "9784309026374",
+      "title": "おらおらでひとりいぐも",
+      "coverImageURL": "https://www.kawade.co.jp/img/cover_l/9784309026374.jpg",
+      "coverSHA256": "e9bf7a80ec638fd8efe899006a8a427a096f99e7524fa9bd9405bb4e76f37a6a",
+      "dimensions": [
+        329,
+        480
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2018-1",
+      "isbn13": "9784163908731",
+      "title": "送り火",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/c/e/480/img_ce8e4ccdd29849b17c62b79b576882ce2151983.jpg",
+      "coverSHA256": "35037c34c089a690dc3869bf8d9933e4baa66a0cad3473c0eeb9986ec48cc498",
+      "dimensions": [
+        480,
+        689
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2018-2",
+      "isbn13": "9784065143476",
+      "title": "ニムロッド",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000319220/dLrYJvyWpCopieOV8QzMTmNip3WRgeCdxisOONSQ.jpg",
+      "coverSHA256": "d98c45e25c7c2b6208cce95f6074aa0d901aeb44edfe74b8e4d4c3e6b68ecc84",
+      "dimensions": [
+        640,
+        954
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2018-3",
+      "isbn13": "9784103522713",
+      "title": "1R1分34秒",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/352271/352271_xl.jpg",
+      "coverSHA256": "9aaa9c09cf6185a9e041f75480309cc6ec8cf157c54ae894e02ecb46b34d3080",
+      "dimensions": [
+        439,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2020-1",
+      "isbn13": "9784103533818",
+      "title": "首里の馬",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/353381/353381_xl.jpg",
+      "coverSHA256": "a27dd6126611d5c376b030dd44f8e4981d640c3624535df7acfcea42a497304c",
+      "dimensions": [
+        405,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2020-2",
+      "isbn13": "9784309029054",
+      "title": "破局",
+      "coverImageURL": "https://www.kawade.co.jp/img/cover_l/9784309029054.jpg",
+      "coverSHA256": "75814cef94159f4eef64de005f054caac84ed015f0a300050bf659c5467987fb",
+      "dimensions": [
+        500,
+        721
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2020-3",
+      "isbn13": "9784309029160",
+      "title": "推し、燃ゆ",
+      "coverImageURL": "https://www.kawade.co.jp/img/cover_l/9784309029160.jpg",
+      "coverSHA256": "e96547335deba84687f35c180ba16b5505ae1f4208ba66cf03c4127eacd16e5f",
+      "dimensions": [
+        500,
+        783
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2021-1",
+      "isbn13": "9784065241882",
+      "title": "貝に続く場所にて",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000353872/IqcpWa2fbvTKjGxQh08BZ8b645U3ryhkdtxPAPo3.jpg",
+      "coverSHA256": "503fcc7c29f1e46818512f5a7988df00b254eaedf84bc44c78f694ff09c58e70",
+      "dimensions": [
+        640,
+        945
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2021-2",
+      "isbn13": "9784163913902",
+      "title": "彼岸花が咲く島",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/e/7/480/img_e736edaa30de8dac08a6ed3f3d0c92f01609640.jpg",
+      "coverSHA256": "75794cdaf62c9ba6643f91d6cc6680029229908e72090fab0433f700b6b1d675",
+      "dimensions": [
+        480,
+        694
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2021-3",
+      "isbn13": "9784065273654",
+      "title": "ブラックボックス",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000363291/XCqXqFdC12NgEdfMfZ1BXNfSWGXWwAahfmfP4kb5.jpg",
+      "coverSHA256": "06dfa1fef417d8ba5d94aafe5f82ccf76df45437d84103d84e3f70c35c903a43",
+      "dimensions": [
+        640,
+        934
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2022-1",
+      "isbn13": "9784065274095",
+      "title": "おいしいごはんが食べられますように",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000363638/J4Jn1mAUTJd4yZXtTPEjogrQRiVNjYbwYnDUlykE.jpg",
+      "coverSHA256": "5e76845137b2d6ad9845886f931cb4ddd653fe194be92fa38641bf35a204ff4e",
+      "dimensions": [
+        640,
+        951
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2022-2",
+      "isbn13": "9784065296837",
+      "title": "この世の喜びよ",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000370361/xp7WBhznMMPVSNCEZEqGOyDKLH9FCDMJ6za67YCj.jpg",
+      "coverSHA256": "858ec0849eb082c2f0cc3febaf1c168fee4273ff9705a54974415c6c56ce1c26",
+      "dimensions": [
+        640,
+        934
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2022-3",
+      "isbn13": "9784103541127",
+      "title": "荒地の家族",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/354112/354112_xl.jpg",
+      "coverSHA256": "86e76eb1554342949e822435e1c5dd6e75d58cb134374d36e898527300af1533",
+      "dimensions": [
+        405,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2023-1",
+      "isbn13": "9784163917122",
+      "title": "ハンチバック",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/8/e/480/img_8eae81001c74b26a2516f02fd91ca2d3221572.jpg",
+      "coverSHA256": "ebcc56e82517f8cd972c1b5b8818237f0512a3104705a356002168377979d4c3",
+      "dimensions": [
+        480,
+        744
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2023-2",
+      "isbn13": "9784103555117",
+      "title": "東京都同情塔",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/355511/355511_xl.jpg",
+      "coverSHA256": "c0aae91cb96ee2879f95ce0b3660338d0eb10e1349a6203a6fc866557d4dadde",
+      "dimensions": [
+        405,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2024-1",
+      "isbn13": "9784103557319",
+      "title": "サンショウウオの四十九日",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/355731/355731_xl.jpg",
+      "coverSHA256": "8b1eff676088bf9d91bdfffc244132a267c565a27bd76d486158530895f89838",
+      "dimensions": [
+        402,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2024-2",
+      "isbn13": "9784065369609",
+      "title": "バリ山行",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000398207/QpD1AX0ZrYrtEOU1PECJ8cWz5StG4FP8CnvFuZVF.jpg",
+      "coverSHA256": "aab0d71f8efb4dcaf547b0066b6be55b3a2ef518eba82acbf20675c748a6399f",
+      "dimensions": [
+        640,
+        947
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2024-3",
+      "isbn13": "9784309039282",
+      "title": "DTOPIA",
+      "coverImageURL": "https://www.kawade.co.jp/img/cover_l/9784309039282.jpg",
+      "coverSHA256": "3fea6cc354768b1b35ee986789f3fe59e4be55e871666a34a717d1ddfec4f543",
+      "dimensions": [
+        500,
+        724
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2025-1",
+      "isbn13": "9784065412275",
+      "title": "時の家",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000419253/8hDmUf61qMAZFd6tdhWZCU08udRm0S5Gls3VkQk4.jpg",
+      "coverSHA256": "ce86ea38f98571ff2bedd0ceef4efe9a340346a10328cb10ad0d5b0fe7901b1c",
+      "dimensions": [
+        640,
+        936
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2025-2",
+      "isbn13": "9784103567516",
+      "title": "叫び",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/356751/356751_xl.jpg",
+      "coverSHA256": "75442e2be5f944b66d8e1bbab9795704cfc6c34e852fd5b9a083a19717baca54",
+      "dimensions": [
+        397,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "id": "akutagawa-2026-1",
+      "isbn13": "9784065441121",
+      "title": "ゾンビ回収婦",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000428611/lRoM2Ysu6vT8xyck7BTfBkgcYSBXamqrqZer9nee.jpg",
+      "coverSHA256": "64fb18bb8a1cb4bef271a268841bfe403f4f11d0b3e9aa599db317bd3bf4b4a3",
+      "dimensions": [
+        640,
+        930
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-1997-1",
+      "isbn13": "9784062082822",
+      "title": "奪取",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000178209/6MpjA55KQCtk4i93GjAJ9QeQKN5cyz9E67k30958.jpg",
+      "coverSHA256": "65125da530093e092f8644812dc3fafa56e1ca4678d356218c299366c2d58c99",
+      "dimensions": [
+        160,
+        237
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-1998-1",
+      "isbn13": "9784877282103",
+      "title": "血と骨",
+      "coverImageURL": "https://img.gentosha.co.jp/_cover_/9784877282103.jpg?p=book-sd&v=00",
+      "coverSHA256": "a041765444341fdab7b39ab0fef4e39a1632d4f5d075a096dd9e73c376a5e43b",
+      "dimensions": [
+        323,
+        475
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-1999-1",
+      "isbn13": "9784022573520",
+      "title": "エイジ",
+      "coverImageURL": "https://publications.asahi.com/uploads/cover_image_1328_c44ce40b0e.jpg",
+      "coverSHA256": "0cd30079dc8d3d325ab5d8fb8d49ddda73946e3c52d516fbbab91871c8cf2cb7",
+      "dimensions": [
+        115,
+        167
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-2002-1",
+      "isbn13": "9784344001558",
+      "title": "パレード",
+      "coverImageURL": "https://img.gentosha.co.jp/_cover_/9784344001558.jpg?p=book-sd&v=00",
+      "coverSHA256": "21caab8a5cbacf0b24e79b88e1ae2a693bb59023be2d0554b7e3fd89f9d66b6a",
+      "dimensions": [
+        320,
+        475
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-2004-1",
+      "isbn13": "9784163225708",
+      "title": "邂逅の森",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/e/b/480/img_ebe49af82ee0f688f702a387957f467e295710.jpg",
+      "coverSHA256": "5a91c4223f7a91e1977ac594eb41bab8feef9179ccd7b1d3ed9171d67bf5ca13",
+      "dimensions": [
+        480,
+        701
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-2007-2",
+      "isbn13": "9784048737449",
+      "title": "夜は短し歩けよ乙女",
+      "coverImageURL": "https://cdn.kdkw.jp/cover_1000/200601/200601000288.webp",
+      "coverSHA256": "4ffba8940d552939bd96ff4c65fcfe08750cbf670b3b1edf68cec8312fc3d064",
+      "dimensions": [
+        180,
+        262
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-2008-1",
+      "isbn13": "9784103002529",
+      "title": "果断",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/300252/300252_xl.jpg",
+      "coverSHA256": "b69d333761f27accfd4b3563c518e35e6c63eee83fc58c6630c2ec589a39b159",
+      "dimensions": [
+        350,
+        500
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-2008-2",
+      "isbn13": "9784104596034",
+      "title": "ゴールデンスランバー",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/459603/459603_xl.jpg",
+      "coverSHA256": "42ff5483ed3b19cd566d943adf58a2a05634dc40077c7c3f12d7c2c138b3d04b",
+      "dimensions": [
+        350,
+        500
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-2009-1",
+      "isbn13": "9784062152426",
+      "title": "この胸に深々と突き刺さる矢を抜け 上",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000185020/2GVBsMmEQUyeGPYTz7rHATgzXQWesGuGDB4RHB8J.jpg",
+      "coverSHA256": "b09b724461c5f8aab19e5d98bbd9e9cc28259e717876d9a1e51e377b68f1248c",
+      "dimensions": [
+        500,
+        719
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-2010-1",
+      "isbn13": "9784344017382",
+      "title": "後悔と真実の色",
+      "coverImageURL": "https://img.gentosha.co.jp/_cover_/9784344017382.jpg?p=book-sd&v=00",
+      "coverSHA256": "f352598b31277f28cd7c196618735e1f5f10e4d7f1b224f5fbe1c4f7afb717c8",
+      "dimensions": [
+        200,
+        293
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-2013-1",
+      "isbn13": "9784103970040",
+      "title": "残穢",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/397004/397004_xl.jpg",
+      "coverSHA256": "d4ff49d7d638b304ed272a4ada47a9c3fd0bf8e63103ddd399bfd044c4ca3d9a",
+      "dimensions": [
+        339,
+        500
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-2015-1",
+      "isbn13": "9784163902296",
+      "title": "ナイルパーチの女子会",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/8/8/480/img_88c89eb845688b026796c2b9cac8de83803945.jpg",
+      "coverSHA256": "f6e2188e7a87cb5b12569964aee275571ebbbc773a6c2a5bec997133eb4eb947",
+      "dimensions": [
+        480,
+        691
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-2020-1",
+      "isbn13": "9784103361527",
+      "title": "ザ・ロイヤルファミリー",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/336152/336152_xl.jpg",
+      "coverSHA256": "abc6db631aa379c3786eea7903f4c6526dda126d9ad3ad3b7a28f72e34648fec",
+      "dimensions": [
+        415,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-2021-1",
+      "isbn13": "9784041096987",
+      "title": "テスカトリポカ",
+      "coverImageURL": "https://cdn.kdkw.jp/cover_1000/322003/322003000419.webp",
+      "coverSHA256": "c7199352899645f8cb611f91a67c76cf5dc7930fd21bb237b1226cbc25e1dd58",
+      "dimensions": [
+        719,
+        1000
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-2022-1",
+      "isbn13": "9784065263815",
+      "title": "黛家の兄弟",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000359603/0xfFzYzqvdKB96Of3yZKy9B5ImyuXje7j4hmnQJF.jpg",
+      "coverSHA256": "7ef3bf6e69ee92a6ea4e9ece7420be0035a18f66797dfe0a87218df8a30f15d4",
+      "dimensions": [
+        640,
+        910
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-2023-1",
+      "isbn13": "9784103520238",
+      "title": "木挽町のあだ討ち",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/352023/352023_xl.jpg",
+      "coverSHA256": "9f9de4c37e745cba7787529a56cf51ecc2b36c90c0d8d4535b63c2d80e3d41c0",
+      "dimensions": [
+        411,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-2024-1",
+      "isbn13": "9784041111659",
+      "title": "地雷グリコ",
+      "coverImageURL": "https://cdn.kdkw.jp/cover_1000/322011/322011000437.webp",
+      "coverSHA256": "a4c6cb5132cd7d774fed9238e2f7c666d724926eed3e1d79f19b09a06c8861fb",
+      "dimensions": [
+        697,
+        1000
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-2025-1",
+      "isbn13": "9784344042636",
+      "title": "女の国会",
+      "coverImageURL": "https://img.gentosha.co.jp/_cover_/9784344042636.jpg?p=book-sd&v=00",
+      "coverSHA256": "3a485f09a3757df1035906d44289d82be1a8305386813337f2d81c2f0509ad50",
+      "dimensions": [
+        476,
+        699
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "id": "yamamoto-shugoro-2026-1",
+      "isbn13": "9784041160329",
+      "title": "見えるか保己一",
+      "coverImageURL": "https://cdn.kdkw.jp/cover_1000/322411/322411000635.webp",
+      "coverSHA256": "480a9706de02d3385a2fb9605e181d56280fc465ed851393aa43813d2d8c531a",
+      "dimensions": [
+        695,
+        1000
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-1982-1",
+      "isbn13": "9784309413235",
+      "title": "最後の敵",
+      "coverImageURL": "https://www.kawade.co.jp/img/cover_l/9784309413235.jpg",
+      "coverSHA256": "89ef1a41b227339c2e394161e75f7037252cbd775a0d4addccee1d9b366c4871",
+      "dimensions": [
+        216,
+        308
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2002-1",
+      "isbn13": "9784048733342",
+      "title": "アラビアの夜の種族",
+      "coverImageURL": "https://cdn.kdkw.jp/cover_1000/200000/200000000511.webp",
+      "coverSHA256": "ff3ab77dd4b0aebca7f92d732fb043bd2e56d38737fe97183f22df60c1e9084a",
+      "dimensions": [
+        180,
+        254
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2005-1",
+      "isbn13": "9784150307684",
+      "title": "象られた力",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/610769.jpg",
+      "coverSHA256": "0dddea3b599ebe7f206aa084c20b6007320c5fec034eb107c1d54ecaa787daa7",
+      "dimensions": [
+        600,
+        857
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2008-1",
+      "isbn13": "9784062143233",
+      "title": "新世界より 上",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000184114/gifPRmVlkKOBy2EXtVB9QVz7eOys4J1dkVq3Bhg5.jpg",
+      "coverSHA256": "161175f30234799ca2a33e04ebf3815c3bdcc4cd73ef398d03b3550aa8dcc34d",
+      "dimensions": [
+        486,
+        685
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2010-1",
+      "isbn13": "9784309624075",
+      "title": "日本SF精神史",
+      "coverImageURL": "https://www.kawade.co.jp/img/cover_l/9784309624075.jpg",
+      "coverSHA256": "53be9b2b23a572229a960d3d7fd36ec6828f18d3e1eab97ca0c2b3fc5dbe9b6e",
+      "dimensions": [
+        127,
+        180
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2010-2",
+      "isbn13": "9784048740630",
+      "title": "ペンギン・ハイウェイ",
+      "coverImageURL": "https://cdn.kdkw.jp/cover_1000/200810/200810000311.webp",
+      "coverSHA256": "7a471d88b948318dfe7d8d28087287b4194c7c11c6a7cb3621d29770f537ba88",
+      "dimensions": [
+        693,
+        1000
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2011-1",
+      "isbn13": "9784152091635",
+      "title": "華竜の宮",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/124653.jpg",
+      "coverSHA256": "863c6c0cef200693bb7be18d02bf128a8819e4ee5bddd54a404e03de20def9c9",
+      "dimensions": [
+        680,
+        1066
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2012-1",
+      "isbn13": "9784152092410",
+      "title": "機龍警察 自爆条項",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/123971.jpg",
+      "coverSHA256": "6c907a79b8dc96de8a543b7da9ab59a52371092219643c8b5a4f42d3d6b75b74",
+      "dimensions": [
+        1524,
+        2204
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2012-2",
+      "isbn13": "9784488018153",
+      "title": "盤上の夜",
+      "coverImageURL": "https://www.tsogen.co.jp/img/cover_image_l/1815.jpg",
+      "coverSHA256": "496bfa06d2e5716baae1e9942911264496a18edaf81daa3014f867c089cd5867",
+      "dimensions": [
+        218,
+        317
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2013-1",
+      "isbn13": "9784488018177",
+      "title": "皆勤の徒",
+      "coverImageURL": "https://www.tsogen.co.jp/img/cover_image_l/1817.jpg",
+      "coverSHA256": "e7623d8704b4bfa32eddc52697464af0b558749d5892107b983ee0b04430253b",
+      "dimensions": [
+        218,
+        317
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2014-1",
+      "isbn13": "9784152094445",
+      "title": "オービタル・クラウド",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/111560.jpg",
+      "coverSHA256": "9d1284026fcf0c15261884c6a69c7bdddd9ae0f1ea16987bbdf179eb3f3c8b55",
+      "dimensions": [
+        759,
+        1100
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2014-2",
+      "isbn13": "9784150311407",
+      "title": "My Humanity",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/610967.jpg",
+      "coverSHA256": "984c9ba7c6d38c2d2b1d36c622f70151995d3589531d3cd5c9ff1337d49543b4",
+      "dimensions": [
+        1726,
+        2560
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2017-2",
+      "isbn13": "9784309025216",
+      "title": "自生の夢",
+      "coverImageURL": "https://www.kawade.co.jp/img/cover_l/9784309025216.jpg",
+      "coverSHA256": "b5f3097701ce08a6e1e77a39cebbe464d03b3978397910d24ee103cbec86d318",
+      "dimensions": [
+        321,
+        480
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2018-1",
+      "isbn13": "9784163908366",
+      "title": "飛ぶ孔雀",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/f/6/480/img_f65b529ed18a697779f5eb2124e00b8f708197.jpg",
+      "coverSHA256": "54340ec044177b8c902a0f3c714884ef69c71f8cda6c477cdcc7b9a0e06b75ce",
+      "dimensions": [
+        480,
+        696
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2018-2",
+      "isbn13": "9784103311621",
+      "title": "文字渦",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/331162/331162_xl.jpg",
+      "coverSHA256": "07c5b658338d51718342c23bc9e72af4b2745859277f17c015cab23df2c57b04",
+      "dimensions": [
+        366,
+        500
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2019-1",
+      "isbn13": "9784150309688",
+      "title": "天冥の標 I 上",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/610381.jpg",
+      "coverSHA256": "3b7e3ed5bed49e91071c34e39f0585acad9b5b2834a346c72346711be61c4a65",
+      "dimensions": [
+        600,
+        889
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2019-2",
+      "isbn13": "9784488018344",
+      "title": "宿借りの星",
+      "coverImageURL": "https://www.tsogen.co.jp/img/cover_image_l/1834.jpg",
+      "coverSHA256": "cb7fb1f257fd3e835a617a80e7b1590ee004337ac57a8497fe0f89ecf19e6378",
+      "dimensions": [
+        218,
+        317
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2020-1",
+      "isbn13": "9784152099600",
+      "title": "歓喜の歌",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/5209960.jpg",
+      "coverSHA256": "b4d014bed877b4ccc661ab573b31f82397adddafa9c67dc6732e3bac6304fd19",
+      "dimensions": [
+        1330,
+        1930
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2020-2",
+      "isbn13": "9784150313401",
+      "title": "星系出雲の兵站 1",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/612540.jpg",
+      "coverSHA256": "346224c046f58cab7180feae8563dabf34461e762296aad3526a91c66d73dbfa",
+      "dimensions": [
+        1732,
+        2561
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2021-1",
+      "isbn13": "9784592143017",
+      "title": "大奥 1",
+      "coverImageURL": "https://www.hakusensha.co.jp/wp_hakusensha/postimage/2016/lists/4592143019.jpg",
+      "coverSHA256": "aa6df3b97f956e18d5bdccbd0788193122a5720ecb65c60466d1e99a14a9de09",
+      "dimensions": [
+        240,
+        378
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2022-1",
+      "isbn13": "9784909812711",
+      "title": "SFする思考",
+      "coverImageURL": "https://www.tkns-shobou.co.jp/media/2/3/2/232_800x1135.jpg",
+      "coverSHA256": "b794b4c50315ca9b193c4e565c270f1acbee12ae3e28c6d5b460385901f97a6c",
+      "dimensions": [
+        800,
+        1135
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2023-1",
+      "isbn13": "9784152101785",
+      "title": "プロトコル・オブ・ヒューマニティ",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/614121.jpg",
+      "coverSHA256": "571d47fc653a2d1eadaaea3e47a2ce0479ff59c0181531e5261fa8042dbc0b75",
+      "dimensions": [
+        1769,
+        2560
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2024-1",
+      "isbn13": "9784063879063",
+      "title": "宝石の国 1",
+      "coverImageURL": "https://dvs-cover.kodansha.co.jp/0000047266/NsJA9ryjR7yPiC8v4dDF61swDmY9yzLRTdw9UrlB.jpg",
+      "coverSHA256": "723ea175dd880017ab2e994ec981e628fed1233cbf6f0e1287eadbef8d55e737",
+      "dimensions": [
+        640,
+        929
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "id": "japan-sf-2026-1",
+      "isbn13": "9784336074843",
+      "title": "伊藤典夫評論集成",
+      "coverImageURL": "https://www.kokusho.co.jp/img/cover_l/9784336074843.jpg",
+      "coverSHA256": "5db6b8cf17fc44b68439360d960c563e5851e29a7ea73981cb897264fbf17ae1",
+      "dimensions": [
+        536,
+        700
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2000-1",
+      "isbn13": "9784488705039",
+      "title": "最果ての銀河船団 上",
+      "coverImageURL": "https://www.tsogen.co.jp/img/cover_image_l/70503.jpg",
+      "coverSHA256": "e3f723a68fc582f620aebc3a7c91300f4ba865b9df14c95b180f722e950842d3",
+      "dimensions": [
+        218,
+        312
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2002-1",
+      "isbn13": "9784047916081",
+      "title": "アメリカン・ゴッズ 上",
+      "coverImageURL": "https://cdn.kdkw.jp/cover_1000/200301/200301000339.webp",
+      "coverSHA256": "f022ecfe0333e34be0150d39af6e22a7b8a568dd11e2266fc67033f2a4140bf3",
+      "dimensions": [
+        685,
+        1000
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2004-1",
+      "isbn13": "9784488587048",
+      "title": "影の棲む城 上",
+      "coverImageURL": "https://www.tsogen.co.jp/img/cover_image_l/58704.jpg",
+      "coverSHA256": "f6e6e8a6386cc63b42035b1553f210b34a862d4c69ac56bff278b07557035093",
+      "dimensions": [
+        218,
+        306
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2006-1",
+      "isbn13": "9784488706036",
+      "title": "時間封鎖 上",
+      "coverImageURL": "https://www.tsogen.co.jp/img/cover_image_l/70603.jpg",
+      "coverSHA256": "3bb14f32a5e169420d9dccfaf4f01092a95ca9923116ecdc15651e7469dc27d7",
+      "dimensions": [
+        218,
+        307
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2007-1",
+      "isbn13": "9784488705053",
+      "title": "レインボーズ・エンド 上",
+      "coverImageURL": "https://www.tsogen.co.jp/img/cover_image_l/70505.jpg",
+      "coverSHA256": "ad1617e2ec67759a0f8bad4bb19a85101070fc17fb863be02e2a54cdf97842bc",
+      "dimensions": [
+        218,
+        307
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2009-1",
+      "isbn13": "9784047916340",
+      "title": "墓場の少年 ノーボディ・オーエンズの奇妙な生活",
+      "coverImageURL": "https://cdn.kdkw.jp/cover_1000/200806/200806000361.webp",
+      "coverSHA256": "5f1bd58cce5d50e6035414b80406410806c7b9d93d42c476220cc13786029cdd",
+      "dimensions": [
+        697,
+        1000
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2010-1",
+      "isbn13": "9784150118358",
+      "title": "都市と都市",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/614131.jpg",
+      "coverSHA256": "157056d39233a8ade97e3bd35b54f423bf7423fba95134417a006eb3fd49de1d",
+      "dimensions": [
+        1729,
+        2560
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2010-2",
+      "isbn13": "9784150118099",
+      "title": "ねじまき少女 上",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/610391.jpg",
+      "coverSHA256": "b2af86d29ca82ed9cd638be5ff92d94458b7147a2371d607f2a0d1c6df6d4750",
+      "dimensions": [
+        600,
+        895
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2012-1",
+      "isbn13": "9784488749019",
+      "title": "図書室の魔法 上",
+      "coverImageURL": "https://www.tsogen.co.jp/img/cover_image_l/74901.jpg",
+      "coverSHA256": "f13dd04fa5d160133ed500bbfe42425ae959e71dc7917b142efaab56337f5b94",
+      "dimensions": [
+        218,
+        306
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2014-1",
+      "isbn13": "9784488758011",
+      "title": "叛逆航路",
+      "coverImageURL": "https://www.tsogen.co.jp/img/cover_image_l/75801.jpg",
+      "coverSHA256": "e575298850df87e14f54baebd8cc97cc25ed865bc106d4fe132f72eb88795aaf",
+      "dimensions": [
+        218,
+        306
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2015-1",
+      "isbn13": "9784152098702",
+      "title": "三体",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/5209870.jpg",
+      "coverSHA256": "f587946ade5cfe4678424f031e6af0e76b77fec9d2f70fdacf25aabe77f60725",
+      "dimensions": [
+        757,
+        1100
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2016-1",
+      "isbn13": "9784488784010",
+      "title": "第五の季節",
+      "coverImageURL": "https://www.tsogen.co.jp/img/cover_image_l/78401.jpg",
+      "coverSHA256": "7197dbadf3928be3ccde870e43ee43d59d68d8f412ace1c3b2c01bfe91d5d97b",
+      "dimensions": [
+        218,
+        306
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2017-1",
+      "isbn13": "9784488784027",
+      "title": "オベリスクの門",
+      "coverImageURL": "https://www.tsogen.co.jp/img/cover_image_l/78402.jpg",
+      "coverSHA256": "6339b60deeabe7f944aae6a3ab4f16b0463f8c86573daa55cc87a07c4a464798",
+      "dimensions": [
+        218,
+        306
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2018-1",
+      "isbn13": "9784488784034",
+      "title": "輝石の空",
+      "coverImageURL": "https://www.tsogen.co.jp/img/cover_image_l/78403.jpg",
+      "coverSHA256": "1da76dcdfd25f980b92d73a2d088c66e1e898634c71ed689bcda236b58c0163d",
+      "dimensions": [
+        218,
+        306
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2019-1",
+      "isbn13": "9784150122942",
+      "title": "宇宙へ 上",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/612997.jpg",
+      "coverSHA256": "29e3c59f863fc672a061bcb5318d4db85acc1474b53ac9b7c1029a19d7214843",
+      "dimensions": [
+        1725,
+        2560
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2020-1",
+      "isbn13": "9784150123352",
+      "title": "帝国という名の記憶 上",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/613747.jpg",
+      "coverSHA256": "b18ecb26bba97abb553d841ebfe88cc163125eceb0e802cd550d3d2cc91ee376",
+      "dimensions": [
+        1726,
+        2560
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2021-1",
+      "isbn13": "9784488780036",
+      "title": "ネットワーク・エフェクト",
+      "coverImageURL": "https://www.tsogen.co.jp/img/cover_image_l/78003.jpg",
+      "coverSHA256": "d7005049bb73f1a5f2f6ba6962608a6455aed1e428a6401925ff826dedd08197",
+      "dimensions": [
+        218,
+        306
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2022-1",
+      "isbn13": "9784150123833",
+      "title": "平和という名の廃墟 上",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/614107.jpg",
+      "coverSHA256": "bd7ebab50867f95d7fb1d2d46dfe13f6ebb19c4fd88796fff74d2d9f2180a7ba",
+      "dimensions": [
+        1726,
+        2560
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2023-1",
+      "isbn13": "9784150206260",
+      "title": "イラクサ姫と骨の犬",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/70626.jpg",
+      "coverSHA256": "16479060c469f448abd4c08eecbc8a6b9ec3f74cdb08a5b2267e3c8c15d86969",
+      "dimensions": [
+        900,
+        1335
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2024-1",
+      "isbn13": "9784152104489",
+      "title": "宙の復讐者",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/5210448.jpg",
+      "coverSHA256": "7de1f4916c247dd48c810ded0f1216b294f7ec83207bf4651c3b6eed17412fe6",
+      "dimensions": [
+        1110,
+        1599
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "id": "hugo-best-novel-2025-1",
+      "isbn13": "9784152105059",
+      "title": "記銘師ディンの事件録",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/5210505.jpg",
+      "coverSHA256": "9a0d5655f8aa09d86faf8dbc82b9e5c009046ae985c961cd79cc7b4a53b38d45",
+      "dimensions": [
+        1330,
+        1925
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.booker.2000-2026",
+      "id": "booker-2008-1",
+      "isbn13": "9784163275604",
+      "title": "グローバリズム出づる処の殺人者より",
+      "coverImageURL": "https://b-bunshun.ismcdn.jp/mwimgs/5/3/480/img_53b8212713b2af29ba377ef9bd4e5546297259.jpg",
+      "coverSHA256": "9c9b8885216db899b6abb1f1fca390c49631228170d1d79728753297c838e560",
+      "dimensions": [
+        480,
+        694
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.booker.2000-2026",
+      "id": "booker-2009-1",
+      "isbn13": "9784152092052",
+      "title": "ウルフ・ホール 上",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/111343.jpg",
+      "coverSHA256": "4cab1ee18e200ef66db79d9503272adcc30b7db09286314a2faaa7d21ab9bcc8",
+      "dimensions": [
+        759,
+        1100
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.booker.2000-2026",
+      "id": "booker-2011-1",
+      "isbn13": "9784105900991",
+      "title": "終わりの感覚",
+      "coverImageURL": "https://www.shinchosha.co.jp/images_v2/book/cover/590099/590099_xl.jpg",
+      "coverSHA256": "e236bace279a1aa88864eb0c5c5732cf81b7e3244c54bec8a2e7954a41dc43d1",
+      "dimensions": [
+        412,
+        600
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.booker.2000-2026",
+      "id": "booker-2012-1",
+      "isbn13": "9784152094001",
+      "title": "罪人を召し出せ",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/113185.jpg",
+      "coverSHA256": "d3079de908f99a2a3a7d4a61fa20b1e6c7f4d7a099eea565974ad45f60db206e",
+      "dimensions": [
+        759,
+        1101
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.booker.2000-2026",
+      "id": "booker-2017-1",
+      "isbn13": "9784309207438",
+      "title": "リンカーンとさまよえる霊魂たち",
+      "coverImageURL": "https://www.kawade.co.jp/img/cover_l/9784309207438.jpg",
+      "coverSHA256": "2be90404ce8bdf8b4522b4249fce4ede976b5b44341c4d437c8a38a3855a1508",
+      "dimensions": [
+        2183,
+        3103
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.booker.2000-2026",
+      "id": "booker-2018-1",
+      "isbn13": "9784309208138",
+      "title": "ミルクマン",
+      "coverImageURL": "https://www.kawade.co.jp/img/cover_l/9784309208138.jpg",
+      "coverSHA256": "6f5801d0c660a753a97831f0c4104364a30dfa5c56075ab59bd87010d36cbb65",
+      "dimensions": [
+        500,
+        714
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.booker.2000-2026",
+      "id": "booker-2019-1",
+      "isbn13": "9784152099709",
+      "title": "誓願",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/5209970.jpg",
+      "coverSHA256": "e0cac1bf8520b6ac465a4f143fe90d48c1964bd5ec41c047af5a65ec75254d9b",
+      "dimensions": [
+        1330,
+        1925
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.booker.2000-2026",
+      "id": "booker-2020-1",
+      "isbn13": "9784152101259",
+      "title": "シャギー・ベイン",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/613980.jpg",
+      "coverSHA256": "6753223f09a27d8d18281ab8eb9e1cef17fe3fe16196513ab1acd8bf5a12fb22",
+      "dimensions": [
+        1761,
+        2560
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.booker.2000-2026",
+      "id": "booker-2021-1",
+      "isbn13": "9784152103390",
+      "title": "約束",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/614569.jpg",
+      "coverSHA256": "8edd26db88619f45ac14dc454e877ab57ef34e617fd873f81c877a45231b3c03",
+      "dimensions": [
+        1769,
+        2560
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.booker.2000-2026",
+      "id": "booker-2022-1",
+      "isbn13": "9784309208954",
+      "title": "マーリ・アルメイダの七つの月 上",
+      "coverImageURL": "https://www.kawade.co.jp/img/cover_l/9784309208954.jpg",
+      "coverSHA256": "9e6193232c85f50fec11e68e5ced4bc1644a973e476e7d1c3128c7363abffc39",
+      "dimensions": [
+        500,
+        719
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.booker.2000-2026",
+      "id": "booker-2023-1",
+      "isbn13": "9784152105141",
+      "title": "預言者の歌",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/5210514.jpg",
+      "coverSHA256": "dfab900c06ca09c060e8ff6b63b134c7c41ac38e8a71cb1b088777f623685bf3",
+      "dimensions": [
+        1735,
+        2500
+      ],
+      "visuallyReviewed": true
+    },
+    {
+      "shelfID": "jp.booker.2000-2026",
+      "id": "booker-2024-1",
+      "isbn13": "9784152105332",
+      "title": "オービタル",
+      "coverImageURL": "https://www.hayakawa-online.co.jp/img/goods/L/5210533.jpg",
+      "coverSHA256": "02e9ab2e0d2ce93bb675b44d33a8653194d78b6bcc4623e5526676c471f9bab2",
+      "dimensions": [
+        1295,
+        1866
+      ],
+      "visuallyReviewed": true
+    }
+  ]
+}

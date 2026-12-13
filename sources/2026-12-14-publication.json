@@ -1,0 +1,134 @@
+[
+  {
+    "shelfID": "jp.pulitzer-fiction.2000-2026",
+    "path": "presets/ピューリッツァー賞 フィクション部門 日本語版（2000-2026）.json",
+    "commit": "bce2fae22c2bb23675b1877fae1bc31fad1dcd21",
+    "url": "https://github.com/armtkzk/bucketcha-presets/commit/bce2fae22c2bb23675b1877fae1bc31fad1dcd21",
+    "blobSHA": "21a548de0c643fb6b02474811d5d752d544e2764",
+    "sha256": "454c37f8d55a65f68d3b24a15c93a9014dfd30e14babc2b7669d7667702b2bf3",
+    "remoteVerified": true,
+    "readbackRef": "830f74c93d2f523b583a53a4d14dbfe599746015",
+    "byteIdentical": true
+  },
+  {
+    "shelfID": "jp.honya-translation.2012-2026",
+    "path": "presets/本屋大賞 翻訳小説部門（2012-2026）.json",
+    "commit": "feaf664e499ccddfebe8424bebffae4070d63534",
+    "url": "https://github.com/armtkzk/bucketcha-presets/commit/feaf664e499ccddfebe8424bebffae4070d63534",
+    "blobSHA": "1c0c555c05198415749eaafe047536f552689feb",
+    "sha256": "d210419709ef7e4b8d9fd91084a1bf9b348556b3737e93e61a3e988eada71f0e",
+    "remoteVerified": true,
+    "readbackRef": "830f74c93d2f523b583a53a4d14dbfe599746015",
+    "byteIdentical": true
+  },
+  {
+    "shelfID": "jp.nobel-literature.representative-works",
+    "path": "presets/ノーベル文学賞 受賞者の代表作 日本語版.json",
+    "commit": "af86e75dcceba9c51ada9d01e218a09701c1420f",
+    "url": "https://github.com/armtkzk/bucketcha-presets/commit/af86e75dcceba9c51ada9d01e218a09701c1420f",
+    "blobSHA": "fd667b2761ad30b2d5fb9d343231bb133ec5818c",
+    "sha256": "07803a602289901f8c1795a5a42c4b5162974258685c7c003942ae9ad0e6f8e4",
+    "remoteVerified": true,
+    "readbackRef": "830f74c93d2f523b583a53a4d14dbfe599746015",
+    "byteIdentical": true
+  },
+  {
+    "shelfID": "jp.shinsho-taisho.2008-2026",
+    "path": "presets/新書大賞（2008-2026）.json",
+    "commit": "7478d86f0295f7206ba7fb25b5c9353c86fd6a6a",
+    "url": "https://github.com/armtkzk/bucketcha-presets/commit/7478d86f0295f7206ba7fb25b5c9353c86fd6a6a",
+    "blobSHA": "0344863dee0ac85798ade75f01544c9dcfad5340",
+    "sha256": "bc7e53a8716a6068feca44f7fc75b4d909950a60da936dc8bf00173e870433b2",
+    "remoteVerified": true,
+    "readbackRef": "830f74c93d2f523b583a53a4d14dbfe599746015",
+    "byteIdentical": true
+  },
+  {
+    "shelfID": "jp.edogawa-ranpo.2000-2026",
+    "path": "presets/江戸川乱歩賞（2000-2026）.json",
+    "commit": "144497b0c69be281e7c035883c8fd35caec49c47",
+    "url": "https://github.com/armtkzk/bucketcha-presets/commit/144497b0c69be281e7c035883c8fd35caec49c47",
+    "blobSHA": "10b2e46763d282e1165594e22c2b776036959d72",
+    "sha256": "a1f7481c64550e05009f6b62b46d2db7dcf74963eb95c8543b717989e2c98bc1",
+    "remoteVerified": true,
+    "readbackRef": "830f74c93d2f523b583a53a4d14dbfe599746015",
+    "byteIdentical": true
+  },
+  {
+    "shelfID": "jp.manga-taisho.2008-2026",
+    "path": "presets/マンガ大賞（2008-2026）.json",
+    "commit": "60b9c0a6c8617f4bcb2ac55efd25401adefaa2f8",
+    "url": "https://github.com/armtkzk/bucketcha-presets/commit/60b9c0a6c8617f4bcb2ac55efd25401adefaa2f8",
+    "blobSHA": "e57b4c55c551b8487de9c7b4f0368844ab9deaaf",
+    "sha256": "e3d9a36c5e5e7d8aec3e40228c9d933826a27f678b294bc353ee1a17d22ab042",
+    "remoteVerified": true,
+    "readbackRef": "830f74c93d2f523b583a53a4d14dbfe599746015",
+    "byteIdentical": true
+  },
+  {
+    "shelfID": "jp.naoki.2000-2026",
+    "path": "presets/直木賞（2000-2026）.json",
+    "commit": "44eaf8f5c667fae56adfcd2efafb60b769619fbf",
+    "url": "https://github.com/armtkzk/bucketcha-presets/commit/44eaf8f5c667fae56adfcd2efafb60b769619fbf",
+    "blobSHA": "063e190fdca8346c0957db2e08a73c09ffbb5d93",
+    "sha256": "670236fdd304e321f29e793d633d590c1fa8d5ec84453671d0edb5d99f99988b",
+    "remoteVerified": true,
+    "readbackRef": "830f74c93d2f523b583a53a4d14dbfe599746015",
+    "byteIdentical": true
+  },
+  {
+    "shelfID": "jp.akutagawa.2000-2026",
+    "path": "presets/芥川賞（2000-2026）.json",
+    "commit": "fc49504d5f8a78ce1c005f3a275963af90c1a6fd",
+    "url": "https://github.com/armtkzk/bucketcha-presets/commit/fc49504d5f8a78ce1c005f3a275963af90c1a6fd",
+    "blobSHA": "39f9fdf0e35217cd3c0990084816a1dff6027832",
+    "sha256": "fc76a3af0168d6447834ec39373206862f5ee5826a5361c3c05497047761da53",
+    "remoteVerified": true,
+    "readbackRef": "830f74c93d2f523b583a53a4d14dbfe599746015",
+    "byteIdentical": true
+  },
+  {
+    "shelfID": "jp.yamamoto-shugoro.1988-2026",
+    "path": "presets/山本周五郎賞（1988-2026）.json",
+    "commit": "ae70461bf4ffbdab969e3f298587e1081ec5ae1e",
+    "url": "https://github.com/armtkzk/bucketcha-presets/commit/ae70461bf4ffbdab969e3f298587e1081ec5ae1e",
+    "blobSHA": "99371c6ac539df2824781225f4db8502997d06c0",
+    "sha256": "27e11d87f9d680fca64aab23706b3fbacf9912f7659be8643bc81b4d55cd166f",
+    "remoteVerified": true,
+    "readbackRef": "830f74c93d2f523b583a53a4d14dbfe599746015",
+    "byteIdentical": true
+  },
+  {
+    "shelfID": "jp.japan-sf.1980-2026",
+    "path": "presets/日本SF大賞（1980-2026）.json",
+    "commit": "6a6b8ff56a80e748751b9350a767e17d0425fc3c",
+    "url": "https://github.com/armtkzk/bucketcha-presets/commit/6a6b8ff56a80e748751b9350a767e17d0425fc3c",
+    "blobSHA": "b347ec614aa2d390b202e196824f455448dd43b9",
+    "sha256": "062afc5a279bd2a3166c8c12722a2450cfd56ebb2448762497175dbe159d1370",
+    "remoteVerified": true,
+    "readbackRef": "830f74c93d2f523b583a53a4d14dbfe599746015",
+    "byteIdentical": true
+  },
+  {
+    "shelfID": "jp.hugo-best-novel.2000-2026",
+    "path": "presets/ヒューゴー賞 長編部門 日本語版（2000-2026）.json",
+    "commit": "0007cc81a852b101140a49cde8882c7ba0dcfb37",
+    "url": "https://github.com/armtkzk/bucketcha-presets/commit/0007cc81a852b101140a49cde8882c7ba0dcfb37",
+    "blobSHA": "411f625c5e4efc7bc048069adfe16e9abd03ad4d",
+    "sha256": "2e9500096e385c2154f0516021e7079a42552b5000dc16818a2caea171aceb2a",
+    "remoteVerified": true,
+    "readbackRef": "830f74c93d2f523b583a53a4d14dbfe599746015",
+    "byteIdentical": true
+  },
+  {
+    "shelfID": "jp.booker.2000-2026",
+    "path": "presets/ブッカー賞 日本語版（2000-2026）.json",
+    "commit": "830f74c93d2f523b583a53a4d14dbfe599746015",
+    "url": "https://github.com/armtkzk/bucketcha-presets/commit/830f74c93d2f523b583a53a4d14dbfe599746015",
+    "blobSHA": "d4f276c15e43614582f69d73f18306bad587a3db",
+    "sha256": "e496c117fb8d8e36061e1df4f18a3f356569a9f710f5a42ea314abaf5159b9c9",
+    "remoteVerified": true,
+    "readbackRef": "830f74c93d2f523b583a53a4d14dbfe599746015",
+    "byteIdentical": true
+  }
+]
