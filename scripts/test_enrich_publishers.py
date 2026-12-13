@@ -145,5 +145,41 @@ class CoverValidationTests(unittest.TestCase):
         self.assertEqual(maintenance.text(soup.div), '第一段落\n\n第二段落')
 
 
+class RetryPublisherRulesTests(unittest.TestCase):
+    def test_inertia_uses_primary_product_and_full_synopsis(self):
+        import html
+        url = 'https://www.shogakukan.co.jp/books/09167041'
+        book = dict(url='/books/09167041', title='バルバラ異界 1', isbn13_cd='9784091670410',
+                    image_url='/primary.jpg', promo_kbns=[
+                        dict(promo_kbn_name='内容紹介(500字)', pivot=dict(promo_contents='夢の島<バルバラ>の物語。')),
+                        dict(promo_kbn_name='短縮紹介', pivot=dict(promo_contents='短縮版'))])
+        data = dict(props=dict(book=book, zenkan_books=[dict(isbn13_cd='9784091670427', image_url='/other.jpg')]))
+        soup = maintenance.BeautifulSoup('<div data-page="' + html.escape(json.dumps(data), quote=True) + '"></div>', 'html.parser')
+        primary = maintenance.shogakukan_primary_product(soup, url)
+        self.assertEqual(maintenance.page_isbn(primary, '小学館'), '9784091670410')
+        self.assertEqual(maintenance.unique_value(primary, '#primary-synopsis'), '夢の島<バルバラ>の物語。')
+        self.assertEqual(primary.img['src'], 'https://www.shogakukan.co.jp/primary.jpg')
+        with self.assertRaisesRegex(ValueError, 'URL differs'):
+            maintenance.shogakukan_primary_product(soup, url + '9')
+
+    def test_isbn_search_input_is_not_primary_isbn(self):
+        soup = maintenance.BeautifulSoup('<dl><dt>ISBN</dt><dd><input name="isbn"></dd></dl>'
+            '<dl><dt>ISBN</dt><dd>9784003277010</dd></dl><a>9784003277027</a>', 'html.parser')
+        self.assertEqual(maintenance.page_isbn(soup, '岩波書店'), '9784003277010')
+
+    def test_hakusui_cover_excludes_zoom_icon(self):
+        soup = maintenance.BeautifulSoup('<div class="detailWrap"><div class="image">'
+            '<img src="cover.jpg"><a><img src="zoom.png"></a></div></div>', 'html.parser')
+        nodes = soup.select(maintenance.PROFILES['白水社']['cover'])
+        self.assertEqual([n['src'] for n in nodes], ['cover.jpg'])
+
+    def test_reviewed_boundaries_exclude_biography_and_recommendations(self):
+        for isbn, text, expected in [
+            ('9784560072172', '物語の紹介。\n［目次］\n序文', '物語の紹介。'),
+            ('9784560090329', '旅の紹介。\n［著者略歴］\n経歴', '旅の紹介。'),
+            ('9784000014083', '愛の物語。\n■ 書店員さんからの反響\n推薦', '愛の物語。')]:
+            self.assertEqual(maintenance.clean_synopsis(text, '', isbn), expected)
+
+
 if __name__ == '__main__':
     unittest.main()

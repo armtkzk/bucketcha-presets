@@ -1,0 +1,204 @@
+{
+  "shelfID": "jp.pulitzer-fiction.2000-2026",
+  "policy": "Retry only 189 unresolved rows; preserve editions, all other metadata, and previous successful updates.",
+  "books": [
+    {
+      "id": "pulitzer-fiction-2001-1",
+      "isbn13": "9784152083791",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "previousResearch": {
+        "id": "pulitzer-fiction-2001-1",
+        "isbn13": "9784152083791",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152083791",
+        "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152083791",
+        "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784152083791"
+      },
+      "retryResearchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152083791",
+      "retryResearchResult": {
+        "error": "dict() got multiple values for keyword argument 'status'"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2003-1",
+      "isbn13": "9784152085542",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "previousResearch": {
+        "id": "pulitzer-fiction-2003-1",
+        "isbn13": "9784152085542",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152085542",
+        "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152085542",
+        "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784152085542"
+      },
+      "retryResearchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152085542",
+      "retryResearchResult": {
+        "error": "dict() got multiple values for keyword argument 'status'"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2004-1",
+      "isbn13": "9784560090190",
+      "sourceURL": "https://www.hakusuisha.co.jp/book/b206365.html",
+      "note": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "previousResearch": {
+        "id": "pulitzer-fiction-2004-1",
+        "isbn13": "9784560090190",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784560090190",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      },
+      "retryCandidateURL": "https://www.hakusuisha.co.jp/book/b206365.html"
+    },
+    {
+      "id": "pulitzer-fiction-2005-1",
+      "isbn13": "9784400640011",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "previousResearch": {
+        "id": "pulitzer-fiction-2005-1",
+        "isbn13": "9784400640011",
+        "sourceURL": null,
+        "note": "公式ISBNは一致するが、内容紹介HTMLが壊れており一部の文章が属性値に入っている。手入力で補完せず、既存値を保持。",
+        "attemptedURL": "https://www.shinkyo-pb.com/books/%E3%82%AE%E3%83%AC%E3%82%A2%E3%83%89/"
+      },
+      "retryResearchURL": "https://www.shinkyo-pb.com/books/%E3%82%AE%E3%83%AC%E3%82%A2%E3%83%89/",
+      "retryResearchResult": {
+        "error": "dict() got multiple values for keyword argument 'status'"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2006-1",
+      "isbn13": "9784270005828",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "previousResearch": {
+        "id": "pulitzer-fiction-2006-1",
+        "isbn13": "9784270005828",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784270005828",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2007-1",
+      "isbn13": "9784152089267",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "previousResearch": {
+        "id": "pulitzer-fiction-2007-1",
+        "isbn13": "9784152089267",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152089267",
+        "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152089267",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      },
+      "retryResearchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152089267",
+      "retryResearchResult": {
+        "error": "dict() got multiple values for keyword argument 'status'"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2009-1",
+      "isbn13": "9784152091628",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "previousResearch": {
+        "id": "pulitzer-fiction-2009-1",
+        "isbn13": "9784152091628",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152091628",
+        "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152091628",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      },
+      "retryResearchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152091628",
+      "retryResearchResult": {
+        "error": "dict() got multiple values for keyword argument 'status'"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2010-1",
+      "isbn13": "9784560090213",
+      "sourceURL": "https://www.hakusuisha.co.jp/book/b206367.html",
+      "note": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "previousResearch": {
+        "id": "pulitzer-fiction-2010-1",
+        "isbn13": "9784560090213",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784560090213",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      },
+      "retryCandidateURL": "https://www.hakusuisha.co.jp/book/b206367.html"
+    },
+    {
+      "id": "pulitzer-fiction-2011-1",
+      "isbn13": "9784152093233",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "previousResearch": {
+        "id": "pulitzer-fiction-2011-1",
+        "isbn13": "9784152093233",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152093233",
+        "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152093233",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      },
+      "retryResearchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152093233",
+      "retryResearchResult": {
+        "error": "dict() got multiple values for keyword argument 'status'"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2015-1",
+      "isbn13": "9784105901295",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/590129/",
+      "previousResearch": {
+        "id": "pulitzer-fiction-2015-1",
+        "isbn13": "9784105901295",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/590129/",
+        "attemptedURL": "https://www.shinchosha.co.jp/book/590129/"
+      },
+      "retryResearchURL": "https://www.shinchosha.co.jp/book/590129/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.shinchosha.co.jp/book/590129/"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2016-1",
+      "isbn13": "9784152097026",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "previousResearch": {
+        "id": "pulitzer-fiction-2016-1",
+        "isbn13": "9784152097026",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152097026",
+        "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152097026",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      },
+      "retryResearchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152097026",
+      "retryResearchResult": {
+        "error": "dict() got multiple values for keyword argument 'status'"
+      }
+    }
+  ]
+}

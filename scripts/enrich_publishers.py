@@ -112,6 +112,43 @@ PROFILES['朝日新聞社'] = PROFILES['朝日新聞出版']
 
 
 
+PROFILES.update({
+    '岩波書店': dict(host='www.iwanami.co.jp', path=r'/book/b[0-9]+\.html', encoding='utf-8',
+        title='.pagetitle h1', description='#bookcontent > .wrap.cms', cover='#main > .image img, #main > .images .main .swiper-slide:first-child img'),
+    '白水社': dict(host='www.hakusuisha.co.jp', path=r'/book/b[0-9]+\.html', encoding='utf-8',
+        title='.titleWrap .left > h2', description='#content > .entry.cms', cover='.detailWrap .image > img'),
+    '徳間書店': dict(host='www.tokuma.jp', path=r'/book/b[0-9]+\.html', encoding='utf-8',
+        title='h1.titleType1', description='#bookSample'),
+})
+PROFILES['勁草書房'] = dict(host='www.keisoshobo.co.jp', path=r'/book/b[0-9]+\.html', encoding='utf-8',
+    title='h1.titleType1', description='#bookSample', cover='.cover > a > img')
+PROFILES['人文書院'] = dict(host='www.jimbunshoin.co.jp', path=r'/book/b[0-9]+\.html', encoding='utf-8',
+    title='.pagetitle h1', description='#bookcontent > .wrap.cms', cover='.cover .images .main .swiper-slide:first-child img')
+
+PROFILES.update({
+    '草思社': dict(host='www.soshisha.com', path=r'/book_search/detail/[0-9_]+\.html', encoding='utf-8',
+        title='.book-data .ttl', description='.book-data .sum', cover='#bookimg > img'),
+    '未知谷': dict(host='michitani.com', path=r'/books/[^/]+/', encoding='utf-8',
+        title='h1.book-title', description='.book-description > .entry-content', cover='.book-cover img'),
+    'クオン': dict(host='cuon.jp', path=r'/book/new-korea/[0-9]+', encoding='utf-8',
+        title='h2.entry-title', description='.entry-content-book-text > p:not([class])', cover='.entry-content-book-photo .photo img'),
+    '藤原書店': dict(host='www.fujiwara-shoten-store.jp', path=r'/SHOP/[0-9]{13}\.html', encoding='utf-8',
+        title='.itemOutline h1', description='p.bookExcerpt', cover='.itemThumb-main img.mainImg'),
+})
+
+PROFILES['福音館書店'] = dict(host='www.fukuinkan.co.jp', path=r'/book', encoding='utf-8',
+    title='h1[class*="main-detail__title"]', description='p[class*="main-detail__desc"]')
+
+ALTERNATE_PROFILES = {
+    ('集英社', 'shinsho.shueisha.co.jp'): dict(host='shinsho.shueisha.co.jp', path=r'/kikan/[0-9]+-[a-z]/', encoding='utf-8',
+        title='meta[property="og:title"]', description='.product_contents'),
+    ('小学館', 'www.shogakukan.co.jp'): dict(host='www.shogakukan.co.jp', path=r'/books/[0-9]{8}', encoding='utf-8',
+        title='#primary-title', description='#primary-synopsis', cover='#primary-cover', parser='shogakukan-inertia'),
+    ('光文社', 'books.kobunsha.com'): dict(host='books.kobunsha.com', path=r'/book/b[0-9]+\.html', encoding='utf-8',
+        title='.pagetitle h1', description='#bookcontent > .wrap.cms', cover='.cover .image img, .cover .images .main .swiper-slide:first-child img'),
+}
+
+
 def read_json(path):
     return json.loads(Path(path).read_text(encoding='utf-8'))
 
@@ -150,7 +187,7 @@ def fetch(url, cache, offline=False):
     require(not offline, 'Missing offline cache: ' + url)
     cache.mkdir(parents=True, exist_ok=True)
     try:
-        with urlopen(Request(url, headers={'User-Agent': 'BucketchaPresetMaintenance/1.0'}), timeout=30) as response:
+        with urlopen(Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=30) as response:
             data = response.read()
             metadata = {
                 'url': url, 'finalURL': response.url, 'status': response.status,
@@ -233,6 +270,14 @@ def checked_isbn(value):
 
 
 def page_isbn(soup, publisher):
+    if publisher == 'クオン':
+        values = [text(n) for n in soup.select('.entry-content-book-text > div') if re.fullmatch(r'[0-9-]{13,17}', text(n))]
+        require(len(set(values)) == 1, 'Missing or ambiguous main product ISBN')
+        return checked_isbn(values[0])
+    if publisher == '藤原書店':
+        values = re.findall(r'ISBN-13[：:]\s*([0-9-]+)', unique_value(soup, '.bookDetails'))
+        require(len(values) == 1, 'Missing or ambiguous main product ISBN')
+        return checked_isbn(values[0])
     if publisher in ('KADOKAWA', '角川書店'):
         return checked_isbn(unique_value(soup, 'dd.detail-isbn-text'))
     if publisher == '早川書房':
@@ -251,19 +296,54 @@ def page_isbn(soup, publisher):
             match = re.search(r'ISBN(?:コード)?[：:\s]*([0-9-]+)', text(node))
             if match:
                 values.append(match.group(1))
-    elif publisher in ('新潮社', 'みすず書房', '小学館', '三修社', '小鳥遊書房'):
+    elif publisher in ('新潮社', 'みすず書房', '小学館', '三修社', '小鳥遊書房', '岩波書店', '白水社', '徳間書店', '光文社', '未知谷', '福音館書店', '勁草書房', '人文書院', '静山社'):
         values = []
         for label in soup.select('th,dt'):
             if text(label) == 'ISBN':
                 value = label.find_next_sibling(['td','dd'])
                 if value:
-                    values.append(re.match(r'[0-9-]+', text(value)).group(0))
+                    match = re.match(r'[0-9-]+', text(value))
+                    if match:
+                        values.append(match.group(0))
     else:
         # Only labeled ISBN text is evidence, never related-book links or the URL itself.
         values = re.findall(r'ISBN(?:コード)?[：:\s]*([0-9-]+)', soup.get_text(' ', strip=True))
     values = list(dict.fromkeys(checked_isbn(value) for value in values))
     require(len(values) == 1, 'Missing or ambiguous product ISBN')
     return values[0]
+
+
+def shogakukan_primary_product(soup, product_url):
+    nodes = soup.select('[data-page]')
+    require(len(nodes) == 1, 'Missing or ambiguous publisher page data')
+    page = json.loads(nodes[0]['data-page'])
+    book = page.get('props', {}).get('book')
+    require(isinstance(book, dict), 'Missing primary product data')
+    require(urljoin(product_url, book.get('url', '')) == product_url, 'Primary product URL differs')
+    values = [item['pivot']['promo_contents'] for item in book.get('promo_kbns', [])
+              if item.get('promo_kbn_name') == '内容紹介(500字)' and item.get('pivot', {}).get('promo_contents')]
+    require(len(set(values)) == 1, 'Missing or ambiguous full primary synopsis')
+    # Protect literal Japanese angle-bracketed names before removing actual HTML tags.
+    import html
+    synopsis = re.sub(r'<([^A-Za-z/!][^>]*)>', lambda match: html.escape(match.group(0)), values[0])
+    primary = BeautifulSoup('<div></div>', 'html.parser')
+    for name, identifier, value in [('h1', 'primary-title', book.get('title')),
+                                    ('dd', 'primary-isbn', book.get('isbn13_cd'))]:
+        require(isinstance(value, str) and value, 'Missing primary product field')
+        node = primary.new_tag(name, id=identifier)
+        node.string = value
+        primary.div.append(node)
+    title = primary.find(id='primary-title')
+    label = primary.new_tag('dt')
+    label.string = 'ISBN'
+    title.insert_after(label)
+    description = primary.new_tag('div', id='primary-synopsis')
+    description.append(BeautifulSoup(synopsis, 'html.parser'))
+    primary.div.append(description)
+    require(isinstance(book.get('image_url'), str) and book['image_url'], 'Missing main product cover URL')
+    cover = primary.new_tag('img', id='primary-cover', src=urljoin(product_url, book['image_url']))
+    primary.div.append(cover)
+    return primary
 
 
 def clean_synopsis(value, publisher, isbn):
@@ -284,8 +364,9 @@ def clean_synopsis(value, publisher, isbn):
 
 
 def extract(book, entry, cache, offline):
-    profile = PROFILES[book['publisher']]
     parts = https_url(entry['sourceURL'])
+    profile = ALTERNATE_PROFILES.get((book['publisher'], parts.hostname), PROFILES.get(book['publisher']))
+    require(profile is not None, 'Publisher profile is not implemented')
     require(parts.hostname == profile['host'] and re.fullmatch(profile['path'], parts.path),
             'URL is not an approved publisher product page')
     data, response = fetch(entry['sourceURL'], cache, offline)
@@ -293,6 +374,8 @@ def extract(book, entry, cache, offline):
     require(re.fullmatch(profile['path'], urlsplit(response['finalURL']).path), 'Redirect left product path')
     require('text/html' in response['contentType'], 'Product response is not HTML')
     soup = BeautifulSoup(data.decode(profile['encoding']), 'html.parser')
+    if profile.get('parser') == 'shogakukan-inertia':
+        soup = shogakukan_primary_product(soup, response['finalURL'])
     isbn = page_isbn(soup, book['publisher'])
     require(isbn == checked_isbn(book['isbn13']), 'Product ISBN differs from existing edition')
     title = unique_value(soup, profile['title'])
@@ -316,7 +399,7 @@ def extract(book, entry, cache, offline):
     if cover.startswith('http://') and urlsplit(cover).hostname == parts.hostname:
         cover = 'https://' + cover[7:]
     https_url(cover)
-    require(not re.search(r'no[_-]?image|no[_-]?img|nowprinting|/00000\.', cover, re.I), 'Publisher has no cover artwork')
+    require(not re.search(r'no[_-]?image|no[_-]?img|now[_-]?printing|/00000\.', cover, re.I), 'Publisher has no cover artwork')
     image, image_response = fetch(cover, cache, offline)
     require(image_response['contentType'].startswith('image/'), 'Cover response is not an image')
     require(len(image) >= 1000, 'Cover image is suspiciously small')

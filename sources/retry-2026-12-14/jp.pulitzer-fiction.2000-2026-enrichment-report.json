@@ -1,0 +1,170 @@
+{
+  "shelfID": "jp.pulitzer-fiction.2000-2026",
+  "books": [
+    {
+      "id": "pulitzer-fiction-2001-1",
+      "title": "カヴァリエ&クレイの驚くべき冒険",
+      "isbn13": "9784152083791",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2003-1",
+      "title": "ミドルセックス",
+      "isbn13": "9784152085542",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2004-1",
+      "title": "地図になかった世界",
+      "isbn13": "9784560090190",
+      "sourceURL": "https://www.hakusuisha.co.jp/book/b206365.html",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784560090190",
+        "pageTitle": "地図になかった世界",
+        "htmlFinalURL": "https://www.hakusuisha.co.jp/book/b206365.html",
+        "htmlSHA256": "872c13775de94a732bbabfd0df771c9e093841a641c5f1adf5523f7bd6024218",
+        "htmlFetchedAt": "2026-12-13T16:46:34.968746+00:00",
+        "coverFinalURL": "https://www.hakusuisha.co.jp/images/book/206365.jpg",
+        "coverFetchedAt": "2026-12-13T16:50:17.394937+00:00",
+        "coverSHA256": "9217f562c199ccf6511b94994cc5a71a52e54199dfd30a228d9f47437fdd9959",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          200,
+          290
+        ],
+        "coverBytes": 17507,
+        "descriptionCharacters": 78,
+        "descriptionSelector": "#content > .entry.cms"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2005-1",
+      "title": "ギレアド",
+      "isbn13": "9784400640011",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2006-1",
+      "title": "マーチ家の父",
+      "isbn13": "9784270005828",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2007-1",
+      "title": "ザ・ロード",
+      "isbn13": "9784152089267",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2009-1",
+      "title": "オリーヴ・キタリッジの生活",
+      "isbn13": "9784152091628",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2010-1",
+      "title": "ティンカーズ",
+      "isbn13": "9784560090213",
+      "sourceURL": "https://www.hakusuisha.co.jp/book/b206367.html",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784560090213",
+        "pageTitle": "ティンカーズ",
+        "htmlFinalURL": "https://www.hakusuisha.co.jp/book/b206367.html",
+        "htmlSHA256": "920f2434c01c32cac6b5ab0c54cdb61a02ace25afd8bf6fb5e7ef36b8417913f",
+        "htmlFetchedAt": "2026-12-13T16:46:34.979451+00:00",
+        "coverFinalURL": "https://www.hakusuisha.co.jp/images/book/206367.jpg",
+        "coverFetchedAt": "2026-12-13T16:50:17.387636+00:00",
+        "coverSHA256": "f6177bc61c2368f0d8e8b2fc93fa5c32a2ca03a382aa8c50161ddabf67950f3f",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          200,
+          288
+        ],
+        "coverBytes": 17246,
+        "descriptionCharacters": 88,
+        "descriptionSelector": "#content > .entry.cms"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2011-1",
+      "title": "ならずものがやってくる",
+      "isbn13": "9784152093233",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2015-1",
+      "title": "すべての見えない光",
+      "isbn13": "9784105901295",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/590129/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2016-1",
+      "title": "シンパサイザー",
+      "isbn13": "9784152097026",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    }
+  ],
+  "counts": {
+    "updated": 2,
+    "source-only": 0,
+    "unresolved": 9,
+    "failed": 0
+  },
+  "inputSHA256": "e7d6b769858a167f39b731ca4b3b17cf72d53bd920b9038fc434a26036d13dec",
+  "manifestSHA256": "cd11f03529dc5763fbcd23b4b13b2eb9e1ae1786daf7fe5917a48a4f56597f5b",
+  "extractorSHA256": "ba415c8caba44e42b50b2f1b611ec59389d298a86d70c1267805f3ad3951ffeb",
+  "synopsisRulesSHA256": "4eecf2afc89f4fbc6121c820bc631300ffbe777caf46017f4297c0d551f7f4e2",
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "fullBaselineSHA256": "454c37f8d55a65f68d3b24a15c93a9014dfd30e14babc2b7669d7667702b2bf3",
+  "baselineCommit": "eae84e371ed97738d5006bff3a4f4952343bff23"
+}
