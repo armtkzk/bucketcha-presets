@@ -1,0 +1,490 @@
+{
+  "shelfID": "jp.shinsho-taisho.2008-2026",
+  "books": [
+    {
+      "id": "shinsho-taisho-2008",
+      "title": "生物と無生物のあいだ",
+      "isbn13": "9784061498914",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000147351",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784061498914 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784061498914",
+        "pageTitle": "生物と無生物のあいだ",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000147351",
+        "htmlSHA256": "c6a5e570e41ae52d7b4ac639df55b410bf88d8999433a5c58a44ac3e75321dee",
+        "htmlFetchedAt": "2026-12-13T16:19:51.951176+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000147351/zdpZouTYn5u6T05F4nRnIZ96oeVWzdOwRdE7fJ0L.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:37.574565+00:00",
+        "coverSHA256": "99c6c7cc088eab8eddcbb9892aac9dd5eb37c5c2986f8eda70ef5de0ae65c322",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          1061
+        ],
+        "coverBytes": 87720,
+        "descriptionCharacters": 162,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "shinsho-taisho-2009",
+      "title": "ルポ 貧困大国アメリカ",
+      "isbn13": "9784004311126",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "shinsho-taisho-2010",
+      "title": "日本辺境論",
+      "isbn13": "9784106103360",
+      "sourceURL": "https://www.shinchosha.co.jp/book/610336/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784106103360 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784106103360",
+        "pageTitle": "日本辺境論",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/610336/",
+        "htmlSHA256": "671a7b7b87ee5338370812b22b7cf3e7894079abb5ab52e5500a7ad6fd18d03d",
+        "htmlFetchedAt": "2026-12-13T16:19:51.891751+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/610336/610336_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.962547+00:00",
+        "coverSHA256": "35e87152ca3117aa7ed82008445f08cce62cf021f6743982d9fae3cf527eeccc",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          312,
+          500
+        ],
+        "coverBytes": 96958,
+        "descriptionCharacters": 193,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "shinsho-taisho-2011",
+      "title": "宇宙は何でできているのか",
+      "isbn13": "9784344981881",
+      "sourceURL": "https://www.gentosha.co.jp/book/detail/9784344981881/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784344981881 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784344981881",
+        "pageTitle": "宇宙は何でできているのか　素粒子物理学で解く宇宙の謎",
+        "htmlFinalURL": "https://www.gentosha.co.jp/book/detail/9784344981881/",
+        "htmlSHA256": "c8377f11649dc6a62569b793bf682cd934865b257cfccb990dcb0a27534cc63e",
+        "htmlFetchedAt": "2026-12-13T16:19:51.907782+00:00",
+        "coverFinalURL": "https://img.gentosha.co.jp/_cover_/9784344981881.jpg?p=book-sd&v=00",
+        "coverFetchedAt": "2026-12-13T16:23:45.310955+00:00",
+        "coverSHA256": "d9bf3b6e2c5f70bf97fe39bba57a30709e1425a0a76afd928864f1efe6ae95c0",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          476,
+          756
+        ],
+        "coverBytes": 23902,
+        "descriptionCharacters": 94,
+        "descriptionSelector": ".p-book-introductionBody > .m-article"
+      }
+    },
+    {
+      "id": "shinsho-taisho-2012",
+      "title": "ふしぎなキリスト教",
+      "isbn13": "9784062881005",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000210586",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062881005 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062881005",
+        "pageTitle": "ふしぎなキリスト教",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000210586",
+        "htmlSHA256": "d9c28e965ae356293a5fd5f0eb277585d4693d2625d2934c558d3dac2f5eaf8a",
+        "htmlFetchedAt": "2026-12-13T16:19:51.707818+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000210586/mdWTVOxPrzxID0B1CFfbAbFdoargECavMkur4qei.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:37.643535+00:00",
+        "coverSHA256": "97e2fb98ef40d2a964ea3acde6fc01e427b7eede6cd2d508e389801e3f96d02a",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          500,
+          815
+        ],
+        "coverBytes": 60172,
+        "descriptionCharacters": 142,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "shinsho-taisho-2013",
+      "title": "社会を変えるには",
+      "isbn13": "9784062881685",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000210654",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062881685 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062881685",
+        "pageTitle": "社会を変えるには",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000210654",
+        "htmlSHA256": "a7c54ebf587e1297b3ca385c2de03e0fa298180413c7d9094dcb5177d3a0e0ce",
+        "htmlFetchedAt": "2026-12-13T16:19:51.766016+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000210654/qxtUkntQoWXqrDS9vAGXLlB6GWuZR3OSciYAcbIl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:59.405809+00:00",
+        "coverSHA256": "deb7b687c162725408be0eff2aa81a2debf462964dd09339ecf42f3564220077",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          1026
+        ],
+        "coverBytes": 40018,
+        "descriptionCharacters": 244,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "shinsho-taisho-2014",
+      "title": "里山資本主義",
+      "isbn13": "9784041105122",
+      "sourceURL": "https://www.kadokawa.co.jp/product/321208000067/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784041105122 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784041105122",
+        "pageTitle": "里山資本主義 日本経済は「安心の原理」で動く",
+        "htmlFinalURL": "https://www.kadokawa.co.jp/product/321208000067/",
+        "htmlSHA256": "3376dd68c881846540317cc5d5eea423f0e9e319573d77b5d57a194b0e751ee1",
+        "htmlFetchedAt": "2026-12-13T16:19:52.254011+00:00",
+        "coverFinalURL": "https://cdn.kdkw.jp/cover_1000/321208/321208000067.webp",
+        "coverFetchedAt": "2026-12-13T16:29:39.607793+00:00",
+        "coverSHA256": "fc2daa4e1a85277d0724965152c59c238c28c1df26cbab9c0d5f62a542c667b3",
+        "coverContentType": "image/webp",
+        "coverDimensions": [
+          619,
+          1000
+        ],
+        "coverBytes": 33524,
+        "descriptionCharacters": 100,
+        "descriptionSelector": ".book-text .hide-text"
+      }
+    },
+    {
+      "id": "shinsho-taisho-2015",
+      "title": "地方消滅",
+      "isbn13": "9784121022820",
+      "sourceURL": "https://www.chuko.co.jp/product/102282/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784121022820 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784121022820",
+        "pageTitle": "地方消滅",
+        "htmlFinalURL": "https://www.chuko.co.jp/product/102282/",
+        "htmlSHA256": "b3a797d08cca6d885c50fd312d0eefe45133b24354a9554fc0e5d2e83009d989",
+        "htmlFetchedAt": "2026-12-13T16:26:01.265823+00:00",
+        "coverFinalURL": "https://www.chuko.co.jp/z-general/book-covers/102282.jpg",
+        "coverFetchedAt": "2026-12-13T16:32:58.408067+00:00",
+        "coverSHA256": "d4f2e42ee81cc3b392b9721acdb14aaa0ac2f499cf579287d9a4542e989dc8ad",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          809,
+          1280
+        ],
+        "coverBytes": 429537,
+        "descriptionCharacters": 206,
+        "descriptionSelector": ".detailed__book-introduction"
+      }
+    },
+    {
+      "id": "shinsho-taisho-2016",
+      "title": "京都ぎらい",
+      "isbn13": "9784022736314",
+      "sourceURL": "https://publications.asahi.com/product/17353.html",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784022736314 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784022736314",
+        "pageTitle": "京都ぎらい",
+        "htmlFinalURL": "https://publications.asahi.com/product/17353.html",
+        "htmlSHA256": "83bacfb02783ef5ca70e0804fd1974d66ee7e1e3e0def82ebd70fe19cb92f57b",
+        "htmlFetchedAt": "2026-12-13T16:19:52.214371+00:00",
+        "coverFinalURL": "https://publications.asahi.com/uploads/cover_image_17353_887b9200ce.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:06.074855+00:00",
+        "coverSHA256": "b3de52caf56e34723d62353f67c3cc74e6dc66a85fddc19c4fdfcf613c474a65",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          280,
+          450
+        ],
+        "coverBytes": 34658,
+        "descriptionCharacters": 117,
+        "descriptionSelector": "#doc01"
+      }
+    },
+    {
+      "id": "shinsho-taisho-2017",
+      "title": "言ってはいけない",
+      "isbn13": "9784106106637",
+      "sourceURL": "https://www.shinchosha.co.jp/book/610663/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784106106637 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784106106637",
+        "pageTitle": "言ってはいけない―残酷すぎる真実―",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/610663/",
+        "htmlSHA256": "b3df0dfebc036a6713dae3d88f46286a37e2414483deaf71f91704e0716660b9",
+        "htmlFetchedAt": "2026-12-13T16:19:52.037584+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/610663/610663_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:06.411397+00:00",
+        "coverSHA256": "1f64098d14c6f33a2bcb34e2e2e754fca19a04146101f8cb1a685e1f0ab89226",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          376,
+          600
+        ],
+        "coverBytes": 170130,
+        "descriptionCharacters": 197,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "shinsho-taisho-2018",
+      "title": "バッタを倒しにアフリカへ",
+      "isbn13": "9784334039899",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "shinsho-taisho-2019",
+      "title": "日本軍兵士",
+      "isbn13": "9784121024657",
+      "sourceURL": "https://www.chuko.co.jp/product/102465/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784121024657 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784121024657",
+        "pageTitle": "日本軍兵士―アジア・太平洋戦争の現実",
+        "htmlFinalURL": "https://www.chuko.co.jp/product/102465/",
+        "htmlSHA256": "0182bf9262a11409419e0613e8738358f8544c765472702e499374d2afe92b10",
+        "htmlFetchedAt": "2026-12-13T16:26:01.051489+00:00",
+        "coverFinalURL": "https://www.chuko.co.jp/z-general/book-covers/102465.jpg",
+        "coverFetchedAt": "2026-12-13T16:32:53.553973+00:00",
+        "coverSHA256": "5a62e6edc7a91379eb345779eb2cc9f3b9849ed4b65155940bd933228f3f03a9",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          500,
+          795
+        ],
+        "coverBytes": 192574,
+        "descriptionCharacters": 217,
+        "descriptionSelector": ".detailed__book-introduction"
+      }
+    },
+    {
+      "id": "shinsho-taisho-2020",
+      "title": "独ソ戦",
+      "isbn13": "9784004317852",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "shinsho-taisho-2021",
+      "title": "人新世の「資本論」",
+      "isbn13": "9784087211351",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-721135-1&title=books.shueisha.co.jp",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "shinsho-taisho-2022",
+      "title": "サラ金の歴史",
+      "isbn13": "9784121026347",
+      "sourceURL": "https://www.chuko.co.jp/product/102634/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784121026347 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784121026347",
+        "pageTitle": "サラ金の歴史",
+        "htmlFinalURL": "https://www.chuko.co.jp/product/102634/",
+        "htmlSHA256": "47cca96badc32ac8e516daf195199b138587156217e09dcbaddea8e4735b8ed8",
+        "htmlFetchedAt": "2026-12-13T16:26:01.050017+00:00",
+        "coverFinalURL": "https://www.chuko.co.jp/z-general/book-covers/102634.jpg",
+        "coverFetchedAt": "2026-12-13T16:32:53.725808+00:00",
+        "coverSHA256": "a7d5351bd8f3b3fbf1c4314660a16c78a404463c0acfdae16a114692fb67db31",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          757,
+          1200
+        ],
+        "coverBytes": 479812,
+        "descriptionCharacters": 190,
+        "descriptionSelector": ".detailed__book-introduction"
+      }
+    },
+    {
+      "id": "shinsho-taisho-2023",
+      "title": "現代思想入門",
+      "isbn13": "9784065274859",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000363613",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065274859 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065274859",
+        "pageTitle": "現代思想入門",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000363613",
+        "htmlSHA256": "95953a01d5c150d055b95312d3ee836c83e162dc5467084bd15908253c7ea55b",
+        "htmlFetchedAt": "2026-12-13T16:19:52.462818+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000363613/ithVlDD5LArJZdFQlNSGKpqTebWVztZUEsbe0P2D.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:59.671051+00:00",
+        "coverSHA256": "025c43c05dc1d556dcfff75cd1569106467198320b9215ae69a6aeec71ff4388",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          1047
+        ],
+        "coverBytes": 70003,
+        "descriptionCharacters": 353,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "shinsho-taisho-2024",
+      "title": "言語の本質",
+      "isbn13": "9784121027566",
+      "sourceURL": "https://www.chuko.co.jp/product/102756/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784121027566 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784121027566",
+        "pageTitle": "言語の本質",
+        "htmlFinalURL": "https://www.chuko.co.jp/product/102756/",
+        "htmlSHA256": "7bf4fac81c6b1ac1049b19ae197ecc93c905f0325d5577797b31870e5a5579d1",
+        "htmlFetchedAt": "2026-12-13T16:26:01.593977+00:00",
+        "coverFinalURL": "https://www.chuko.co.jp/z-general/book-covers/102756.jpg",
+        "coverFetchedAt": "2026-12-13T16:32:53.553361+00:00",
+        "coverSHA256": "8e4d3a2171b3812df58d932732a274715562ff5637218f382721f1f5f5d41035",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          850,
+          1348
+        ],
+        "coverBytes": 208574,
+        "descriptionCharacters": 196,
+        "descriptionSelector": ".detailed__book-introduction"
+      }
+    },
+    {
+      "id": "shinsho-taisho-2025",
+      "title": "なぜ働いていると本が読めなくなるのか",
+      "isbn13": "9784087213126",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents_amp.html?isbn=978-4-08-721312-6",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "shinsho-taisho-2026",
+      "title": "カウンセリングとは何か",
+      "isbn13": "9784065411957",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000419216",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065411957 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065411957",
+        "pageTitle": "カウンセリングとは何か　変化するということ",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000419216",
+        "htmlSHA256": "6b06300b3a678695dbeee8af6757b120a88ebaba0be08462b5104dec3168ed20",
+        "htmlFetchedAt": "2026-12-13T16:19:52.514756+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000419216/0mifrfej1cw350YkXlBgoOMCM0q2w3ZsdHh8xu4f.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:37.576746+00:00",
+        "coverSHA256": "b26c95f04f15455e84907adfb1002fb5bdec370c6ad9cb38cbad30bf8ff6e7e6",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          1046
+        ],
+        "coverBytes": 86530,
+        "descriptionCharacters": 382,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    }
+  ],
+  "counts": {
+    "updated": 14,
+    "source-only": 0,
+    "unresolved": 5,
+    "failed": 0
+  },
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "inputSHA256": "f6bc809894810d6740ec77d77b6a027fe5c2727af73c1de44b686fb263c7da58",
+  "manifestSHA256": "d3b81625f43ce59fd6e4d34ef360cb3fe44dd884fbe8224b4a588fe8920920c9",
+  "synopsisRulesSHA256": "8bda83257a362a451ce850b64286e3d7acc1b0c6f9064786512c557317040528",
+  "extractorSHA256": "f8ecb7bb6273111b0b6ae40b9482f38e174f548bd175d0649ab46496f3b7cfb3"
+}

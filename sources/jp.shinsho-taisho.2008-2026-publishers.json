@@ -1,0 +1,142 @@
+{
+  "shelfID": "jp.shinsho-taisho.2008-2026",
+  "policy": "Preserve editions and all metadata except sourceURL, coverImageURL and bookDescription. URLs reviewed by Codex; extraction uses fixed code.",
+  "books": [
+    {
+      "id": "shinsho-taisho-2008",
+      "isbn13": "9784061498914",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000147351",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784061498914 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000147351"
+    },
+    {
+      "id": "shinsho-taisho-2009",
+      "isbn13": "9784004311126",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784004311126",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "shinsho-taisho-2010",
+      "isbn13": "9784106103360",
+      "sourceURL": "https://www.shinchosha.co.jp/book/610336/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784106103360 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/610336/"
+    },
+    {
+      "id": "shinsho-taisho-2011",
+      "isbn13": "9784344981881",
+      "sourceURL": "https://www.gentosha.co.jp/book/detail/9784344981881/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784344981881 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.gentosha.co.jp/book/detail/9784344981881/"
+    },
+    {
+      "id": "shinsho-taisho-2012",
+      "isbn13": "9784062881005",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000210586",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062881005 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000210586"
+    },
+    {
+      "id": "shinsho-taisho-2013",
+      "isbn13": "9784062881685",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000210654",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062881685 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000210654"
+    },
+    {
+      "id": "shinsho-taisho-2014",
+      "isbn13": "9784041105122",
+      "sourceURL": "https://www.kadokawa.co.jp/product/321208000067/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784041105122 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kadokawa.co.jp/product/321208000067/"
+    },
+    {
+      "id": "shinsho-taisho-2015",
+      "isbn13": "9784121022820",
+      "sourceURL": "https://www.chuko.co.jp/product/102282/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784121022820 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.chuko.co.jp/product/102282/"
+    },
+    {
+      "id": "shinsho-taisho-2016",
+      "isbn13": "9784022736314",
+      "sourceURL": "https://publications.asahi.com/product/17353.html",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784022736314 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://publications.asahi.com/product/17353.html"
+    },
+    {
+      "id": "shinsho-taisho-2017",
+      "isbn13": "9784106106637",
+      "sourceURL": "https://www.shinchosha.co.jp/book/610663/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784106106637 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/610663/"
+    },
+    {
+      "id": "shinsho-taisho-2018",
+      "isbn13": "9784334039899",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784334039899",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "shinsho-taisho-2019",
+      "isbn13": "9784121024657",
+      "sourceURL": "https://www.chuko.co.jp/product/102465/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784121024657 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.chuko.co.jp/product/102465/"
+    },
+    {
+      "id": "shinsho-taisho-2020",
+      "isbn13": "9784004317852",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784004317852",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "shinsho-taisho-2021",
+      "isbn13": "9784087211351",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-721135-1&title=books.shueisha.co.jp",
+      "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-721135-1&title=books.shueisha.co.jp"
+    },
+    {
+      "id": "shinsho-taisho-2022",
+      "isbn13": "9784121026347",
+      "sourceURL": "https://www.chuko.co.jp/product/102634/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784121026347 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.chuko.co.jp/product/102634/"
+    },
+    {
+      "id": "shinsho-taisho-2023",
+      "isbn13": "9784065274859",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000363613",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065274859 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000363613"
+    },
+    {
+      "id": "shinsho-taisho-2024",
+      "isbn13": "9784121027566",
+      "sourceURL": "https://www.chuko.co.jp/product/102756/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784121027566 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.chuko.co.jp/product/102756/"
+    },
+    {
+      "id": "shinsho-taisho-2025",
+      "isbn13": "9784087213126",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents_amp.html?isbn=978-4-08-721312-6",
+      "attemptedURL": "https://www.shueisha.co.jp/books/items/contents_amp.html?isbn=978-4-08-721312-6"
+    },
+    {
+      "id": "shinsho-taisho-2026",
+      "isbn13": "9784065411957",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000419216",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065411957 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000419216"
+    }
+  ]
+}
