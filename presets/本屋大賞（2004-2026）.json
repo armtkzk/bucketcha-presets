@@ -2,7 +2,6 @@
   "id": "jp.honya-taisho.2004-2026",
   "title": "本屋大賞（2004–2026）",
   "description": "2004年から2026年までの本屋大賞（大賞）受賞作全23作品。原則として初出単行本を採用し、分冊作品の書誌情報は第1巻を代表とする。",
-  "language": "ja",
   "books": [
     {
       "id": "honya-taisho-2004",
@@ -16,7 +15,11 @@
       "pageCount": 256,
       "bookDescription": "事故の後、新しい記憶を長く保てなくなった数学者と、彼の家政婦、その息子が交流を重ねる。数学を通して生まれる信頼と、記憶に依存しない人間関係を描く。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784104013036-L.jpg?default=false",
-      "sourceURL": "https://www.shinchosha.co.jp/book/401303"
+      "sourceURL": "https://www.shinchosha.co.jp/book/401303",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2005",
@@ -30,7 +33,11 @@
       "pageCount": 352,
       "bookDescription": "高校最後の歩行祭で、甲田貴子は同級生とともに夜通し歩く。ある秘密と決意を抱えた彼女は、長い道のりの中で友人たちや自身の過去と向き合う。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784103971054-L.jpg?default=false",
-      "sourceURL": "https://www.shinchosha.co.jp/book/397105/"
+      "sourceURL": "https://www.shinchosha.co.jp/book/397105/",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2006",
@@ -44,7 +51,11 @@
       "pageCount": 449,
       "bookDescription": "九州で母に育てられた青年が上京し、仕事や生活に悩みながら成長する。母との東京での暮らしと別れを通して、家族のつながりを描く自伝的小説。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784594049669-L.jpg?default=false",
-      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007805204"
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007805204",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2007",
@@ -58,7 +69,11 @@
       "pageCount": 228,
       "bookDescription": "高校で陸上競技を始めた神谷新二は、才能ある幼なじみと切磋琢磨し、短距離走やリレーに取り組む。競技を通じた成長と仲間との関係を描く三部作。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784062135627-L.jpg?default=false",
-      "sourceURL": "https://www.books.or.jp/book-details/9784062135627"
+      "sourceURL": "https://www.books.or.jp/book-details/9784062135627",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2008",
@@ -72,7 +87,11 @@
       "pageCount": 512,
       "bookDescription": "仙台で起きた首相暗殺事件の容疑者に仕立てられた青柳雅春が、身の潔白を求めて逃亡する。友人や過去の知人との関係を通し、権力と情報操作の問題が描かれる。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784104596034-L.jpg?default=false",
-      "sourceURL": "https://www.shinchosha.co.jp/book/459603/"
+      "sourceURL": "https://www.shinchosha.co.jp/book/459603/",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2009",
@@ -86,7 +105,11 @@
       "pageCount": 268,
       "bookDescription": "娘を亡くした中学校教師が、教え子たちの関与を告げる。教師、生徒、家族など複数の人物の語りが交錯し、事件の背景とそれぞれの認識が明らかになる。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784575236286-L.jpg?default=false",
-      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009436048"
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009436048",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2010",
@@ -100,7 +123,11 @@
       "pageCount": 480,
       "bookDescription": "江戸時代の碁打ちである渋川春海が、天体観測や算術の研究を通じて日本独自の暦を作る事業に挑む。学問と政治の関係、研究者としての成長を描く。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784048740135-L.jpg?default=false",
-      "sourceURL": "https://www.kadokawa.co.jp/product/200907000044/"
+      "sourceURL": "https://www.kadokawa.co.jp/product/200907000044/",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2011",
@@ -114,7 +141,11 @@
       "pageCount": 255,
       "bookDescription": "刑事であり財閥の令嬢でもある宝生麗子は、難事件に直面するたびに執事の影山に相談する。影山は鋭い観察と推理で事件の真相に迫る。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784093862806-L.jpg?default=false",
-      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000010976060"
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000010976060",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2012",
@@ -128,7 +159,11 @@
       "pageCount": 259,
       "bookDescription": "出版社の営業部から辞書編集部へ異動した馬締光也が、新しい国語辞典の編纂に取り組む。編集者たちの長年の共同作業と日本語への関心を描く。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784334927769-L.jpg?default=false",
-      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000011275493"
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000011275493",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2013",
@@ -142,7 +177,11 @@
       "pageCount": 380,
       "bookDescription": "石油事業を営む国岡鐡造は、敗戦後の混乱の中で会社を再建し、国際的な石油市場に挑む。実在の実業家をモデルとする歴史経済小説。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784062175647-L.jpg?default=false",
-      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I023775806"
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I023775806",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2014",
@@ -156,7 +195,11 @@
       "pageCount": 480,
       "bookDescription": "戦国時代、村上海賊の頭領の娘・景が、織田信長と石山本願寺の対立に巻き込まれる。瀬戸内海の海賊衆と戦乱を背景に、彼女の選択と成長を描く。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784103068822-L.jpg?default=false",
-      "sourceURL": "https://www.shinchosha.co.jp/book/306882/"
+      "sourceURL": "https://www.shinchosha.co.jp/book/306882/",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2015",
@@ -170,7 +213,11 @@
       "pageCount": 568,
       "bookDescription": "謎の感染症が広がる世界で、元戦士のヴァンと医術師ホッサルがそれぞれの立場から生存と病の解明に取り組む。社会と自然、人間の共存を描く。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784041018880-L.jpg?default=false",
-      "sourceURL": "https://www.kadokawa.co.jp/product/321403000185/"
+      "sourceURL": "https://www.kadokawa.co.jp/product/321403000185/",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2016",
@@ -184,7 +231,11 @@
       "pageCount": 248,
       "bookDescription": "ピアノの音に魅了された青年・外村は調律師を志す。先輩や演奏家との交流を重ねながら、技術と感性を磨き、自らの仕事の意味を探る。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784163902944-L.jpg?default=false",
-      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163902944"
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163902944",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2017",
@@ -198,7 +249,11 @@
       "pageCount": 512,
       "bookDescription": "国際ピアノコンクールに集まった経歴の異なる若い演奏家たちが、互いの音楽に触れながら競い合う。才能、努力、芸術の意味を複数の視点から描く。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784344030039-L.jpg?default=false",
-      "sourceURL": "https://www.gentosha.co.jp/book/detail/9784344030039/"
+      "sourceURL": "https://www.gentosha.co.jp/book/detail/9784344030039/",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2018",
@@ -212,7 +267,11 @@
       "pageCount": 558,
       "bookDescription": "学校に通えなくなったこころは、自室の鏡から不思議な城へ導かれる。そこで出会った同年代の子どもたちと時間を過ごすうちに、互いの事情や城の秘密に近づく。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784591153321-L.jpg?default=false",
-      "sourceURL": "https://www.books.or.jp/book-details/9784591153321"
+      "sourceURL": "https://www.books.or.jp/book-details/9784591153321",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2019",
@@ -226,7 +285,11 @@
       "pageCount": 376,
       "bookDescription": "血縁のない親たちの間で育った森宮優子は、家族構成が何度も変わる生活を経験してきた。彼女の日常から、血縁だけでは決まらない家族のあり方を描く。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784163907956-L.jpg?default=false",
-      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163907956"
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163907956",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2020",
@@ -240,7 +303,11 @@
       "pageCount": 314,
       "bookDescription": "幼少期のある出来事によって被害者と加害者という立場に置かれた更紗と文が、年月を経て再会する。社会の認識と本人たちの経験のずれ、関係の自由を描く。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784488028022-L.jpg?default=false",
-      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488028022"
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488028022",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2021",
@@ -254,7 +321,11 @@
       "pageCount": 272,
       "bookDescription": "傷ついた過去を持つ女性・貴瑚は、移り住んだ町で虐待を受けている少年と出会う。孤立や家族の問題に直面する二人が、支え合う関係を築いていく。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784120052989-L.jpg?default=false",
-      "sourceURL": "https://www.books.or.jp/book-details/9784120052989"
+      "sourceURL": "https://www.books.or.jp/book-details/9784120052989",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2022",
@@ -268,7 +339,11 @@
       "pageCount": 496,
       "bookDescription": "第二次世界大戦中、家族を失ったソ連の少女セラフィマは、女性兵士たちと訓練を受け、独ソ戦の前線へ向かう。戦争が個人の倫理や人間関係に与える影響を描く。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784152100641-L.jpg?default=false",
-      "sourceURL": "https://www.books.or.jp/book-details/9784152100641"
+      "sourceURL": "https://www.books.or.jp/book-details/9784152100641",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2023",
@@ -282,7 +357,11 @@
       "pageCount": 352,
       "bookDescription": "瀬戸内海の島で出会った高校生の暁海と櫂は、互いに家庭の事情を抱えながら惹かれ合う。進路や仕事、家族への責任をめぐる選択を通じ、長い年月にわたる二人の関係を描く。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784065281499-L.jpg?default=false",
-      "sourceURL": "https://www.books.or.jp/book-details/9784065281499"
+      "sourceURL": "https://www.books.or.jp/book-details/9784065281499",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2024",
@@ -296,7 +375,11 @@
       "pageCount": 208,
       "bookDescription": "滋賀県大津市に住む成瀬あかりは、閉店する百貨店の企画や漫才など、独自の目標に次々と取り組む。周囲の人々との関わりを通じ、彼女の青春を描く連作短編集。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784103549512-L.jpg?default=false",
-      "sourceURL": "https://www.shinchosha.co.jp/book/354951/"
+      "sourceURL": "https://www.shinchosha.co.jp/book/354951/",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2025",
@@ -310,7 +393,11 @@
       "pageCount": 304,
       "bookDescription": "弟を亡くした薫子は、弟の元恋人・せつなと出会い、家事代行サービス会社の活動を手伝うようになる。食事や家事を通して、喪失を抱えた人々が互いを理解していく。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784065350263-L.jpg?default=false",
-      "sourceURL": "https://www.books.or.jp/book-details/9784065350263"
+      "sourceURL": "https://www.books.or.jp/book-details/9784065350263",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     },
     {
       "id": "honya-taisho-2026",
@@ -324,7 +411,12 @@
       "pageCount": 448,
       "bookDescription": "ファンダムをビジネスとして運営する人、熱中する人、かつて熱中していた人の視点を通じて、現代の推し活と集団への帰属を描く。人が物語を信じることと、経済や社会の関係を問う。",
       "coverImageURL": "https://covers.openlibrary.org/b/isbn/9784296121045-L.jpg?default=false",
-      "sourceURL": "https://www.books.or.jp/book-details/9784296121045"
+      "sourceURL": "https://www.books.or.jp/book-details/9784296121045",
+      "authorBiography": null,
+      "edition": null,
+      "format": null,
+      "genres": null
     }
-  ]
+  ],
+  "region": "JP"
 }
