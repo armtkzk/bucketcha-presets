@@ -4,25 +4,20 @@ Add or edit **one JSON file per preset**. There is no catalog to maintain.
 
 ## Location
 
+All preset JSON files live directly in `presets/`, without country or genre subfolders.
+
 ```
 presets/
-  US/
-    Mystery/
-      Edgar Awards Best Novel 2000-2020.json
-  global/
-    Literature/
-      Nobel Prize in Literature.json  (example location; not yet supplied)
+  Edgar Awards Best Novel 2000-2020.json
 ```
 
-The layout is exactly `presets/COUNTRY/Genre/Preset Name.json`.
+For example, a future Japanese-language Nobel collection would be `presets/ノーベル文学賞（日本語版）.json`, with `language: "ja"` inside that JSON. An English edition can be a separate file with `language: "en"`. These Nobel files are examples, not supplied collections.
 
-- Country: ISO 3166-1 alpha-2 (for example US, JP), or `global` for Worldwide.
-- Genre: a readable English folder name, for example Mystery or Literature.
-- Filename: the readable name shown in the list, ending in `.json`. Spaces and Unicode are supported. Do not use `%`, `\`, `?`, `#`, `:`, control characters, leading dots, or surrounding whitespace.
+Use a readable filename: the app displays it without `.json`. Spaces and Unicode are supported. Do not use `%`, `\`, `?`, `#`, `:`, control characters, leading dots, or surrounding whitespace.
 
-The app shows Country → Genre → filenames as standard lists. Until a preset is selected, it downloads only directory metadata, with no book JSON or images. It uses GitHub's public Git Trees API without authentication through URLSession. The directory and selected shelf JSON are cached for 24 hours and support pull-to-refresh and offline fallback. GitHub applies an unauthenticated request limit; cached browsing needs no further API calls.
+The app shows a flat list of filenames. It fetches GitHub directory metadata through the public Git Trees API without authentication using URLSession. No book JSON or images are downloaded for the list. Selecting a preset loads just that file and displays its books as a grid. Language comes from the JSON, independently of the app display language. There is no country or genre navigation or setting.
 
-Selecting a file downloads that one JSON and displays its book covers as a grid. Country and genre come from folders, so do not duplicate them inside JSON. Display language, browsing country, and the shelf's book language are independent.
+The directory and selected files are cached for 24 hours, with pull-to-refresh and offline fallback. GitHub applies an unauthenticated API request limit; cached browsing makes no additional API calls.
 
 ## One shelf file
 
@@ -42,7 +37,7 @@ Every book has the same flat fields:
 
 Keep all fields present. Missing values use JSON `null`, never invented data or empty strings. ISBNs must pass check-digit validation; ISBN-10 and ISBN-13 must describe the same edition. Publisher, publication date, source URL and image must match that edition. Date precision may be YYYY, YYYY-MM, or YYYY-MM-DD. Language is specified once per shelf.
 
-Copy the Edgar sample to the desired country and genre folder, then edit the shelf and book IDs and metadata. Commit the file to main. No catalog edit, generated list, app update, or extra folder levels are needed. Pull to refresh in the app after publishing; GitHub caches may take several minutes to propagate.
+Copy the Edgar sample directly into `presets/` under a new filename, then edit the shelf and book IDs, language, description, and metadata. Commit the file to main. No catalog edit, generated list, app update, or extra folder levels are needed. Pull to refresh in the app after publishing; GitHub caches may take several minutes to propagate.
 
 ## Import behavior
 
@@ -50,4 +45,4 @@ Tapping a book opens read-only details without saving it. Add to My Shelves crea
 
 ## Validation
 
-Install `jsonschema`, then run `python scripts/validate.py`. This checks folder depth, IDs, explicit nulls, fields, URLs and ISBNs. Edition research remains in `sources/edition-verification.json`, outside app payloads.
+Install `jsonschema`, then run `python scripts/validate.py`. This checks flat placement, IDs, explicit nulls, fields, URLs and ISBNs. Edition research remains in `sources/edition-verification.json`, outside app payloads.

@@ -1,6 +1,5 @@
 from pathlib import Path
 import json
-import re
 from urllib.parse import urlsplit
 from jsonschema import Draft202012Validator, FormatChecker
 
@@ -29,9 +28,8 @@ book_total = 0
 for path in files:
     require(not path.is_symlink(), 'Symlink presets are not supported')
     parts = path.relative_to(ROOT / 'presets').parts
-    require(len(parts) == 3, 'Use presets/COUNTRY/Genre/Preset Name.json')
-    require(re.fullmatch(r'[A-Z]{2}|global', parts[0]), 'Use ISO alpha-2 or global')
-    for part in parts[1:]:
+    require(len(parts) == 1, 'Use presets/Preset Name.json')
+    for part in parts:
         require(part and not part.startswith('.') and part == part.strip() and not any(c in part for c in '%\\?#:') and not any(ord(c) < 32 for c in part), 'Invalid folder or filename')
     shelf = read(path)
     validator.validate(shelf)
