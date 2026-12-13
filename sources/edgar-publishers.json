@@ -1,0 +1,164 @@
+{
+  "shelfID": "jp.edgar-best-novel.2000-2026",
+  "policy": "Preserve existing editions and change only sourceURL, coverImageURL and bookDescription. Codex resolves URLs; code extracts page content. Unresolved books retain their original values.",
+  "books": [
+    {
+      "id": "edgar-best-novel-2000-1",
+      "isbn13": "9784062734714",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000202531",
+      "note": "Codex located 骨（上） in the publisher catalogue (page=309); product page displays ISBN 9784062734714."
+    },
+    {
+      "id": "edgar-best-novel-2001-1",
+      "isbn13": "9784152083760",
+      "sourceURL": null,
+      "note": "No current matching print-edition product page found in publisher title/partial-title searches; the earlier print product URL is missing where identifiable. Preserve the existing edition and fields."
+    },
+    {
+      "id": "edgar-best-novel-2002-1",
+      "isbn13": "9784152084477",
+      "sourceURL": null,
+      "note": "No current matching print-edition product page found in publisher title/partial-title searches; the earlier print product URL is missing where identifiable. Preserve the existing edition and fields."
+    },
+    {
+      "id": "edgar-best-novel-2003-1",
+      "isbn13": "9784488153090",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488153090/",
+      "note": "Existing URL is the publisher product page; validate the edition ISBN before extracting."
+    },
+    {
+      "id": "edgar-best-novel-2004-1",
+      "isbn13": "9784150017286",
+      "sourceURL": null,
+      "note": "No current matching print-edition product page found in publisher title/partial-title searches; the earlier print product URL is missing where identifiable. Preserve the existing edition and fields."
+    },
+    {
+      "id": "edgar-best-novel-2005-1",
+      "isbn13": "9784152086761",
+      "sourceURL": null,
+      "note": "No current matching print-edition product page found in publisher title/partial-title searches; the earlier print product URL is missing where identifiable. Preserve the existing edition and fields."
+    },
+    {
+      "id": "edgar-best-novel-2006-1",
+      "isbn13": "9784151766510",
+      "sourceURL": null,
+      "note": "No current matching print-edition product page found in publisher title/partial-title searches; the earlier print product URL is missing where identifiable. Preserve the existing edition and fields."
+    },
+    {
+      "id": "edgar-best-novel-2007-1",
+      "isbn13": "9784151775017",
+      "sourceURL": null,
+      "note": "No current matching print-edition product page found in publisher title/partial-title searches; the earlier print product URL is missing where identifiable. Preserve the existing edition and fields."
+    },
+    {
+      "id": "edgar-best-novel-2008-1",
+      "isbn13": "9784151767029",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000433102/",
+      "note": "Codex located the publisher product page; exact existing ISBN must also pass the extractor."
+    },
+    {
+      "id": "edgar-best-novel-2009-1",
+      "isbn13": "9784151779015",
+      "sourceURL": null,
+      "note": "No current matching print-edition product page found in publisher title/partial-title searches; the earlier print product URL is missing where identifiable. Preserve the existing edition and fields."
+    },
+    {
+      "id": "edgar-best-novel-2010-1",
+      "isbn13": "9784151767036",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000433103/",
+      "note": "Codex located the publisher product page; exact existing ISBN must also pass the extractor."
+    },
+    {
+      "id": "edgar-best-novel-2011-1",
+      "isbn13": "9784150018542",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000211854/",
+      "note": "Codex located the publisher product page; exact existing ISBN must also pass the extractor."
+    },
+    {
+      "id": "edgar-best-novel-2012-1",
+      "isbn13": "9784150018665",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000211866/",
+      "note": "Codex located the publisher product page; exact existing ISBN must also pass the extractor."
+    },
+    {
+      "id": "edgar-best-novel-2013-1",
+      "isbn13": "9784150018696",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000211869/",
+      "note": "Codex located the publisher product page; exact existing ISBN must also pass the extractor."
+    },
+    {
+      "id": "edgar-best-novel-2014-1",
+      "isbn13": "9784150018900",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000211890/",
+      "note": "Codex located the publisher product page; exact existing ISBN must also pass the extractor."
+    },
+    {
+      "id": "edgar-best-novel-2015-1",
+      "isbn13": "9784163905167",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163905167",
+      "note": "Existing URL is the publisher product page; validate the edition ISBN before extracting."
+    },
+    {
+      "id": "edgar-best-novel-2016-1",
+      "isbn13": "9784150019174",
+      "sourceURL": null,
+      "note": "No current matching print-edition product page found in publisher title/partial-title searches; the earlier print product URL is missing where identifiable. Preserve the existing edition and fields."
+    },
+    {
+      "id": "edgar-best-novel-2017-1",
+      "isbn13": "9784150019211",
+      "sourceURL": null,
+      "note": "No current matching print-edition product page found in publisher title/partial-title searches; the earlier print product URL is missing where identifiable. Preserve the existing edition and fields."
+    },
+    {
+      "id": "edgar-best-novel-2018-1",
+      "isbn13": "9784150019389",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000211938/",
+      "note": "Codex located the publisher product page; exact existing ISBN must also pass the extractor."
+    },
+    {
+      "id": "edgar-best-novel-2019-1",
+      "isbn13": "9784150019501",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000211950/",
+      "note": "Codex located the publisher product page; exact existing ISBN must also pass the extractor."
+    },
+    {
+      "id": "edgar-best-novel-2020-1",
+      "isbn13": "9784488170035",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488170035/",
+      "note": "Existing URL is the publisher product page; validate the edition ISBN before extracting."
+    },
+    {
+      "id": "edgar-best-novel-2021-1",
+      "isbn13": "9784151845512",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000448701/",
+      "note": "Codex located the publisher product page; exact existing ISBN must also pass the extractor."
+    },
+    {
+      "id": "edgar-best-novel-2022-1",
+      "isbn13": "9784150019860",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000211986/",
+      "note": "Codex located the publisher product page; exact existing ISBN must also pass the extractor."
+    },
+    {
+      "id": "edgar-best-novel-2023-1",
+      "isbn13": "9784087607871",
+      "sourceURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-760787-1",
+      "note": "Codex verified title, author and print ISBN 978-4-08-760787-1 on the official product page using the web reader. Direct HTML retrieval currently returns HTTP 503; update source only if extraction fails.",
+      "verifiedSourceOnly": true,
+      "evidenceURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-760787-1"
+    },
+    {
+      "id": "edgar-best-novel-2024-1",
+      "isbn13": "9784152103796",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210379/",
+      "note": "Codex located the publisher product page; exact existing ISBN must also pass the extractor."
+    },
+    {
+      "id": "edgar-best-novel-2025-1",
+      "isbn13": "9784150020231",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000212023/",
+      "note": "Codex located the publisher product page; exact existing ISBN must also pass the extractor."
+    }
+  ]
+}
