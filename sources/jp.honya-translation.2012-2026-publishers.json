@@ -1,0 +1,115 @@
+{
+  "shelfID": "jp.honya-translation.2012-2026",
+  "policy": "Preserve editions and all metadata except sourceURL, coverImageURL and bookDescription. URLs reviewed by Codex; extraction uses fixed code.",
+  "books": [
+    {
+      "id": "honya-translation-2012-1",
+      "isbn13": "9784488013363",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488013363/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488013363 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.tsogen.co.jp/np/isbn/9784488013363/"
+    },
+    {
+      "id": "honya-translation-2013-1",
+      "isbn13": "9784105900960",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/590096/",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/590096/"
+    },
+    {
+      "id": "honya-translation-2014-1",
+      "isbn13": "9784488016555",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488016555/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488016555 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.tsogen.co.jp/np/isbn/9784488016555/"
+    },
+    {
+      "id": "honya-translation-2015-1",
+      "isbn13": "9784167901967",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167901967",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784167901967 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784167901967"
+    },
+    {
+      "id": "honya-translation-2016-1",
+      "isbn13": "9784152095701",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000113789/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152095701 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000113789/"
+    },
+    {
+      "id": "honya-translation-2017-1",
+      "isbn13": "9784105069919",
+      "sourceURL": "https://www.shinchosha.co.jp/book/506991/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784105069919 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/506991/"
+    },
+    {
+      "id": "honya-translation-2018-1",
+      "isbn13": "9784908059773",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784908059773",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "honya-translation-2019-1",
+      "isbn13": "9784488265076",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488265076/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488265076 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.tsogen.co.jp/np/isbn/9784488265076/"
+    },
+    {
+      "id": "honya-translation-2020-1",
+      "isbn13": "9784396635688",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784396635688",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "honya-translation-2021-1",
+      "isbn13": "9784152099198",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209919/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152099198 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209919/"
+    },
+    {
+      "id": "honya-translation-2022-1",
+      "isbn13": "9784396636128",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784396636128",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "honya-translation-2023-1",
+      "isbn13": "9784152101570",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210157/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152101570 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210157/"
+    },
+    {
+      "id": "honya-translation-2024-1",
+      "isbn13": "9784087735246",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?jdcn=08773524948903000000",
+      "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08773524948903000000"
+    },
+    {
+      "id": "honya-translation-2025-1",
+      "isbn13": "9784152103499",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210349/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152103499 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。 主書名の副題・読み仮名・巻数表記差を確認し、元の書名は維持。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210349/",
+      "reviewedPageTitle": "フォース・ウィング－第四騎竜団の戦姫－ 上"
+    },
+    {
+      "id": "honya-translation-2026-1",
+      "isbn13": "9784065354162",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000388937",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065354162 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000388937"
+    }
+  ]
+}

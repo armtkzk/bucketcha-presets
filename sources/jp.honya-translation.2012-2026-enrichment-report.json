@@ -1,0 +1,369 @@
+{
+  "shelfID": "jp.honya-translation.2012-2026",
+  "books": [
+    {
+      "id": "honya-translation-2012-1",
+      "title": "犯罪",
+      "isbn13": "9784488013363",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488013363/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488013363 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784488013363",
+        "pageTitle": "犯罪 - フェルディナント・フォン・シーラッハ／酒寄進一 訳｜東京創元社",
+        "htmlFinalURL": "https://www.tsogen.co.jp/np/isbn/9784488013363/",
+        "htmlSHA256": "6860e2143c65b6866f84f172c0698240b9be5890fbb3abd2ce1ac27a6047744a",
+        "htmlFetchedAt": "2026-12-13T16:19:49.256633+00:00",
+        "coverFinalURL": "https://www.tsogen.co.jp/img/cover_image_l/1336.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:04.447739+00:00",
+        "coverSHA256": "3778b4073173ba968b0d0863e80b8ad96a370a35890bdb60cb752d9196f19ec2",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          321
+        ],
+        "coverBytes": 71528,
+        "descriptionCharacters": 204,
+        "descriptionSelector": ".detailBox:has(img[alt=\"内容紹介\"]) > p.textM"
+      }
+    },
+    {
+      "id": "honya-translation-2013-1",
+      "title": "タイガーズ・ワイフ",
+      "isbn13": "9784105900960",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/590096/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "honya-translation-2014-1",
+      "title": "HHhH プラハ、1942年",
+      "isbn13": "9784488016555",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488016555/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488016555 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784488016555",
+        "pageTitle": "HHhH プラハ、１９４２年 - ローラン・ビネ／高橋啓 訳｜東京創元社",
+        "htmlFinalURL": "https://www.tsogen.co.jp/np/isbn/9784488016555/",
+        "htmlSHA256": "c82efbcebe54f1532c88744e5e31cd3e28971ad94485aefb7c919b9d5c9b17fe",
+        "htmlFetchedAt": "2026-12-13T16:19:49.242744+00:00",
+        "coverFinalURL": "https://www.tsogen.co.jp/img/cover_image_l/1655.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:04.678428+00:00",
+        "coverSHA256": "17d41922b08298ae226afe4e1f51e3341df7677bdc08b77f3eba1f8f79b2c440",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          321
+        ],
+        "coverBytes": 78282,
+        "descriptionCharacters": 163,
+        "descriptionSelector": ".detailBox:has(img[alt=\"内容紹介\"]) > p.textM"
+      }
+    },
+    {
+      "id": "honya-translation-2015-1",
+      "title": "その女アレックス",
+      "isbn13": "9784167901967",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167901967",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784167901967 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784167901967",
+        "pageTitle": "その女アレックス",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784167901967",
+        "htmlSHA256": "0e1a524cd5c4ed39c2dfefc79c088b1505f63a4462136c61af1dbbb69f5cff28",
+        "htmlFetchedAt": "2026-12-13T16:19:50.155250+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/b/8/480/img_b8e26d5875c1166c97b21d755089d52310024531.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:04.892037+00:00",
+        "coverSHA256": "af541714848a18b2441250f5acc56aa0b13e606cd2c0ae546db675f54a1c7298",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          685
+        ],
+        "coverBytes": 150396,
+        "descriptionCharacters": 84,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "honya-translation-2016-1",
+      "title": "書店主フィクリーのものがたり",
+      "isbn13": "9784152095701",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000113789/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152095701 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152095701",
+        "pageTitle": "書店主フィクリーのものがたり",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000113789/",
+        "htmlSHA256": "3cd8b2623ca038556a18d3e29f9eda1a0fb291862b3f967e54493798a978f376",
+        "htmlFetchedAt": "2026-12-13T16:19:49.583832+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/611580.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:04.497266+00:00",
+        "coverSHA256": "bc04e3975210a66cc5d0d402cef3d88edad629e86bd0d15b412fb28e1ad78aa5",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1767,
+          2560
+        ],
+        "coverBytes": 478904,
+        "descriptionCharacters": 447,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "honya-translation-2017-1",
+      "title": "ハリネズミの願い",
+      "isbn13": "9784105069919",
+      "sourceURL": "https://www.shinchosha.co.jp/book/506991/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784105069919 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784105069919",
+        "pageTitle": "ハリネズミの願い",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/506991/",
+        "htmlSHA256": "e70ed2cd327b6ce09b3fce21d3552cb2663bb96e42f14f176c6ca5671029cb82",
+        "htmlFetchedAt": "2026-12-13T16:19:49.402318+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/506991/506991_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:04.554177+00:00",
+        "coverSHA256": "8a4a5e2b1b3bd23b77047185abf1d84aca33d1e85dce43fb90d1e4df96fcb0fb",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          301,
+          450
+        ],
+        "coverBytes": 63157,
+        "descriptionCharacters": 152,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "honya-translation-2018-1",
+      "title": "カラヴァル",
+      "isbn13": "9784908059773",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "honya-translation-2019-1",
+      "title": "カササギ殺人事件〈上〉",
+      "isbn13": "9784488265076",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488265076/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488265076 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784488265076",
+        "pageTitle": "カササギ殺人事件〈上〉 - アンソニー・ホロヴィッツ／山田蘭 訳｜東京創元社",
+        "htmlFinalURL": "https://www.tsogen.co.jp/np/isbn/9784488265076/",
+        "htmlSHA256": "6231bf71379b14c1923d00706fec61ce4057b2fd169e13fe9a483694b5b93e0e",
+        "htmlFetchedAt": "2026-12-13T16:19:49.411278+00:00",
+        "coverFinalURL": "https://www.tsogen.co.jp/img/cover_image_l/26507.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.235247+00:00",
+        "coverSHA256": "3480eec44cc3f5a27597602db09198be54f4609f746135a9cdca5dc89a27a4e5",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          306
+        ],
+        "coverBytes": 127351,
+        "descriptionCharacters": 177,
+        "descriptionSelector": ".detailBox:has(img[alt=\"内容紹介\"]) > p.textM"
+      }
+    },
+    {
+      "id": "honya-translation-2020-1",
+      "title": "アーモンド",
+      "isbn13": "9784396635688",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "honya-translation-2021-1",
+      "title": "ザリガニの鳴くところ",
+      "isbn13": "9784152099198",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209919/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152099198 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152099198",
+        "pageTitle": "ザリガニの鳴くところ",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209919/",
+        "htmlSHA256": "f68b7c7f3466891c3e81ad14c61043a0524fe3c1bf44d4ce6af82ac8c808207c",
+        "htmlFetchedAt": "2026-12-13T16:19:49.597403+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/5209919.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:04.595413+00:00",
+        "coverSHA256": "aca7c336ee0b431d024d17c62a9753ca76f5140929de4cab460db466858c4cfe",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          737,
+          1065
+        ],
+        "coverBytes": 249680,
+        "descriptionCharacters": 288,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "honya-translation-2022-1",
+      "title": "三十の反撃",
+      "isbn13": "9784396636128",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "honya-translation-2023-1",
+      "title": "われら闇より天を見る",
+      "isbn13": "9784152101570",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210157/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152101570 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152101570",
+        "pageTitle": "われら闇より天を見る",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210157/",
+        "htmlSHA256": "ddecc6b87170364ffb4658a5a2cd2c42847112e46442c16c0d8cf81338b98863",
+        "htmlFetchedAt": "2026-12-13T16:19:49.637351+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/614061.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:05.195801+00:00",
+        "coverSHA256": "e3763589f0a7b8a64199340d0aaddde9b0619ee6d598ed6d184a2cd1c88dc2c6",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1778,
+          2560
+        ],
+        "coverBytes": 874151,
+        "descriptionCharacters": 120,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "honya-translation-2024-1",
+      "title": "ようこそ、ヒュナム洞書店へ",
+      "isbn13": "9784087735246",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?jdcn=08773524948903000000",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "honya-translation-2025-1",
+      "title": "フォース・ウィング 上",
+      "isbn13": "9784152103499",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210349/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152103499 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。 主書名の副題・読み仮名・巻数表記差を確認し、元の書名は維持。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152103499",
+        "pageTitle": "フォース・ウィング－第四騎竜団の戦姫－　上",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210349/",
+        "htmlSHA256": "34c13e5b5a77e32e4283d79f6cc51acfca3975416b24aaed174bd992fb3643c2",
+        "htmlFetchedAt": "2026-12-13T16:19:49.736585+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/1/0005210349.jpg",
+        "coverFetchedAt": "2026-12-13T16:27:47.903676+00:00",
+        "coverSHA256": "c3873d579fbcf94373c3a4cb7e66cf70b68dfa93e32226ba3e9234a58239a1e9",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1110,
+          1599
+        ],
+        "coverBytes": 259900,
+        "descriptionCharacters": 133,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "honya-translation-2026-1",
+      "title": "空、はてしない青 上",
+      "isbn13": "9784065354162",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000388937",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065354162 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065354162",
+        "pageTitle": "空、はてしない青　上",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000388937",
+        "htmlSHA256": "13bb329376c8e906b5a7e4689055852b8d3ea943f50be2a76c0ac53b560d016f",
+        "htmlFetchedAt": "2026-12-13T16:19:49.785231+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000388937/psd2tTt5PSxWmzKRLy8brWtYhnp87zvz6bCFSgSG.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:59.129247+00:00",
+        "coverSHA256": "1903c9ac733cd51d722baf58a06ee533e5073925e55f2b7fb2a3f47453811f89",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          918
+        ],
+        "coverBytes": 80987,
+        "descriptionCharacters": 283,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    }
+  ],
+  "counts": {
+    "updated": 10,
+    "source-only": 0,
+    "unresolved": 5,
+    "failed": 0
+  },
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "inputSHA256": "8a4f86f5eb480a719d002eaefe9d315d31a0cb23c486a7356e56915203278046",
+  "manifestSHA256": "3f7b310ac57351f8740215c874090c11b0c686dece5b3d855e4e7ead79b8393c",
+  "synopsisRulesSHA256": "8bda83257a362a451ce850b64286e3d7acc1b0c6f9064786512c557317040528",
+  "extractorSHA256": "f8ecb7bb6273111b0b6ae40b9482f38e174f548bd175d0649ab46496f3b7cfb3"
+}
