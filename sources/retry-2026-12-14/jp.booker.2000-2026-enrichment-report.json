@@ -1,0 +1,181 @@
+{
+  "shelfID": "jp.booker.2000-2026",
+  "books": [
+    {
+      "id": "booker-2000-1",
+      "title": "昏き目の暗殺者",
+      "isbn13": "9784152083876",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 候補ページ検証結果: Missing or ambiguous field: meta[property=\"og:image\"]",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "booker-2001-1",
+      "title": "ケリー・ギャングの真実の歴史",
+      "isbn13": "9784152085238",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "booker-2002-1",
+      "title": "パイの物語",
+      "isbn13": "9784812415337",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "booker-2003-1",
+      "title": "ヴァーノン・ゴッド・リトル",
+      "isbn13": "9784789732369",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "booker-2005-1",
+      "title": "海に帰る日",
+      "isbn13": "9784105900618",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/590061/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "booker-2006-1",
+      "title": "喪失の響き",
+      "isbn13": "9784152089052",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "booker-2013-1",
+      "title": "ルミナリーズ",
+      "isbn13": "9784000256025",
+      "sourceURL": "https://www.iwanami.co.jp/book/b615137.html",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784000256025",
+        "pageTitle": "ルミナリーズ",
+        "htmlFinalURL": "https://www.iwanami.co.jp/book/b615137.html",
+        "htmlSHA256": "58e6a7a639178d42f0bf14a0c6b32a37558854230e05eefb5e3e8568e33fd370",
+        "htmlFetchedAt": "2026-12-13T16:46:38.629119+00:00",
+        "coverFinalURL": "https://hondana-image.s3.amazonaws.com/book/image/615137/middle_34301068-e965-4f66-a007-8eec03ac0c5b.jpg",
+        "coverFetchedAt": "2026-12-13T16:50:19.508393+00:00",
+        "coverSHA256": "8dfe48aead0525b411112004b205117be64bd7ecd7fa9881364d35b19e02224b",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          350,
+          495
+        ],
+        "coverBytes": 23929,
+        "descriptionCharacters": 146,
+        "descriptionSelector": "#bookcontent > .wrap.cms"
+      }
+    },
+    {
+      "id": "booker-2014-1",
+      "title": "奥のほそ道",
+      "isbn13": "9784560096291",
+      "sourceURL": "https://www.hakusuisha.co.jp/book/b357614.html",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784560096291",
+        "pageTitle": "奥のほそ道 （単行本）",
+        "htmlFinalURL": "https://www.hakusuisha.co.jp/book/b357614.html",
+        "htmlSHA256": "cabff2d69985644ba62905257c087b468734178573867c41439fac938b26651f",
+        "htmlFetchedAt": "2026-12-13T16:46:37.629619+00:00",
+        "coverFinalURL": "https://www.hakusuisha.co.jp/images/book/357614.jpg",
+        "coverFetchedAt": "2026-12-13T16:50:19.383448+00:00",
+        "coverSHA256": "0b6287b1a092ffb34d77cfb6fa2e1ed7e1ce94ab09b818f09e785b975ae71a50",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          200,
+          286
+        ],
+        "coverBytes": 101692,
+        "descriptionCharacters": 478,
+        "descriptionSelector": "#content > .entry.cms"
+      }
+    },
+    {
+      "id": "booker-2015-1",
+      "title": "七つの殺人に関する簡潔な記録",
+      "isbn13": "9784152098672",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "booker-2019-2",
+      "title": "少女、女、ほか",
+      "isbn13": "9784560093665",
+      "sourceURL": "https://www.hakusuisha.co.jp/book/b628114.html",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784560093665",
+        "pageTitle": "少女、女、ほか",
+        "htmlFinalURL": "https://www.hakusuisha.co.jp/book/b628114.html",
+        "htmlSHA256": "f3785104cce722a321c94c05328c904b7b3c7311f7b5f786084388b510818332",
+        "htmlFetchedAt": "2026-12-13T16:46:37.722039+00:00",
+        "coverFinalURL": "https://www.hakusuisha.co.jp/images/book/628114.jpg",
+        "coverFetchedAt": "2026-12-13T16:50:19.650951+00:00",
+        "coverSHA256": "d2ef77409e4b98426c28f93ad15bb4f1e0233f1d75f8acc049faac9d83e1eb16",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          200,
+          295
+        ],
+        "coverBytes": 131650,
+        "descriptionCharacters": 416,
+        "descriptionSelector": "#content > .entry.cms"
+      }
+    }
+  ],
+  "counts": {
+    "updated": 3,
+    "source-only": 0,
+    "unresolved": 7,
+    "failed": 0
+  },
+  "inputSHA256": "6636839913440b9df6fe26d6c206cce4296896bbbd016d391981ad202a0d48ac",
+  "manifestSHA256": "a3cc6da7ba8282035d766468aab49f2a7c36c7639558b1a8f74ec0ec555d5323",
+  "extractorSHA256": "ba415c8caba44e42b50b2f1b611ec59389d298a86d70c1267805f3ad3951ffeb",
+  "synopsisRulesSHA256": "4eecf2afc89f4fbc6121c820bc631300ffbe777caf46017f4297c0d551f7f4e2",
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "fullBaselineSHA256": "e496c117fb8d8e36061e1df4f18a3f356569a9f710f5a42ea314abaf5159b9c9",
+  "baselineCommit": "eae84e371ed97738d5006bff3a4f4952343bff23"
+}
