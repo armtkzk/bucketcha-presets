@@ -1,0 +1,433 @@
+{
+  "shelfID": "jp.japan-sf.1980-2026",
+  "policy": "Preserve editions and all metadata except sourceURL, coverImageURL and bookDescription. URLs reviewed by Codex; extraction uses fixed code.",
+  "books": [
+    {
+      "id": "japan-sf-1980-1",
+      "isbn13": null,
+      "sourceURL": null,
+      "note": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。"
+    },
+    {
+      "id": "japan-sf-1981-1",
+      "isbn13": "9784103023128",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/302312/",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/302312/"
+    },
+    {
+      "id": "japan-sf-1982-1",
+      "isbn13": "9784309413235",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309413235/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309413235 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309413235/"
+    },
+    {
+      "id": "japan-sf-1983-1",
+      "isbn13": "9784575930320",
+      "sourceURL": null,
+      "note": "公式候補の抽出・検証に失敗。既存3項目を保持。Profile requires implementation",
+      "attemptedURL": "https://www.futabasha.co.jp/book/97845759303200000000?type=1"
+    },
+    {
+      "id": "japan-sf-1984-1",
+      "isbn13": "9784125000466",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.chuko.co.jp/product/500046/",
+      "attemptedURL": "https://www.chuko.co.jp/product/500046/"
+    },
+    {
+      "id": "japan-sf-1985-1",
+      "isbn13": "9784191530560",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784191530560",
+      "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784191530560"
+    },
+    {
+      "id": "japan-sf-1986-1",
+      "isbn13": "9784191233218",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784191233218",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "japan-sf-1987-1",
+      "isbn13": "9784047778016",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784047778016",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "japan-sf-1988-1",
+      "isbn13": "9784620103532",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784620103532",
+      "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784620103532"
+    },
+    {
+      "id": "japan-sf-1988-2",
+      "isbn13": "9784893520227",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784893520227",
+      "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784893520227"
+    },
+    {
+      "id": "japan-sf-1989-1",
+      "isbn13": "9784152034076",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152034076",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152034076",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "japan-sf-1990-1",
+      "isbn13": "9784087727364",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784087727364",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "japan-sf-1991-1",
+      "isbn13": "9784257032939",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784257032939",
+      "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784257032939"
+    },
+    {
+      "id": "japan-sf-1992-1",
+      "isbn13": "9784022564832",
+      "sourceURL": "https://publications.asahi.com/product/672.html",
+      "note": "公式候補の抽出・検証に失敗。既存3項目を保持。Publisher has no cover artwork",
+      "attemptedURL": "https://publications.asahi.com/product/672.html"
+    },
+    {
+      "id": "japan-sf-1993-1",
+      "isbn13": "9784152035387",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152035387",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152035387",
+      "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784152035387"
+    },
+    {
+      "id": "japan-sf-1994-1",
+      "isbn13": "9784893662552",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784893662552",
+      "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784893662552"
+    },
+    {
+      "id": "japan-sf-1994-2",
+      "isbn13": "9784326152896",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784326152896",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "japan-sf-1995-1",
+      "isbn13": "9784120023804",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.chuko.co.jp/product/002380/",
+      "attemptedURL": "https://www.chuko.co.jp/product/002380/"
+    },
+    {
+      "id": "japan-sf-1997-1",
+      "isbn13": "9784620105512",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784620105512",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "japan-sf-1998-1",
+      "isbn13": "9784048730600",
+      "sourceURL": "https://www.kadokawa.co.jp/product/199999873060/",
+      "note": "公式候補の抽出・検証に失敗。既存3項目を保持。Missing or ambiguous field: .book-text .hide-text",
+      "attemptedURL": "https://www.kadokawa.co.jp/product/199999873060/"
+    },
+    {
+      "id": "japan-sf-1999-1",
+      "isbn13": "9784087743777",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784087743777",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "japan-sf-2000-1",
+      "isbn13": "9784326800445",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784326800445",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "japan-sf-2001-1",
+      "isbn13": "9784199050305",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784199050305",
+      "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784199050305"
+    },
+    {
+      "id": "japan-sf-2002-1",
+      "isbn13": "9784048733342",
+      "sourceURL": "https://www.kadokawa.co.jp/product/200000000511/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784048733342 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kadokawa.co.jp/product/200000000511/"
+    },
+    {
+      "id": "japan-sf-2002-2",
+      "isbn13": "9784152084125",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152084125",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152084125",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "japan-sf-2003-1",
+      "isbn13": "9784150307219",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784150307219",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784150307219",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "japan-sf-2005-1",
+      "isbn13": "9784150307684",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000020768/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150307684 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000020768/"
+    },
+    {
+      "id": "japan-sf-2006-1",
+      "isbn13": "9784091670410",
+      "sourceURL": null,
+      "note": "公式候補の抽出・検証に失敗。既存3項目を保持。Missing or ambiguous product ISBN",
+      "attemptedURL": "https://shogakukan-comic.jp/book?isbn=9784091670410"
+    },
+    {
+      "id": "japan-sf-2007-1",
+      "isbn13": "9784104598021",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/459802/",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/459802/"
+    },
+    {
+      "id": "japan-sf-2008-1",
+      "isbn13": "9784062143233",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000184114",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062143233 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000184114"
+    },
+    {
+      "id": "japan-sf-2009-1",
+      "isbn13": "9784152089922",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152089922",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152089922",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "japan-sf-2010-1",
+      "isbn13": "9784309624075",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309624075/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309624075 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309624075/"
+    },
+    {
+      "id": "japan-sf-2010-2",
+      "isbn13": "9784048740630",
+      "sourceURL": "https://www.kadokawa.co.jp/product/200810000311/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784048740630 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kadokawa.co.jp/product/200810000311/"
+    },
+    {
+      "id": "japan-sf-2011-1",
+      "isbn13": "9784152091635",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000124653/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152091635 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000124653/"
+    },
+    {
+      "id": "japan-sf-2012-1",
+      "isbn13": "9784152092410",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000123971/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152092410 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000123971/"
+    },
+    {
+      "id": "japan-sf-2012-2",
+      "isbn13": "9784488018153",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488018153/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488018153 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.tsogen.co.jp/np/isbn/9784488018153/"
+    },
+    {
+      "id": "japan-sf-2013-1",
+      "isbn13": "9784488018177",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488018177/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488018177 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.tsogen.co.jp/np/isbn/9784488018177/"
+    },
+    {
+      "id": "japan-sf-2014-1",
+      "isbn13": "9784152094445",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000111560/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152094445 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000111560/"
+    },
+    {
+      "id": "japan-sf-2014-2",
+      "isbn13": "9784150311407",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000021140/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150311407 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000021140/"
+    },
+    {
+      "id": "japan-sf-2015-1",
+      "isbn13": "9784152095534",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152095534",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152095534",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "japan-sf-2015-2",
+      "isbn13": "9784198938895",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784198938895",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "japan-sf-2016-1",
+      "isbn13": "9784091884947",
+      "sourceURL": null,
+      "note": "公式候補の抽出・検証に失敗。既存3項目を保持。Missing or ambiguous product ISBN",
+      "attemptedURL": "https://shogakukan-comic.jp/book?isbn=9784091884947"
+    },
+    {
+      "id": "japan-sf-2017-1",
+      "isbn13": "9784152096791",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152096791",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152096791",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "japan-sf-2017-2",
+      "isbn13": "9784309025216",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309025216/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309025216 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309025216/"
+    },
+    {
+      "id": "japan-sf-2018-1",
+      "isbn13": "9784163908366",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163908366",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163908366 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163908366"
+    },
+    {
+      "id": "japan-sf-2018-2",
+      "isbn13": "9784103311621",
+      "sourceURL": "https://www.shinchosha.co.jp/book/331162/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103311621 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/331162/"
+    },
+    {
+      "id": "japan-sf-2019-1",
+      "isbn13": "9784150309688",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000020968/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150309688 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000020968/"
+    },
+    {
+      "id": "japan-sf-2019-2",
+      "isbn13": "9784488018344",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488018344/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488018344 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.tsogen.co.jp/np/isbn/9784488018344/"
+    },
+    {
+      "id": "japan-sf-2020-1",
+      "isbn13": "9784152099600",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209960/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152099600 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209960/"
+    },
+    {
+      "id": "japan-sf-2020-2",
+      "isbn13": "9784150313401",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000021340/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150313401 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000021340/"
+    },
+    {
+      "id": "japan-sf-2021-1",
+      "isbn13": "9784592143017",
+      "sourceURL": "https://www.hakusensha.co.jp/comicslist/40895/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784592143017 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hakusensha.co.jp/comicslist/40895/"
+    },
+    {
+      "id": "japan-sf-2022-1",
+      "isbn13": "9784909812711",
+      "sourceURL": "https://www.tkns-shobou.co.jp/books/view/377",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784909812711 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.tkns-shobou.co.jp/books/view/377"
+    },
+    {
+      "id": "japan-sf-2022-2",
+      "isbn13": "9784575244649",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784575244649",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "japan-sf-2023-1",
+      "isbn13": "9784152101785",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210178/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152101785 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210178/"
+    },
+    {
+      "id": "japan-sf-2024-1",
+      "isbn13": "9784063879063",
+      "sourceURL": "https://www.kodansha.co.jp/comic/products/0000047266",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784063879063 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/comic/products/0000047266"
+    },
+    {
+      "id": "japan-sf-2026-1",
+      "isbn13": "9784336074843",
+      "sourceURL": "https://www.kokusho.co.jp/np/isbn/9784336074843/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784336074843 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kokusho.co.jp/np/isbn/9784336074843/"
+    }
+  ]
+}

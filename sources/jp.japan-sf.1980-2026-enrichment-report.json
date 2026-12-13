@@ -1,0 +1,1069 @@
+{
+  "shelfID": "jp.japan-sf.1980-2026",
+  "books": [
+    {
+      "id": "japan-sf-1980-1",
+      "title": "太陽風交点",
+      "isbn13": null,
+      "sourceURL": null,
+      "resolutionNote": "ISBN-13未設定。同版の照合条件を満たさないため、既存の版と3項目を保持。ISBN追加は今回の範囲外。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1981-1",
+      "title": "吉里吉里人",
+      "isbn13": "9784103023128",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/302312/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1982-1",
+      "title": "最後の敵",
+      "isbn13": "9784309413235",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309413235/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309413235 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784309413235",
+        "pageTitle": "最後の敵",
+        "htmlFinalURL": "https://www.kawade.co.jp/np/isbn/9784309413235/",
+        "htmlSHA256": "43e257617035d7455a756a7c307e1b25d4d937bdddc8e0ee91022497a4364070",
+        "htmlFetchedAt": "2026-12-13T16:20:03.404662+00:00",
+        "coverFinalURL": "https://www.kawade.co.jp/img/cover_l/9784309413235.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:10.465059+00:00",
+        "coverSHA256": "89ef1a41b227339c2e394161e75f7037252cbd775a0d4addccee1d9b366c4871",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          216,
+          308
+        ],
+        "coverBytes": 84984,
+        "descriptionCharacters": 88,
+        "descriptionSelector": "#bookcnt"
+      }
+    },
+    {
+      "id": "japan-sf-1983-1",
+      "title": "童夢",
+      "isbn13": "9784575930320",
+      "sourceURL": null,
+      "resolutionNote": "公式候補の抽出・検証に失敗。既存3項目を保持。Profile requires implementation",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1984-1",
+      "title": "幻詩狩り",
+      "isbn13": "9784125000466",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.chuko.co.jp/product/500046/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1985-1",
+      "title": "首都消失 上",
+      "isbn13": "9784191530560",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1986-1",
+      "title": "笑い宇宙の旅芸人",
+      "isbn13": "9784191233218",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1987-1",
+      "title": "帝都物語 1",
+      "isbn13": "9784047778016",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1988-1",
+      "title": "岬一郎の抵抗 上",
+      "isbn13": "9784620103532",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1988-2",
+      "title": "快男児押川春浪",
+      "isbn13": "9784893520227",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1989-1",
+      "title": "上弦の月を喰べる獅子",
+      "isbn13": "9784152034076",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1990-1",
+      "title": "アド・バード",
+      "isbn13": "9784087727364",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1991-1",
+      "title": "サラマンダー殲滅",
+      "isbn13": "9784257032939",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1992-1",
+      "title": "朝のガスパール",
+      "isbn13": "9784022564832",
+      "sourceURL": "https://publications.asahi.com/product/672.html",
+      "resolutionNote": "公式候補の抽出・検証に失敗。既存3項目を保持。Publisher has no cover artwork",
+      "status": "failed",
+      "reason": "Publisher has no cover artwork",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1993-1",
+      "title": "ヴィーナス・シティ",
+      "isbn13": "9784152035387",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1994-1",
+      "title": "戦争を演じた神々たち",
+      "isbn13": "9784893662552",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1994-2",
+      "title": "女性状無意識（テクノガイネーシス）",
+      "isbn13": "9784326152896",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1995-1",
+      "title": "言壷",
+      "isbn13": "9784120023804",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.chuko.co.jp/product/002380/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1997-1",
+      "title": "蒲生邸事件",
+      "isbn13": "9784620105512",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1998-1",
+      "title": "BRAIN VALLEY 上",
+      "isbn13": "9784048730600",
+      "sourceURL": "https://www.kadokawa.co.jp/product/199999873060/",
+      "resolutionNote": "公式候補の抽出・検証に失敗。既存3項目を保持。Missing or ambiguous field: .book-text .hide-text",
+      "status": "failed",
+      "reason": "Missing or ambiguous field: .book-text .hide-text",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-1999-1",
+      "title": "チグリスとユーフラテス",
+      "isbn13": "9784087743777",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2000-1",
+      "title": "日本SF論争史",
+      "isbn13": "9784326800445",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2001-1",
+      "title": "かめくん",
+      "isbn13": "9784199050305",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2002-1",
+      "title": "アラビアの夜の種族",
+      "isbn13": "9784048733342",
+      "sourceURL": "https://www.kadokawa.co.jp/product/200000000511/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784048733342 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784048733342",
+        "pageTitle": "アラビアの夜の種族",
+        "htmlFinalURL": "https://www.kadokawa.co.jp/product/200000000511/",
+        "htmlSHA256": "cd16b96f35c843bbcb25e4b2c34dd7ebd5d09e6204f2407a0c0adf4a0bbfa303",
+        "htmlFetchedAt": "2026-12-13T16:20:03.788240+00:00",
+        "coverFinalURL": "https://cdn.kdkw.jp/cover_1000/200000/200000000511.webp",
+        "coverFetchedAt": "2026-12-13T16:29:43.318408+00:00",
+        "coverSHA256": "ff3ab77dd4b0aebca7f92d732fb043bd2e56d38737fe97183f22df60c1e9084a",
+        "coverContentType": "image/webp",
+        "coverDimensions": [
+          180,
+          254
+        ],
+        "coverBytes": 11966,
+        "descriptionCharacters": 78,
+        "descriptionSelector": ".book-text .hide-text"
+      }
+    },
+    {
+      "id": "japan-sf-2002-2",
+      "title": "傀儡后",
+      "isbn13": "9784152084125",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2003-1",
+      "title": "マルドゥック・スクランブル",
+      "isbn13": "9784150307219",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2005-1",
+      "title": "象られた力",
+      "isbn13": "9784150307684",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000020768/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150307684 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784150307684",
+        "pageTitle": "象られた力（ハヤカワ文庫JA）",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000020768/",
+        "htmlSHA256": "a30f17e1d7d6e4da6defb6c440e21b28b173865e089e073898d224ce3c35fb2d",
+        "htmlFetchedAt": "2026-12-13T16:24:35.179922+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/610769.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:41.809630+00:00",
+        "coverSHA256": "0dddea3b599ebe7f206aa084c20b6007320c5fec034eb107c1d54ecaa787daa7",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          600,
+          857
+        ],
+        "coverBytes": 156648,
+        "descriptionCharacters": 157,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "japan-sf-2006-1",
+      "title": "バルバラ異界 1",
+      "isbn13": "9784091670410",
+      "sourceURL": null,
+      "resolutionNote": "公式候補の抽出・検証に失敗。既存3項目を保持。Missing or ambiguous product ISBN",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2007-1",
+      "title": "星新一",
+      "isbn13": "9784104598021",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/459802/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2008-1",
+      "title": "新世界より 上",
+      "isbn13": "9784062143233",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000184114",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062143233 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062143233",
+        "pageTitle": "新世界より　（上）",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000184114",
+        "htmlSHA256": "06713da0f4f51be712167b51ac4ef6c55a88e3d208d5c1644f7d7c464d7b0379",
+        "htmlFetchedAt": "2026-12-13T16:20:03.777760+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000184114/gifPRmVlkKOBy2EXtVB9QVz7eOys4J1dkVq3Bhg5.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:03.189775+00:00",
+        "coverSHA256": "161175f30234799ca2a33e04ebf3815c3bdcc4cd73ef398d03b3550aa8dcc34d",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          486,
+          685
+        ],
+        "coverBytes": 93861,
+        "descriptionCharacters": 191,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "japan-sf-2009-1",
+      "title": "ハーモニー",
+      "isbn13": "9784152089922",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2010-1",
+      "title": "日本SF精神史",
+      "isbn13": "9784309624075",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309624075/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309624075 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784309624075",
+        "pageTitle": "日本ＳＦ精神史",
+        "htmlFinalURL": "https://www.kawade.co.jp/np/isbn/9784309624075/",
+        "htmlSHA256": "093f2539fd2110ac1d82eb61aa6142444f212fea18958a1363d2b1fa9af6ce73",
+        "htmlFetchedAt": "2026-12-13T16:20:03.616558+00:00",
+        "coverFinalURL": "https://www.kawade.co.jp/img/cover_l/9784309624075.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:10.621891+00:00",
+        "coverSHA256": "53be9b2b23a572229a960d3d7fd36ec6828f18d3e1eab97ca0c2b3fc5dbe9b6e",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          127,
+          180
+        ],
+        "coverBytes": 27823,
+        "descriptionCharacters": 84,
+        "descriptionSelector": "#bookcnt"
+      }
+    },
+    {
+      "id": "japan-sf-2010-2",
+      "title": "ペンギン・ハイウェイ",
+      "isbn13": "9784048740630",
+      "sourceURL": "https://www.kadokawa.co.jp/product/200810000311/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784048740630 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784048740630",
+        "pageTitle": "ペンギン・ハイウェイ",
+        "htmlFinalURL": "https://www.kadokawa.co.jp/product/200810000311/",
+        "htmlSHA256": "0a3e9879d33475946918f005323e48b560f82080d11be98ece2c6f5003a5317c",
+        "htmlFetchedAt": "2026-12-13T16:20:03.951617+00:00",
+        "coverFinalURL": "https://cdn.kdkw.jp/cover_1000/200810/200810000311.webp",
+        "coverFetchedAt": "2026-12-13T16:29:43.451987+00:00",
+        "coverSHA256": "7a471d88b948318dfe7d8d28087287b4194c7c11c6a7cb3621d29770f537ba88",
+        "coverContentType": "image/webp",
+        "coverDimensions": [
+          693,
+          1000
+        ],
+        "coverBytes": 51398,
+        "descriptionCharacters": 97,
+        "descriptionSelector": ".book-text .hide-text"
+      }
+    },
+    {
+      "id": "japan-sf-2011-1",
+      "title": "華竜の宮",
+      "isbn13": "9784152091635",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000124653/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152091635 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152091635",
+        "pageTitle": "華竜の宮（ハヤカワＳＦシリーズ　Ｊコレク）",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000124653/",
+        "htmlSHA256": "01507c1ebcd6c133e02acc73dbe188ce1ac0c9982c9d762d7151192df2ef888d",
+        "htmlFetchedAt": "2026-12-13T16:23:42.600498+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/124653.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:49.394607+00:00",
+        "coverSHA256": "863c6c0cef200693bb7be18d02bf128a8819e4ee5bddd54a404e03de20def9c9",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          680,
+          1066
+        ],
+        "coverBytes": 218538,
+        "descriptionCharacters": 374,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "japan-sf-2012-1",
+      "title": "機龍警察 自爆条項",
+      "isbn13": "9784152092410",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000123971/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152092410 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152092410",
+        "pageTitle": "機龍警察　自爆条項（ハヤカワ・ミステリワールド）",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000123971/",
+        "htmlSHA256": "d0edb44e67963b129315e74092ed5ac4b1414974e7476d71598a7a923971cfc1",
+        "htmlFetchedAt": "2026-12-13T16:20:04.101556+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/123971.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:10.770391+00:00",
+        "coverSHA256": "6c907a79b8dc96de8a543b7da9ab59a52371092219643c8b5a4f42d3d6b75b74",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1524,
+          2204
+        ],
+        "coverBytes": 88949,
+        "descriptionCharacters": 183,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "japan-sf-2012-2",
+      "title": "盤上の夜",
+      "isbn13": "9784488018153",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488018153/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488018153 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784488018153",
+        "pageTitle": "盤上の夜 - 宮内悠介｜東京創元社",
+        "htmlFinalURL": "https://www.tsogen.co.jp/np/isbn/9784488018153/",
+        "htmlSHA256": "5a1cb58b471fc4fe7ff157a562998521f3436d415f263882ac76b8102dcf71e8",
+        "htmlFetchedAt": "2026-12-13T16:20:03.849628+00:00",
+        "coverFinalURL": "https://www.tsogen.co.jp/img/cover_image_l/1815.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:10.727863+00:00",
+        "coverSHA256": "496bfa06d2e5716baae1e9942911264496a18edaf81daa3014f867c089cd5867",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          317
+        ],
+        "coverBytes": 71725,
+        "descriptionCharacters": 176,
+        "descriptionSelector": ".detailBox:has(img[alt=\"内容紹介\"]) > p.textM"
+      }
+    },
+    {
+      "id": "japan-sf-2013-1",
+      "title": "皆勤の徒",
+      "isbn13": "9784488018177",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488018177/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488018177 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784488018177",
+        "pageTitle": "皆勤の徒 - 酉島伝法｜東京創元社",
+        "htmlFinalURL": "https://www.tsogen.co.jp/np/isbn/9784488018177/",
+        "htmlSHA256": "c397b65081e47606631ae686bb7e8c52c3ddce0da95d68df2007f852107267eb",
+        "htmlFetchedAt": "2026-12-13T16:20:03.877295+00:00",
+        "coverFinalURL": "https://www.tsogen.co.jp/img/cover_image_l/1817.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:10.728360+00:00",
+        "coverSHA256": "e7623d8704b4bfa32eddc52697464af0b558749d5892107b983ee0b04430253b",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          317
+        ],
+        "coverBytes": 82383,
+        "descriptionCharacters": 243,
+        "descriptionSelector": ".detailBox:has(img[alt=\"内容紹介\"]) > p.textM"
+      }
+    },
+    {
+      "id": "japan-sf-2014-1",
+      "title": "オービタル・クラウド",
+      "isbn13": "9784152094445",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000111560/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152094445 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152094445",
+        "pageTitle": "オービタル・クラウド",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000111560/",
+        "htmlSHA256": "8ef3c026a467c0ca006a19667a7f0a800b7786b640405c58d32813ca62f67af6",
+        "htmlFetchedAt": "2026-12-13T16:23:42.894402+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/111560.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:49.387555+00:00",
+        "coverSHA256": "9d1284026fcf0c15261884c6a69c7bdddd9ae0f1ea16987bbdf179eb3f3c8b55",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          759,
+          1100
+        ],
+        "coverBytes": 115324,
+        "descriptionCharacters": 487,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "japan-sf-2014-2",
+      "title": "My Humanity",
+      "isbn13": "9784150311407",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000021140/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150311407 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784150311407",
+        "pageTitle": "Ｍｙ　Ｈｕｍａｎｉｔｙ（ハヤカワ文庫JA）",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000021140/",
+        "htmlSHA256": "7b050f9b25bc8ac8e76a36384e58b93c0ab987e387f85fe3b442fe3037480d64",
+        "htmlFetchedAt": "2026-12-13T16:24:35.137515+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/610967.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:41.956828+00:00",
+        "coverSHA256": "984c9ba7c6d38c2d2b1d36c622f70151995d3589531d3cd5c9ff1337d49543b4",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1726,
+          2560
+        ],
+        "coverBytes": 394141,
+        "descriptionCharacters": 219,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "japan-sf-2015-1",
+      "title": "コロンビア・ゼロ",
+      "isbn13": "9784152095534",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2015-2",
+      "title": "突変",
+      "isbn13": "9784198938895",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2016-1",
+      "title": "WOMBS 1",
+      "isbn13": "9784091884947",
+      "sourceURL": null,
+      "resolutionNote": "公式候補の抽出・検証に失敗。既存3項目を保持。Missing or ambiguous product ISBN",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2017-1",
+      "title": "ゲームの王国 上",
+      "isbn13": "9784152096791",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2017-2",
+      "title": "自生の夢",
+      "isbn13": "9784309025216",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309025216/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309025216 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784309025216",
+        "pageTitle": "自生の夢",
+        "htmlFinalURL": "https://www.kawade.co.jp/np/isbn/9784309025216/",
+        "htmlSHA256": "87a45aa860dbb92a7363c9cb0b3e60a35d35967a82e9b8be380e50e9753e10f8",
+        "htmlFetchedAt": "2026-12-13T16:20:03.926925+00:00",
+        "coverFinalURL": "https://www.kawade.co.jp/img/cover_l/9784309025216.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:10.683913+00:00",
+        "coverSHA256": "b5f3097701ce08a6e1e77a39cebbe464d03b3978397910d24ee103cbec86d318",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          321,
+          480
+        ],
+        "coverBytes": 50648,
+        "descriptionCharacters": 140,
+        "descriptionSelector": "#bookcnt"
+      }
+    },
+    {
+      "id": "japan-sf-2018-1",
+      "title": "飛ぶ孔雀",
+      "isbn13": "9784163908366",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163908366",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163908366 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163908366",
+        "pageTitle": "飛ぶ孔雀",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163908366",
+        "htmlSHA256": "4df5d473875471bbb632857283fbfc2399f63f9801bcdeaf772a0f16cafd48d0",
+        "htmlFetchedAt": "2026-12-13T16:20:04.349464+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/f/6/480/img_f65b529ed18a697779f5eb2124e00b8f708197.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:10.770172+00:00",
+        "coverSHA256": "54340ec044177b8c902a0f3c714884ef69c71f8cda6c477cdcc7b9a0e06b75ce",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          696
+        ],
+        "coverBytes": 107437,
+        "descriptionCharacters": 62,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "japan-sf-2018-2",
+      "title": "文字渦",
+      "isbn13": "9784103311621",
+      "sourceURL": "https://www.shinchosha.co.jp/book/331162/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784103311621 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784103311621",
+        "pageTitle": "文字渦",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/331162/",
+        "htmlSHA256": "f5154c780e043fc1a36ab498ce111eae68643957aadc3ba1c560444f747fd890",
+        "htmlFetchedAt": "2026-12-13T16:20:04.247770+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/331162/331162_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:10.770683+00:00",
+        "coverSHA256": "07c5b658338d51718342c23bc9e72af4b2745859277f17c015cab23df2c57b04",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          366,
+          500
+        ],
+        "coverBytes": 106433,
+        "descriptionCharacters": 150,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "japan-sf-2019-1",
+      "title": "天冥の標 I 上",
+      "isbn13": "9784150309688",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000020968/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150309688 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784150309688",
+        "pageTitle": "天冥の標Ⅰ　上　―メニー・メニー・シープ―（ハヤカワ文庫JA）",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000020968/",
+        "htmlSHA256": "be0ad9300527099e524c833a3b193b22a18d3b843dcf3f6bd73b7ae26e249dbc",
+        "htmlFetchedAt": "2026-12-13T16:24:35.481946+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/610381.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:42.280552+00:00",
+        "coverSHA256": "3b7e3ed5bed49e91071c34e39f0585acad9b5b2834a346c72346711be61c4a65",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          600,
+          889
+        ],
+        "coverBytes": 172629,
+        "descriptionCharacters": 199,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "japan-sf-2019-2",
+      "title": "宿借りの星",
+      "isbn13": "9784488018344",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488018344/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488018344 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784488018344",
+        "pageTitle": "宿借りの星 - 酉島伝法｜東京創元社",
+        "htmlFinalURL": "https://www.tsogen.co.jp/np/isbn/9784488018344/",
+        "htmlSHA256": "9f6fe9c6c16d8a4a72b2d07056b9e5f9b21278b3168b9fb592e1188a185b73c5",
+        "htmlFetchedAt": "2026-12-13T16:20:04.015121+00:00",
+        "coverFinalURL": "https://www.tsogen.co.jp/img/cover_image_l/1834.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:10.836841+00:00",
+        "coverSHA256": "cb7fb1f257fd3e835a617a80e7b1590ee004337ac57a8497fe0f89ecf19e6378",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          317
+        ],
+        "coverBytes": 159681,
+        "descriptionCharacters": 198,
+        "descriptionSelector": ".detailBox:has(img[alt=\"内容紹介\"]) > p.textM"
+      }
+    },
+    {
+      "id": "japan-sf-2020-1",
+      "title": "歓喜の歌",
+      "isbn13": "9784152099600",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209960/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152099600 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152099600",
+        "pageTitle": "歓喜の歌　博物館惑星Ⅲ",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209960/",
+        "htmlSHA256": "aee502da7a145c89e98e71c14e87a84cc635efda67f1ebec805c5f93f828cdc3",
+        "htmlFetchedAt": "2026-12-13T16:23:42.569159+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/5209960.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:49.731555+00:00",
+        "coverSHA256": "b4d014bed877b4ccc661ab573b31f82397adddafa9c67dc6732e3bac6304fd19",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1330,
+          1930
+        ],
+        "coverBytes": 778482,
+        "descriptionCharacters": 356,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "japan-sf-2020-2",
+      "title": "星系出雲の兵站 1",
+      "isbn13": "9784150313401",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000021340/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150313401 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784150313401",
+        "pageTitle": "星系出雲の兵站　１（ハヤカワ文庫JA）",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000021340/",
+        "htmlSHA256": "2f0d2fe981da912d496b141d6678ba17fc0f95d7bf80aed23db43696b70dfde4",
+        "htmlFetchedAt": "2026-12-13T16:24:35.631906+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/612540.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:42.184501+00:00",
+        "coverSHA256": "346224c046f58cab7180feae8563dabf34461e762296aad3526a91c66d73dbfa",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1732,
+          2561
+        ],
+        "coverBytes": 559059,
+        "descriptionCharacters": 195,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "japan-sf-2021-1",
+      "title": "大奥 1",
+      "isbn13": "9784592143017",
+      "sourceURL": "https://www.hakusensha.co.jp/comicslist/40895/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784592143017 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784592143017",
+        "pageTitle": "大奥 1",
+        "htmlFinalURL": "https://www.hakusensha.co.jp/comicslist/40895/",
+        "htmlSHA256": "54d045f2b0351a7feee33dbbb776b2b1cf8c9792fec98b983e7032f4b5e39bc7",
+        "htmlFetchedAt": "2026-12-13T16:20:04.667435+00:00",
+        "coverFinalURL": "https://www.hakusensha.co.jp/wp_hakusensha/postimage/2016/lists/4592143019.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:03.190233+00:00",
+        "coverSHA256": "aa6df3b97f956e18d5bdccbd0788193122a5720ecb65c60466d1e99a14a9de09",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          240,
+          378
+        ],
+        "coverBytes": 25585,
+        "descriptionCharacters": 121,
+        "descriptionSelector": ".detailInnerTxt > p.txt5.mtC:not(.linkStyle3)"
+      }
+    },
+    {
+      "id": "japan-sf-2022-1",
+      "title": "SFする思考",
+      "isbn13": "9784909812711",
+      "sourceURL": "https://www.tkns-shobou.co.jp/books/view/377",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784909812711 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784909812711",
+        "pageTitle": "SFする思考",
+        "htmlFinalURL": "https://www.tkns-shobou.co.jp/books/view/377",
+        "htmlSHA256": "1799e09325c33886fa37821331bf98a3288d1d296c72dee5e49e4e057ba29ff8",
+        "htmlFetchedAt": "2026-12-13T16:20:04.426171+00:00",
+        "coverFinalURL": "https://www.tkns-shobou.co.jp/media/2/3/2/232_800x1135.jpg",
+        "coverFetchedAt": "2026-12-13T16:27:28.365328+00:00",
+        "coverSHA256": "b794b4c50315ca9b193c4e565c270f1acbee12ae3e28c6d5b460385901f97a6c",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          800,
+          1135
+        ],
+        "coverBytes": 642699,
+        "descriptionCharacters": 194,
+        "descriptionSelector": "#tab2_content .tab_content_description"
+      }
+    },
+    {
+      "id": "japan-sf-2022-2",
+      "title": "残月記",
+      "isbn13": "9784575244649",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "japan-sf-2023-1",
+      "title": "プロトコル・オブ・ヒューマニティ",
+      "isbn13": "9784152101785",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210178/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152101785 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152101785",
+        "pageTitle": "プロトコル・オブ・ヒューマニティ",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210178/",
+        "htmlSHA256": "bf2ee87451e443e03940e376b88a5e6e85db86a941711ebf0dad156c55a31b50",
+        "htmlFetchedAt": "2026-12-13T16:20:04.275057+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/614121.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:11.482260+00:00",
+        "coverSHA256": "571d47fc653a2d1eadaaea3e47a2ce0479ff59c0181531e5261fa8042dbc0b75",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1769,
+          2560
+        ],
+        "coverBytes": 967854,
+        "descriptionCharacters": 120,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "japan-sf-2024-1",
+      "title": "宝石の国 1",
+      "isbn13": "9784063879063",
+      "sourceURL": "https://www.kodansha.co.jp/comic/products/0000047266",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784063879063 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784063879063",
+        "pageTitle": "宝石の国（１）",
+        "htmlFinalURL": "https://www.kodansha.co.jp/comic/products/0000047266",
+        "htmlSHA256": "9c09d80e821a69b0f64867dab56ea271eae0eb08d12d2b2543f827b8493810c3",
+        "htmlFetchedAt": "2026-12-13T16:20:04.418405+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000047266/NsJA9ryjR7yPiC8v4dDF61swDmY9yzLRTdw9UrlB.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:03.381698+00:00",
+        "coverSHA256": "723ea175dd880017ab2e994ec981e628fed1233cbf6f0e1287eadbef8d55e737",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          929
+        ],
+        "coverBytes": 121585,
+        "descriptionCharacters": 227,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "japan-sf-2026-1",
+      "title": "伊藤典夫評論集成",
+      "isbn13": "9784336074843",
+      "sourceURL": "https://www.kokusho.co.jp/np/isbn/9784336074843/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784336074843 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784336074843",
+        "pageTitle": "伊藤典夫評論集成",
+        "htmlFinalURL": "https://www.kokusho.co.jp/np/isbn/9784336074843/",
+        "htmlSHA256": "e0bc9d42a4e64f40d8844769da692d00fc0dba874831b0ed2677c92877246194",
+        "htmlFetchedAt": "2026-12-13T16:20:04.362532+00:00",
+        "coverFinalURL": "https://www.kokusho.co.jp/img/cover_l/9784336074843.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:11.264675+00:00",
+        "coverSHA256": "5db6b8cf17fc44b68439360d960c563e5851e29a7ea73981cb897264fbf17ae1",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          536,
+          700
+        ],
+        "coverBytes": 154216,
+        "descriptionCharacters": 534,
+        "descriptionSelector": ".detail-title_bg:has(#memo4) + p.bookinfo"
+      }
+    }
+  ],
+  "counts": {
+    "updated": 24,
+    "source-only": 0,
+    "unresolved": 30,
+    "failed": 2
+  },
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "inputSHA256": "85c2645fbde076b36a6932178764dfb13444e2f9b12fce9d58d1bd1a8ca7c097",
+  "manifestSHA256": "b829d0bddd5bfdd3271655fee73649c0dfbfe5c30a3638d48fded9570c663dc9",
+  "synopsisRulesSHA256": "8bda83257a362a451ce850b64286e3d7acc1b0c6f9064786512c557317040528",
+  "extractorSHA256": "f8ecb7bb6273111b0b6ae40b9482f38e174f548bd175d0649ab46496f3b7cfb3"
+}
