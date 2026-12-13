@@ -1,0 +1,207 @@
+{
+  "shelfID": "jp.hugo-best-novel.2000-2026",
+  "policy": "Preserve editions and all metadata except sourceURL, coverImageURL and bookDescription. URLs reviewed by Codex; extraction uses fixed code.",
+  "books": [
+    {
+      "id": "hugo-best-novel-2000-1",
+      "isbn13": "9784488705039",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488705039/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488705039 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.tsogen.co.jp/np/isbn/9784488705039/"
+    },
+    {
+      "id": "hugo-best-novel-2001-1",
+      "isbn13": "9784915512469",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784915512469",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "hugo-best-novel-2002-1",
+      "isbn13": "9784047916081",
+      "sourceURL": "https://www.kadokawa.co.jp/product/200301000339/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784047916081 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kadokawa.co.jp/product/200301000339/"
+    },
+    {
+      "id": "hugo-best-novel-2003-1",
+      "isbn13": "9784150115005",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784150115005",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784150115005",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "hugo-best-novel-2004-1",
+      "isbn13": "9784488587048",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488587048/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488587048 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.tsogen.co.jp/np/isbn/9784488587048/"
+    },
+    {
+      "id": "hugo-best-novel-2005-1",
+      "isbn13": "9784863320932",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784863320932",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "hugo-best-novel-2006-1",
+      "isbn13": "9784488706036",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488706036/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488706036 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.tsogen.co.jp/np/isbn/9784488706036/"
+    },
+    {
+      "id": "hugo-best-novel-2007-1",
+      "isbn13": "9784488705053",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488705053/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488705053 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.tsogen.co.jp/np/isbn/9784488705053/"
+    },
+    {
+      "id": "hugo-best-novel-2008-1",
+      "isbn13": "9784102036112",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/203611/",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/203611/"
+    },
+    {
+      "id": "hugo-best-novel-2009-1",
+      "isbn13": "9784047916340",
+      "sourceURL": "https://www.kadokawa.co.jp/product/200806000361/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784047916340 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kadokawa.co.jp/product/200806000361/"
+    },
+    {
+      "id": "hugo-best-novel-2010-1",
+      "isbn13": "9784150118358",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000011835/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150118358 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000011835/"
+    },
+    {
+      "id": "hugo-best-novel-2010-2",
+      "isbn13": "9784150118099",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000011809/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150118099 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000011809/"
+    },
+    {
+      "id": "hugo-best-novel-2011-1",
+      "isbn13": "9784153350052",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784153350052",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784153350052",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "hugo-best-novel-2012-1",
+      "isbn13": "9784488749019",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488749019/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488749019 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.tsogen.co.jp/np/isbn/9784488749019/"
+    },
+    {
+      "id": "hugo-best-novel-2013-1",
+      "isbn13": "9784153350137",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784153350137",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784153350137",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "hugo-best-novel-2014-1",
+      "isbn13": "9784488758011",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488758011/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488758011 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.tsogen.co.jp/np/isbn/9784488758011/"
+    },
+    {
+      "id": "hugo-best-novel-2015-1",
+      "isbn13": "9784152098702",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209870/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152098702 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209870/"
+    },
+    {
+      "id": "hugo-best-novel-2016-1",
+      "isbn13": "9784488784010",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488784010/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488784010 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.tsogen.co.jp/np/isbn/9784488784010/"
+    },
+    {
+      "id": "hugo-best-novel-2017-1",
+      "isbn13": "9784488784027",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488784027/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488784027 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.tsogen.co.jp/np/isbn/9784488784027/"
+    },
+    {
+      "id": "hugo-best-novel-2018-1",
+      "isbn13": "9784488784034",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488784034/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488784034 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.tsogen.co.jp/np/isbn/9784488784034/"
+    },
+    {
+      "id": "hugo-best-novel-2019-1",
+      "isbn13": "9784150122942",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000012294/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150122942 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。 主書名の副題・読み仮名・巻数表記差を確認し、元の書名は維持。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000012294/",
+      "reviewedPageTitle": "宇宙【そら】へ 上"
+    },
+    {
+      "id": "hugo-best-novel-2020-1",
+      "isbn13": "9784150123352",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000012335/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150123352 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000012335/"
+    },
+    {
+      "id": "hugo-best-novel-2021-1",
+      "isbn13": "9784488780036",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488780036/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488780036 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.tsogen.co.jp/np/isbn/9784488780036/"
+    },
+    {
+      "id": "hugo-best-novel-2022-1",
+      "isbn13": "9784150123833",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000012383/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150123833 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000012383/"
+    },
+    {
+      "id": "hugo-best-novel-2023-1",
+      "isbn13": "9784150206260",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000070626/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150206260 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000070626/"
+    },
+    {
+      "id": "hugo-best-novel-2024-1",
+      "isbn13": "9784152104489",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210448/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152104489 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210448/"
+    },
+    {
+      "id": "hugo-best-novel-2025-1",
+      "isbn13": "9784152105059",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210505/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152105059 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210505/"
+    }
+  ]
+}

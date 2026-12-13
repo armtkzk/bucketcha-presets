@@ -1,0 +1,723 @@
+{
+  "shelfID": "jp.hugo-best-novel.2000-2026",
+  "books": [
+    {
+      "id": "hugo-best-novel-2000-1",
+      "title": "最果ての銀河船団 上",
+      "isbn13": "9784488705039",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488705039/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488705039 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784488705039",
+        "pageTitle": "最果ての銀河船団〈上〉 - ヴァーナー・ヴィンジ／中原尚哉 訳｜東京創元社",
+        "htmlFinalURL": "https://www.tsogen.co.jp/np/isbn/9784488705039/",
+        "htmlSHA256": "d59e54b54fd505dee1c001f24159d73812dce5061629248bb111dbe42353b24a",
+        "htmlFetchedAt": "2026-12-13T16:20:04.338077+00:00",
+        "coverFinalURL": "https://www.tsogen.co.jp/img/cover_image_l/70503.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:11.226041+00:00",
+        "coverSHA256": "e3f723a68fc582f620aebc3a7c91300f4ba865b9df14c95b180f722e950842d3",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          312
+        ],
+        "coverBytes": 82873,
+        "descriptionCharacters": 175,
+        "descriptionSelector": ".detailBox:has(img[alt=\"内容紹介\"]) > p.textM"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2001-1",
+      "title": "ハリー・ポッターと炎のゴブレット 上",
+      "isbn13": "9784915512469",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "hugo-best-novel-2002-1",
+      "title": "アメリカン・ゴッズ 上",
+      "isbn13": "9784047916081",
+      "sourceURL": "https://www.kadokawa.co.jp/product/200301000339/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784047916081 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784047916081",
+        "pageTitle": "アメリカン・ゴッズ　上",
+        "htmlFinalURL": "https://www.kadokawa.co.jp/product/200301000339/",
+        "htmlSHA256": "d0ff9a56a48277ca0eecc175115b4fcfeb24dfc51f7b24f437307b5f4f176ffa",
+        "htmlFetchedAt": "2026-12-13T16:31:08.193014+00:00",
+        "coverFinalURL": "https://cdn.kdkw.jp/cover_1000/200301/200301000339.webp",
+        "coverFetchedAt": "2026-12-13T16:31:27.021807+00:00",
+        "coverSHA256": "f022ecfe0333e34be0150d39af6e22a7b8a568dd11e2266fc67033f2a4140bf3",
+        "coverContentType": "image/webp",
+        "coverDimensions": [
+          685,
+          1000
+        ],
+        "coverBytes": 80436,
+        "descriptionCharacters": 100,
+        "descriptionSelector": ".book-text .hide-text"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2003-1",
+      "title": "ホミニッド",
+      "isbn13": "9784150115005",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "hugo-best-novel-2004-1",
+      "title": "影の棲む城 上",
+      "isbn13": "9784488587048",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488587048/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488587048 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784488587048",
+        "pageTitle": "影の棲む城〈上〉 - ロイス・マクマスター・ビジョルド／鍛治靖子 訳｜東京創元社",
+        "htmlFinalURL": "https://www.tsogen.co.jp/np/isbn/9784488587048/",
+        "htmlSHA256": "2e47f508843ffe776427e080982bfa6125c9f20cb51eb393f8c536a8fa09cec1",
+        "htmlFetchedAt": "2026-12-13T16:20:04.506710+00:00",
+        "coverFinalURL": "https://www.tsogen.co.jp/img/cover_image_l/58704.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:10.899152+00:00",
+        "coverSHA256": "f6e6e8a6386cc63b42035b1553f210b34a862d4c69ac56bff278b07557035093",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          306
+        ],
+        "coverBytes": 76561,
+        "descriptionCharacters": 207,
+        "descriptionSelector": ".detailBox:has(img[alt=\"内容紹介\"]) > p.textM"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2005-1",
+      "title": "ジョナサン・ストレンジとミスター・ノレル 1",
+      "isbn13": "9784863320932",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "hugo-best-novel-2006-1",
+      "title": "時間封鎖 上",
+      "isbn13": "9784488706036",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488706036/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488706036 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784488706036",
+        "pageTitle": "時間封鎖〈上〉 - ロバート・チャールズ・ウィルスン／茂木健 訳｜東京創元社",
+        "htmlFinalURL": "https://www.tsogen.co.jp/np/isbn/9784488706036/",
+        "htmlSHA256": "116f395835e2f46b77c62c577225cd1098edc1cd99214c12ffd62a51b27b73a9",
+        "htmlFetchedAt": "2026-12-13T16:20:04.417254+00:00",
+        "coverFinalURL": "https://www.tsogen.co.jp/img/cover_image_l/70603.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:10.966509+00:00",
+        "coverSHA256": "3bb14f32a5e169420d9dccfaf4f01092a95ca9923116ecdc15651e7469dc27d7",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          307
+        ],
+        "coverBytes": 75739,
+        "descriptionCharacters": 191,
+        "descriptionSelector": ".detailBox:has(img[alt=\"内容紹介\"]) > p.textM"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2007-1",
+      "title": "レインボーズ・エンド 上",
+      "isbn13": "9784488705053",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488705053/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488705053 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784488705053",
+        "pageTitle": "レインボーズ・エンド〈上〉 - ヴァーナー・ヴィンジ／赤尾秀子 訳｜東京創元社",
+        "htmlFinalURL": "https://www.tsogen.co.jp/np/isbn/9784488705053/",
+        "htmlSHA256": "e503fddc50eeebd4d8c13a3a43ddeed144d55ca18c194eee67196b71db329b97",
+        "htmlFetchedAt": "2026-12-13T16:20:04.467603+00:00",
+        "coverFinalURL": "https://www.tsogen.co.jp/img/cover_image_l/70505.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:11.132940+00:00",
+        "coverSHA256": "ad1617e2ec67759a0f8bad4bb19a85101070fc17fb863be02e2a54cdf97842bc",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          307
+        ],
+        "coverBytes": 113190,
+        "descriptionCharacters": 177,
+        "descriptionSelector": ".detailBox:has(img[alt=\"内容紹介\"]) > p.textM"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2008-1",
+      "title": "ユダヤ警官同盟 上",
+      "isbn13": "9784102036112",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/203611/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "hugo-best-novel-2009-1",
+      "title": "墓場の少年 ノーボディ・オーエンズの奇妙な生活",
+      "isbn13": "9784047916340",
+      "sourceURL": "https://www.kadokawa.co.jp/product/200806000361/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784047916340 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784047916340",
+        "pageTitle": "墓場の少年 ノーボディ・オーエンズの奇妙な生活",
+        "htmlFinalURL": "https://www.kadokawa.co.jp/product/200806000361/",
+        "htmlSHA256": "fc75ec837500031b7c9165758052bd22fa7ab416b76a9e3a2322d238cc9dcc35",
+        "htmlFetchedAt": "2026-12-13T16:20:05.099088+00:00",
+        "coverFinalURL": "https://cdn.kdkw.jp/cover_1000/200806/200806000361.webp",
+        "coverFetchedAt": "2026-12-13T16:29:43.847875+00:00",
+        "coverSHA256": "5f1bd58cce5d50e6035414b80406410806c7b9d93d42c476220cc13786029cdd",
+        "coverContentType": "image/webp",
+        "coverDimensions": [
+          697,
+          1000
+        ],
+        "coverBytes": 44230,
+        "descriptionCharacters": 95,
+        "descriptionSelector": ".book-text .hide-text"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2010-1",
+      "title": "都市と都市",
+      "isbn13": "9784150118358",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000011835/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150118358 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784150118358",
+        "pageTitle": "都市と都市（ハヤカワ文庫SF）",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000011835/",
+        "htmlSHA256": "2db0b4e2b906e638884537d9aabb89043e18989a28a4b40c781d46660e6e11fc",
+        "htmlFetchedAt": "2026-12-13T16:24:35.534994+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/614131.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:42.152079+00:00",
+        "coverSHA256": "157056d39233a8ade97e3bd35b54f423bf7423fba95134417a006eb3fd49de1d",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1729,
+          2560
+        ],
+        "coverBytes": 377398,
+        "descriptionCharacters": 175,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2010-2",
+      "title": "ねじまき少女 上",
+      "isbn13": "9784150118099",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000011809/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150118099 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784150118099",
+        "pageTitle": "ねじまき少女　上（ハヤカワ文庫SF）",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000011809/",
+        "htmlSHA256": "445dd2455f2bc17383f2e21fc381de86408d04be2bf517677f1a3d666cb2632f",
+        "htmlFetchedAt": "2026-12-13T16:24:35.528324+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/610391.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:42.185021+00:00",
+        "coverSHA256": "b2af86d29ca82ed9cd638be5ff92d94458b7147a2371d607f2a0d1c6df6d4750",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          600,
+          895
+        ],
+        "coverBytes": 219941,
+        "descriptionCharacters": 195,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2011-1",
+      "title": "ブラックアウト",
+      "isbn13": "9784153350052",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "hugo-best-novel-2012-1",
+      "title": "図書室の魔法 上",
+      "isbn13": "9784488749019",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488749019/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488749019 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784488749019",
+        "pageTitle": "図書室の魔法〈上〉 - ジョー・ウォルトン／茂木健 訳｜東京創元社",
+        "htmlFinalURL": "https://www.tsogen.co.jp/np/isbn/9784488749019/",
+        "htmlSHA256": "e5d79e16b6964e53ae9f6f385ecfe7e79e63fb8ff84f77e1c81a9ebf3185dad2",
+        "htmlFetchedAt": "2026-12-13T16:20:04.562712+00:00",
+        "coverFinalURL": "https://www.tsogen.co.jp/img/cover_image_l/74901.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:11.303410+00:00",
+        "coverSHA256": "f13dd04fa5d160133ed500bbfe42425ae959e71dc7917b142efaab56337f5b94",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          306
+        ],
+        "coverBytes": 103661,
+        "descriptionCharacters": 201,
+        "descriptionSelector": ".detailBox:has(img[alt=\"内容紹介\"]) > p.textM"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2013-1",
+      "title": "レッドスーツ",
+      "isbn13": "9784153350137",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "hugo-best-novel-2014-1",
+      "title": "叛逆航路",
+      "isbn13": "9784488758011",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488758011/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488758011 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784488758011",
+        "pageTitle": "叛逆航路 - アン・レッキー／赤尾秀子 訳｜東京創元社",
+        "htmlFinalURL": "https://www.tsogen.co.jp/np/isbn/9784488758011/",
+        "htmlSHA256": "59f0a4d672aa6c3724f286a3ee0668d50facc882e3d9a7ae80e5f13f3a3eceb5",
+        "htmlFetchedAt": "2026-12-13T16:20:04.585534+00:00",
+        "coverFinalURL": "https://www.tsogen.co.jp/img/cover_image_l/75801.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:11.197839+00:00",
+        "coverSHA256": "e575298850df87e14f54baebd8cc97cc25ed865bc106d4fe132f72eb88795aaf",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          306
+        ],
+        "coverBytes": 105057,
+        "descriptionCharacters": 279,
+        "descriptionSelector": ".detailBox:has(img[alt=\"内容紹介\"]) > p.textM"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2015-1",
+      "title": "三体",
+      "isbn13": "9784152098702",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209870/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152098702 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152098702",
+        "pageTitle": "三体",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209870/",
+        "htmlSHA256": "99e534a4122abec435607ac253fae7e2be2be49a1739d5a0eeb0243cb431546a",
+        "htmlFetchedAt": "2026-12-13T16:23:43.201361+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/5209870.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:49.969350+00:00",
+        "coverSHA256": "f587946ade5cfe4678424f031e6af0e76b77fec9d2f70fdacf25aabe77f60725",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          757,
+          1100
+        ],
+        "coverBytes": 236875,
+        "descriptionCharacters": 120,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2016-1",
+      "title": "第五の季節",
+      "isbn13": "9784488784010",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488784010/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488784010 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784488784010",
+        "pageTitle": "第五の季節 - Ｎ・Ｋ・ジェミシン／小野田和子 訳｜東京創元社",
+        "htmlFinalURL": "https://www.tsogen.co.jp/np/isbn/9784488784010/",
+        "htmlSHA256": "076294e5c8e0ece20d3c8119da4106776b8467811fbd5bc76dc8cb7794bc96f9",
+        "htmlFetchedAt": "2026-12-13T16:20:04.609760+00:00",
+        "coverFinalURL": "https://www.tsogen.co.jp/img/cover_image_l/78401.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:12.038411+00:00",
+        "coverSHA256": "7197dbadf3928be3ccde870e43ee43d59d68d8f412ace1c3b2c01bfe91d5d97b",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          306
+        ],
+        "coverBytes": 135744,
+        "descriptionCharacters": 195,
+        "descriptionSelector": ".detailBox:has(img[alt=\"内容紹介\"]) > p.textM"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2017-1",
+      "title": "オベリスクの門",
+      "isbn13": "9784488784027",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488784027/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488784027 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784488784027",
+        "pageTitle": "オベリスクの門 - Ｎ・Ｋ・ジェミシン／小野田和子 訳｜東京創元社",
+        "htmlFinalURL": "https://www.tsogen.co.jp/np/isbn/9784488784027/",
+        "htmlSHA256": "c0d2c2635c2c9a2411354972a197faf8c70c8548df8637491c934b7d71dcc64b",
+        "htmlFetchedAt": "2026-12-13T16:20:04.760931+00:00",
+        "coverFinalURL": "https://www.tsogen.co.jp/img/cover_image_l/78402.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:11.228555+00:00",
+        "coverSHA256": "6339b60deeabe7f944aae6a3ab4f16b0463f8c86573daa55cc87a07c4a464798",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          306
+        ],
+        "coverBytes": 130864,
+        "descriptionCharacters": 198,
+        "descriptionSelector": ".detailBox:has(img[alt=\"内容紹介\"]) > p.textM"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2018-1",
+      "title": "輝石の空",
+      "isbn13": "9784488784034",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488784034/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488784034 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784488784034",
+        "pageTitle": "輝石の空 - Ｎ・Ｋ・ジェミシン／小野田和子 訳｜東京創元社",
+        "htmlFinalURL": "https://www.tsogen.co.jp/np/isbn/9784488784034/",
+        "htmlSHA256": "9259e962cb58e3e66cc315b92d51e536cea58947320c57cafde5750ddf146164",
+        "htmlFetchedAt": "2026-12-13T16:20:04.818731+00:00",
+        "coverFinalURL": "https://www.tsogen.co.jp/img/cover_image_l/78403.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:11.303727+00:00",
+        "coverSHA256": "1da76dcdfd25f980b92d73a2d088c66e1e898634c71ed689bcda236b58c0163d",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          306
+        ],
+        "coverBytes": 123524,
+        "descriptionCharacters": 182,
+        "descriptionSelector": ".detailBox:has(img[alt=\"内容紹介\"]) > p.textM"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2019-1",
+      "title": "宇宙へ 上",
+      "isbn13": "9784150122942",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000012294/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150122942 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。 主書名の副題・読み仮名・巻数表記差を確認し、元の書名は維持。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784150122942",
+        "pageTitle": "宇宙【そら】へ　上（ハヤカワ文庫SF）",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000012294/",
+        "htmlSHA256": "90b1dab3a308f3dbdfb7f01877b7435c815cfbfd499e9d47b0260b04726e8db6",
+        "htmlFetchedAt": "2026-12-13T16:24:35.657470+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/612997.jpg",
+        "coverFetchedAt": "2026-12-13T16:27:58.400319+00:00",
+        "coverSHA256": "29e3c59f863fc672a061bcb5318d4db85acc1474b53ac9b7c1029a19d7214843",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1725,
+          2560
+        ],
+        "coverBytes": 615772,
+        "descriptionCharacters": 199,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2020-1",
+      "title": "帝国という名の記憶 上",
+      "isbn13": "9784150123352",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000012335/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150123352 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784150123352",
+        "pageTitle": "帝国という名の記憶　上（ハヤカワ文庫SF）",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000012335/",
+        "htmlSHA256": "4f3e2bc1777e35cd2ebf6e2d3f440d06fe41170dbde149eefe2daf0cceed03a6",
+        "htmlFetchedAt": "2026-12-13T16:20:04.913227+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/613747.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:11.443090+00:00",
+        "coverSHA256": "b18ecb26bba97abb553d841ebfe88cc163125eceb0e802cd550d3d2cc91ee376",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1726,
+          2560
+        ],
+        "coverBytes": 389956,
+        "descriptionCharacters": 145,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2021-1",
+      "title": "ネットワーク・エフェクト",
+      "isbn13": "9784488780036",
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488780036/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784488780036 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784488780036",
+        "pageTitle": "ネットワーク・エフェクト マーダーボット・ダイアリー - マーサ・ウェルズ／中原尚哉 訳｜東京創元社",
+        "htmlFinalURL": "https://www.tsogen.co.jp/np/isbn/9784488780036/",
+        "htmlSHA256": "3b1d6a3984e8118838bb342efe0e46be91fa253824395e24d762076e2cfd8873",
+        "htmlFetchedAt": "2026-12-13T16:20:05.012287+00:00",
+        "coverFinalURL": "https://www.tsogen.co.jp/img/cover_image_l/78003.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:11.481967+00:00",
+        "coverSHA256": "d7005049bb73f1a5f2f6ba6962608a6455aed1e428a6401925ff826dedd08197",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          218,
+          306
+        ],
+        "coverBytes": 131216,
+        "descriptionCharacters": 198,
+        "descriptionSelector": ".detailBox:has(img[alt=\"内容紹介\"]) > p.textM"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2022-1",
+      "title": "平和という名の廃墟 上",
+      "isbn13": "9784150123833",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000012383/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150123833 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784150123833",
+        "pageTitle": "平和という名の廃墟　上（ハヤカワ文庫SF）",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000012383/",
+        "htmlSHA256": "04863432144eb0d077b955b91d57635e692d088c887b90777f9203422831ce84",
+        "htmlFetchedAt": "2026-12-13T16:24:35.501729+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/614107.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:42.236932+00:00",
+        "coverSHA256": "bd7ebab50867f95d7fb1d2d46dfe13f6ebb19c4fd88796fff74d2d9f2180a7ba",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1726,
+          2560
+        ],
+        "coverBytes": 426486,
+        "descriptionCharacters": 145,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2023-1",
+      "title": "イラクサ姫と骨の犬",
+      "isbn13": "9784150206260",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000070626/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784150206260 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784150206260",
+        "pageTitle": "イラクサ姫と骨の犬（ハヤカワ文庫FT）",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000070626/",
+        "htmlSHA256": "008ac4afbf2d7b221b990856bd9296a4ee20f9f88f54a830c1f970769ac3ad53",
+        "htmlFetchedAt": "2026-12-13T16:20:04.929090+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/70626.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:11.462191+00:00",
+        "coverSHA256": "16479060c469f448abd4c08eecbc8a6b9ec3f74cdb08a5b2267e3c8c15d86969",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          900,
+          1335
+        ],
+        "coverBytes": 229860,
+        "descriptionCharacters": 209,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2024-1",
+      "title": "宙の復讐者",
+      "isbn13": "9784152104489",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210448/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152104489 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152104489",
+        "pageTitle": "宙の復讐者",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210448/",
+        "htmlSHA256": "12894b8e28d7488bd0ff90a2fa71a1d22782da306b2c72c0b272f3ec5e2aec77",
+        "htmlFetchedAt": "2026-12-13T16:20:04.973574+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/5210448.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:11.683809+00:00",
+        "coverSHA256": "7de1f4916c247dd48c810ded0f1216b294f7ec83207bf4651c3b6eed17412fe6",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1110,
+          1599
+        ],
+        "coverBytes": 593624,
+        "descriptionCharacters": 120,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2025-1",
+      "title": "記銘師ディンの事件録",
+      "isbn13": "9784152105059",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210505/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152105059 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152105059",
+        "pageTitle": "記銘師ディンの事件録　木に殺された男",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210505/",
+        "htmlSHA256": "5b4812e60c64e44bb4331df0110cee327db44df31d6c3831098b90238ac6dc10",
+        "htmlFetchedAt": "2026-12-13T16:24:35.952059+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/5210505.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:42.428821+00:00",
+        "coverSHA256": "9a0d5655f8aa09d86faf8dbc82b9e5c009046ae985c961cd79cc7b4a53b38d45",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1330,
+          1925
+        ],
+        "coverBytes": 1140151,
+        "descriptionCharacters": 121,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    }
+  ],
+  "counts": {
+    "updated": 21,
+    "source-only": 0,
+    "unresolved": 6,
+    "failed": 0
+  },
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "inputSHA256": "c7fc040987ec5505be9e30a133fa74ed6f4f36f2be4befb845e8ef2af125b0be",
+  "manifestSHA256": "549c4c41609e8273497d041a1ebda98886414de7eacb6b240a4f89eed0ae7c1f",
+  "synopsisRulesSHA256": "8bda83257a362a451ce850b64286e3d7acc1b0c6f9064786512c557317040528",
+  "extractorSHA256": "f8ecb7bb6273111b0b6ae40b9482f38e174f548bd175d0649ab46496f3b7cfb3"
+}
