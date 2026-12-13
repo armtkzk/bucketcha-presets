@@ -1,0 +1,120 @@
+{
+  "shelfID": "jp.manga-taisho.2008-2026",
+  "books": [
+    {
+      "id": "manga-taisho-2008",
+      "title": "岳 1",
+      "isbn13": "9784091875716",
+      "sourceURL": "https://www.shogakukan.co.jp/books/09187571",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784091875716",
+        "pageTitle": "岳　１",
+        "htmlFinalURL": "https://www.shogakukan.co.jp/books/09187571",
+        "htmlSHA256": "522c0d47e9e52c359e1664313520c000558239ca5986f377eef601d712c9bb73",
+        "htmlFetchedAt": "2026-12-13T23:34:45.732183+00:00",
+        "coverFinalURL": "https://www.shogakukan.co.jp/thumbnail/books/09187571",
+        "coverFetchedAt": "2026-12-13T23:36:03.534980+00:00",
+        "coverSHA256": "231c8b0d83c2dc9e5d8620ccab16c8e9bf28bf40c58513d4fd4e4594976cf18b",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          140,
+          199
+        ],
+        "coverBytes": 27800,
+        "descriptionCharacters": 253,
+        "descriptionSelector": "#primary-synopsis"
+      }
+    },
+    {
+      "id": "manga-taisho-2015",
+      "title": "かくかくしかじか 1",
+      "isbn13": "9784087824575",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-782457-5&mode=1",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "manga-taisho-2016",
+      "title": "ゴールデンカムイ 1",
+      "isbn13": "9784088900827",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-890082-7&mode=1",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "manga-taisho-2017",
+      "title": "響 ～小説家になる方法～ 1",
+      "isbn13": "9784091867698",
+      "sourceURL": "https://www.shogakukan.co.jp/books/09186769",
+      "resolutionNote": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784091867698",
+        "pageTitle": "響～小説家になる方法～　１",
+        "htmlFinalURL": "https://www.shogakukan.co.jp/books/09186769",
+        "htmlSHA256": "31c3ff9734c64f83d0fc9aa8e4b0d01ba23504214e4321a452a7fefbb32b4935",
+        "htmlFetchedAt": "2026-12-13T23:34:45.753113+00:00",
+        "coverFinalURL": "https://www.shogakukan.co.jp/thumbnail/books/09186769",
+        "coverFetchedAt": "2026-12-13T23:36:03.540800+00:00",
+        "coverSHA256": "6f1f72316ef29ee328388654b4519d9bf098d03d801cefc0104306cfce3ae0c4",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          140,
+          197
+        ],
+        "coverBytes": 67456,
+        "descriptionCharacters": 134,
+        "descriptionSelector": "#primary-synopsis"
+      }
+    },
+    {
+      "id": "manga-taisho-2018",
+      "title": "BEASTARS 1",
+      "isbn13": "9784253227544",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.akitashoten.co.jp/comics/4253227546",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "manga-taisho-2019",
+      "title": "彼方のアストラ 1",
+      "isbn13": "9784088808437",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880843-7",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    }
+  ],
+  "counts": {
+    "updated": 2,
+    "source-only": 0,
+    "unresolved": 4,
+    "failed": 0
+  },
+  "inputSHA256": "2e0cd5531768c830e039793f3dfe65d12ea77b7aed3adb1805eef9f725cd87b4",
+  "manifestSHA256": "14ca49b2c18574b09cfd8d14bd7ecc07fc347aa2a0f51c9adff6785ce5648a0f",
+  "extractorSHA256": "ba415c8caba44e42b50b2f1b611ec59389d298a86d70c1267805f3ad3951ffeb",
+  "synopsisRulesSHA256": "4eecf2afc89f4fbc6121c820bc631300ffbe777caf46017f4297c0d551f7f4e2",
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "fullBaselineSHA256": "e3d9a36c5e5e7d8aec3e40228c9d933826a27f678b294bc353ee1a17d22ab042",
+  "baselineCommit": "eae84e371ed97738d5006bff3a4f4952343bff23"
+}

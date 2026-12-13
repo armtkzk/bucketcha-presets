@@ -1,0 +1,102 @@
+{
+  "shelfID": "jp.manga-taisho.2008-2026",
+  "policy": "Retry only 189 unresolved rows; preserve editions, all other metadata, and previous successful updates.",
+  "books": [
+    {
+      "id": "manga-taisho-2008",
+      "isbn13": "9784091875716",
+      "sourceURL": "https://www.shogakukan.co.jp/books/09187571",
+      "note": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "previousResearch": {
+        "id": "manga-taisho-2008",
+        "isbn13": "9784091875716",
+        "sourceURL": null,
+        "note": "公式候補の抽出・検証に失敗。既存3項目を保持。Missing or ambiguous product ISBN",
+        "attemptedURL": "https://shogakukan-comic.jp/book?isbn=9784091875716"
+      },
+      "retryCandidateURL": "https://www.shogakukan.co.jp/books/09187571"
+    },
+    {
+      "id": "manga-taisho-2015",
+      "isbn13": "9784087824575",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-782457-5&mode=1",
+      "previousResearch": {
+        "id": "manga-taisho-2015",
+        "isbn13": "9784087824575",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-782457-5&mode=1",
+        "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-782457-5&mode=1"
+      },
+      "retryResearchURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-782457-5&mode=1",
+      "retryResearchResult": {
+        "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-782457-5&mode=1"
+      }
+    },
+    {
+      "id": "manga-taisho-2016",
+      "isbn13": "9784088900827",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-890082-7&mode=1",
+      "previousResearch": {
+        "id": "manga-taisho-2016",
+        "isbn13": "9784088900827",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-890082-7&mode=1",
+        "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-890082-7&mode=1"
+      },
+      "retryResearchURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-890082-7&mode=1",
+      "retryResearchResult": {
+        "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-890082-7&mode=1"
+      }
+    },
+    {
+      "id": "manga-taisho-2017",
+      "isbn13": "9784091867698",
+      "sourceURL": "https://www.shogakukan.co.jp/books/09186769",
+      "note": "Codexが出版社公式商品ページの主書名・既存ISBNとの一致を確認。固定ルールで主書影・内容紹介を抽出。画像HTTP/MIME/デコード・書名と巻を目視確認。",
+      "previousResearch": {
+        "id": "manga-taisho-2017",
+        "isbn13": "9784091867698",
+        "sourceURL": null,
+        "note": "公式候補の抽出・検証に失敗。既存3項目を保持。Missing or ambiguous product ISBN",
+        "attemptedURL": "https://shogakukan-comic.jp/book?isbn=9784091867698"
+      },
+      "retryCandidateURL": "https://www.shogakukan.co.jp/books/09186769"
+    },
+    {
+      "id": "manga-taisho-2018",
+      "isbn13": "9784253227544",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.akitashoten.co.jp/comics/4253227546",
+      "previousResearch": {
+        "id": "manga-taisho-2018",
+        "isbn13": "9784253227544",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.akitashoten.co.jp/comics/4253227546",
+        "attemptedURL": "https://www.akitashoten.co.jp/comics/4253227546"
+      },
+      "retryResearchURL": "https://www.akitashoten.co.jp/comics/4253227546",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.akitashoten.co.jp/comics/4253227546"
+      }
+    },
+    {
+      "id": "manga-taisho-2019",
+      "isbn13": "9784088808437",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880843-7",
+      "previousResearch": {
+        "id": "manga-taisho-2019",
+        "isbn13": "9784088808437",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880843-7",
+        "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880843-7"
+      },
+      "retryResearchURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880843-7",
+      "retryResearchResult": {
+        "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880843-7"
+      }
+    }
+  ]
+}
