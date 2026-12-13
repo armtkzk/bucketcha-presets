@@ -123,20 +123,38 @@
   },
   {
     "bookID": "edgar-best-novel-2006",
-    "editionURL": "https://openlibrary.org/books/OL37997146M",
-    "publisherSourceURL": null,
+    "region": "US",
+    "editionURL": "https://books.google.com/books?id=RA71yYjLBywC",
     "record": {
       "title": "Citizen Vince",
-      "subtitle": null,
       "publishers": [
-        "Hodder & Stoughton"
+        "HarperCollins"
       ],
-      "publish_date": "2005",
-      "isbn_10": null,
       "isbn_13": [
-        "9780340819951"
+        "9780060989293"
       ],
-      "covers": null
+      "isbn_10": [
+        "0060989297"
+      ],
+      "publish_date": "2006"
+    },
+    "previousEditionVerification": {
+      "bookID": "edgar-best-novel-2006",
+      "editionURL": "https://openlibrary.org/books/OL37997146M",
+      "publisherSourceURL": null,
+      "record": {
+        "title": "Citizen Vince",
+        "subtitle": null,
+        "publishers": [
+          "Hodder & Stoughton"
+        ],
+        "publish_date": "2005",
+        "isbn_10": null,
+        "isbn_13": [
+          "9780340819951"
+        ],
+        "covers": null
+      }
     }
   },
   {
@@ -186,22 +204,40 @@
   },
   {
     "bookID": "edgar-best-novel-2009",
-    "editionURL": "https://openlibrary.org/books/OL29055476M",
-    "publisherSourceURL": null,
+    "region": "US",
+    "editionURL": "https://us.macmillan.com/books/9780312614836/blueheaven/",
     "record": {
       "title": "Blue Heaven",
-      "subtitle": null,
       "publishers": [
-        "Atlantic Books, Limited"
+        "Minotaur Books"
       ],
-      "publish_date": "2011",
-      "isbn_10": null,
       "isbn_13": [
-        "9781848872943"
+        "9780312614836"
       ],
-      "covers": [
-        10441129
-      ]
+      "isbn_10": [
+        "0312614837"
+      ],
+      "publish_date": "2009-06-23"
+    },
+    "previousEditionVerification": {
+      "bookID": "edgar-best-novel-2009",
+      "editionURL": "https://openlibrary.org/books/OL29055476M",
+      "publisherSourceURL": null,
+      "record": {
+        "title": "Blue Heaven",
+        "subtitle": null,
+        "publishers": [
+          "Atlantic Books, Limited"
+        ],
+        "publish_date": "2011",
+        "isbn_10": null,
+        "isbn_13": [
+          "9781848872943"
+        ],
+        "covers": [
+          10441129
+        ]
+      }
     }
   },
   {
@@ -342,24 +378,42 @@
   },
   {
     "bookID": "edgar-best-novel-2016",
-    "editionURL": "https://openlibrary.org/books/OL27497840M",
-    "publisherSourceURL": null,
+    "region": "US",
+    "editionURL": "https://www.penguinrandomhouse.com/books/318005/let-me-die-in-his-footsteps-by-lori-roy/9781101984307/",
     "record": {
       "title": "Let Me Die in His Footsteps",
-      "subtitle": null,
       "publishers": [
-        "The Text Publishing Company"
-      ],
-      "publish_date": "Jun 24, 2015",
-      "isbn_10": [
-        "1925240479"
+        "Dutton"
       ],
       "isbn_13": [
-        "9781925240474"
+        "9781101984307"
       ],
-      "covers": [
-        8955149
-      ]
+      "isbn_10": [
+        "1101984309"
+      ],
+      "publish_date": "2016-06-07"
+    },
+    "previousEditionVerification": {
+      "bookID": "edgar-best-novel-2016",
+      "editionURL": "https://openlibrary.org/books/OL27497840M",
+      "publisherSourceURL": null,
+      "record": {
+        "title": "Let Me Die in His Footsteps",
+        "subtitle": null,
+        "publishers": [
+          "The Text Publishing Company"
+        ],
+        "publish_date": "Jun 24, 2015",
+        "isbn_10": [
+          "1925240479"
+        ],
+        "isbn_13": [
+          "9781925240474"
+        ],
+        "covers": [
+          8955149
+        ]
+      }
     }
   },
   {
@@ -426,22 +480,40 @@
   },
   {
     "bookID": "edgar-best-novel-2020",
-    "editionURL": "https://openlibrary.org/books/OL34639884M",
-    "publisherSourceURL": null,
+    "region": "US",
+    "editionURL": "https://catalog.wake.gov/Record/734280",
     "record": {
-      "title": "Stranger Diaries",
-      "subtitle": null,
+      "title": "The Stranger Diaries",
       "publishers": [
-        "Quercus"
+        "Houghton Mifflin Harcourt"
       ],
-      "publish_date": "2018",
-      "isbn_10": null,
       "isbn_13": [
-        "9781786487391"
+        "9781328577856"
       ],
-      "covers": [
-        15685693
-      ]
+      "isbn_10": [
+        "1328577856"
+      ],
+      "publish_date": "2019"
+    },
+    "previousEditionVerification": {
+      "bookID": "edgar-best-novel-2020",
+      "editionURL": "https://openlibrary.org/books/OL34639884M",
+      "publisherSourceURL": null,
+      "record": {
+        "title": "Stranger Diaries",
+        "subtitle": null,
+        "publishers": [
+          "Quercus"
+        ],
+        "publish_date": "2018",
+        "isbn_10": null,
+        "isbn_13": [
+          "9781786487391"
+        ],
+        "covers": [
+          15685693
+        ]
+      }
     }
   }
 ]
