@@ -1,0 +1,168 @@
+{
+  "shelfID": "jp.akutagawa.2000-2026",
+  "policy": "Retry only 189 unresolved rows; preserve editions, all other metadata, and previous successful updates.",
+  "books": [
+    {
+      "id": "akutagawa-2003-3",
+      "isbn13": "9784087746839",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-774683-9&mode=1",
+      "previousResearch": {
+        "id": "akutagawa-2003-3",
+        "isbn13": "9784087746839",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-774683-9&mode=1",
+        "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-774683-9&mode=1"
+      },
+      "retryResearchURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-774683-9&mode=1",
+      "retryResearchResult": {
+        "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-774683-9&mode=1"
+      }
+    },
+    {
+      "id": "akutagawa-2005-1",
+      "isbn13": "9784104588046",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/458804/",
+      "previousResearch": {
+        "id": "akutagawa-2005-1",
+        "isbn13": "9784104588046",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/458804/",
+        "attemptedURL": "https://www.shinchosha.co.jp/book/458804/"
+      },
+      "retryResearchURL": "https://www.shinchosha.co.jp/book/458804/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.shinchosha.co.jp/book/458804/"
+      }
+    },
+    {
+      "id": "akutagawa-2006-2",
+      "isbn13": "9784309018089",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 候補ページ検証結果: Publisher has no cover artwork",
+      "previousResearch": {
+        "id": "akutagawa-2006-2",
+        "isbn13": "9784309018089",
+        "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309018089/",
+        "note": "公式候補の抽出・検証に失敗。既存3項目を保持。Publisher has no cover artwork",
+        "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309018089/"
+      },
+      "retryCandidateURL": "https://www.kawade.co.jp/np/isbn/9784309018089/",
+      "retryResult": "Publisher has no cover artwork"
+    },
+    {
+      "id": "akutagawa-2009-1",
+      "isbn13": "9784103177111",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/317711/",
+      "previousResearch": {
+        "id": "akutagawa-2009-1",
+        "isbn13": "9784103177111",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/317711/",
+        "attemptedURL": "https://www.shinchosha.co.jp/book/317711/"
+      },
+      "retryResearchURL": "https://www.shinchosha.co.jp/book/317711/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.shinchosha.co.jp/book/317711/"
+      }
+    },
+    {
+      "id": "akutagawa-2010-1",
+      "isbn13": "9784103276616",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/327661/",
+      "previousResearch": {
+        "id": "akutagawa-2010-1",
+        "isbn13": "9784103276616",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/327661/",
+        "attemptedURL": "https://www.shinchosha.co.jp/book/327661/"
+      },
+      "retryResearchURL": "https://www.shinchosha.co.jp/book/327661/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.shinchosha.co.jp/book/327661/"
+      }
+    },
+    {
+      "id": "akutagawa-2011-1",
+      "isbn13": "9784087714470",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "previousResearch": {
+        "id": "akutagawa-2011-1",
+        "isbn13": "9784087714470",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784087714470",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      }
+    },
+    {
+      "id": "akutagawa-2013-1",
+      "isbn13": "9784103345114",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/334511/",
+      "previousResearch": {
+        "id": "akutagawa-2013-1",
+        "isbn13": "9784103345114",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/334511/",
+        "attemptedURL": "https://www.shinchosha.co.jp/book/334511/"
+      },
+      "retryResearchURL": "https://www.shinchosha.co.jp/book/334511/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.shinchosha.co.jp/book/334511/"
+      }
+    },
+    {
+      "id": "akutagawa-2019-1",
+      "isbn13": "9784022516121",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "previousResearch": {
+        "id": "akutagawa-2019-1",
+        "isbn13": "9784022516121",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784022516121",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      }
+    },
+    {
+      "id": "akutagawa-2019-2",
+      "isbn13": "9784087717105",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771710-5",
+      "previousResearch": {
+        "id": "akutagawa-2019-2",
+        "isbn13": "9784087717105",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771710-5",
+        "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771710-5"
+      },
+      "retryResearchURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771710-5",
+      "retryResearchResult": {
+        "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771710-5"
+      }
+    },
+    {
+      "id": "akutagawa-2024-4",
+      "isbn13": "9784022520395",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "previousResearch": {
+        "id": "akutagawa-2024-4",
+        "isbn13": "9784022520395",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 502: https://publications.asahi.com/product/25150.html",
+        "attemptedURL": "https://publications.asahi.com/product/25150.html"
+      },
+      "retryResearchURL": "https://publications.asahi.com/product/25150.html",
+      "retryResearchResult": {
+        "error": "dict() got multiple values for keyword argument 'status'"
+      }
+    }
+  ]
+}

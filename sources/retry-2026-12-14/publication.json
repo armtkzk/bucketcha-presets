@@ -1,0 +1,160 @@
+{
+  "payloadCommit": "6cf9559b370defcff2443a015ba68ff4b3da7586",
+  "shelfCommits": [
+    {
+      "shelfID": "jp.pulitzer-fiction.2000-2026",
+      "path": "presets/ピューリッツァー賞 フィクション部門 日本語版（2000-2026）.json",
+      "targetBooks": 11,
+      "updated": 2,
+      "changed": 2,
+      "sourceURLChanges": 2,
+      "remaining": 9,
+      "commit": "71cef1d072afcf862ff2daef743e08dae6f6afe0"
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "path": "presets/ノーベル文学賞 受賞者の代表作 日本語版.json",
+      "targetBooks": 57,
+      "updated": 23,
+      "changed": 23,
+      "sourceURLChanges": 23,
+      "remaining": 34,
+      "commit": "a57e093115ccdaf1312fa4fb7e68a6b1be050a8e"
+    },
+    {
+      "shelfID": "jp.shinsho-taisho.2008-2026",
+      "path": "presets/新書大賞（2008-2026）.json",
+      "targetBooks": 5,
+      "updated": 5,
+      "changed": 5,
+      "sourceURLChanges": 5,
+      "remaining": 0,
+      "commit": "25c8a22b9bcb72685aeafa79f7a027492b5f4063"
+    },
+    {
+      "shelfID": "jp.manga-taisho.2008-2026",
+      "path": "presets/マンガ大賞（2008-2026）.json",
+      "targetBooks": 6,
+      "updated": 2,
+      "changed": 2,
+      "sourceURLChanges": 2,
+      "remaining": 4,
+      "commit": "7d16618c673b9218535fba1d675dde3f59520963"
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "path": "presets/直木賞（2000-2026）.json",
+      "targetBooks": 15,
+      "updated": 2,
+      "changed": 2,
+      "sourceURLChanges": 2,
+      "remaining": 13,
+      "commit": "3ede63c808d4b2ee72e0ded98a5b58fd78d25a15"
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "path": "presets/山本周五郎賞（1988-2026）.json",
+      "targetBooks": 27,
+      "updated": 1,
+      "changed": 1,
+      "sourceURLChanges": 1,
+      "remaining": 26,
+      "commit": "621d5c2149bf98c5220e726eb9c0ffee84856cef"
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "path": "presets/日本SF大賞（1980-2026）.json",
+      "targetBooks": 32,
+      "updated": 5,
+      "changed": 5,
+      "sourceURLChanges": 5,
+      "remaining": 27,
+      "commit": "8c7dae42d47ad13ea1fe21eaf64a934dfea3456f"
+    },
+    {
+      "shelfID": "jp.booker.2000-2026",
+      "path": "presets/ブッカー賞 日本語版（2000-2026）.json",
+      "targetBooks": 10,
+      "updated": 3,
+      "changed": 3,
+      "sourceURLChanges": 3,
+      "remaining": 7,
+      "commit": "6cf9559b370defcff2443a015ba68ff4b3da7586"
+    }
+  ],
+  "remoteReadback": [
+    {
+      "path": "presets/ピューリッツァー賞 フィクション部門 日本語版（2000-2026）.json",
+      "blobSHA": "2050b72e93e517580801ba5bdb46d84392d792b7",
+      "sha256": "e4ad6174907638742738d58d3a01274d7885d5793fb05fd67c26ef33ce6830ee",
+      "byteIdentical": true
+    },
+    {
+      "path": "presets/本屋大賞 翻訳小説部門（2012-2026）.json",
+      "blobSHA": "1c0c555c05198415749eaafe047536f552689feb",
+      "sha256": "d210419709ef7e4b8d9fd91084a1bf9b348556b3737e93e61a3e988eada71f0e",
+      "byteIdentical": true
+    },
+    {
+      "path": "presets/ノーベル文学賞 受賞者の代表作 日本語版.json",
+      "blobSHA": "572cd69767f921dfa4977a8345d9a5c33aa9f3cd",
+      "sha256": "156a7704c09aac75f851d458a3d49c73a77847cceae16726d698b7b1b93dc9d3",
+      "byteIdentical": true
+    },
+    {
+      "path": "presets/新書大賞（2008-2026）.json",
+      "blobSHA": "2a249471eb045ebeb780d31aea97abe5ae1c3be7",
+      "sha256": "2427090577a59ccd400c72c1f7be6e0718a986045aedbc3d45633b01194e4908",
+      "byteIdentical": true
+    },
+    {
+      "path": "presets/江戸川乱歩賞（2000-2026）.json",
+      "blobSHA": "10b2e46763d282e1165594e22c2b776036959d72",
+      "sha256": "a1f7481c64550e05009f6b62b46d2db7dcf74963eb95c8543b717989e2c98bc1",
+      "byteIdentical": true
+    },
+    {
+      "path": "presets/マンガ大賞（2008-2026）.json",
+      "blobSHA": "a6132e7be29b48eb51398746aaccb064668fcbe2",
+      "sha256": "c6799964e8ac2972f019747669291512b4521e7250ed23cb435cfa75af18a577",
+      "byteIdentical": true
+    },
+    {
+      "path": "presets/直木賞（2000-2026）.json",
+      "blobSHA": "c8f4b53efa2dc1c7193ac56ed053b1b5225e7176",
+      "sha256": "b80cf35fb77da2ce12398c34a3791f172bee47811fe24cc7da738d4fcdcf4889",
+      "byteIdentical": true
+    },
+    {
+      "path": "presets/芥川賞（2000-2026）.json",
+      "blobSHA": "39f9fdf0e35217cd3c0990084816a1dff6027832",
+      "sha256": "fc76a3af0168d6447834ec39373206862f5ee5826a5361c3c05497047761da53",
+      "byteIdentical": true
+    },
+    {
+      "path": "presets/山本周五郎賞（1988-2026）.json",
+      "blobSHA": "8395bc1b5583bded1ec3a5b43ebb71aeb610c838",
+      "sha256": "48bbe1f63a044a4f77571df90be4beccdd1510a502b82453f60dc642a3b69e0d",
+      "byteIdentical": true
+    },
+    {
+      "path": "presets/日本SF大賞（1980-2026）.json",
+      "blobSHA": "435c3f7272a1f96ed3ee07f31a531b699ac69581",
+      "sha256": "e889e0e11eb85ed32df11dc5188d5125bfbcf56dfc8268d1409f2beb633a0c49",
+      "byteIdentical": true
+    },
+    {
+      "path": "presets/ヒューゴー賞 長編部門 日本語版（2000-2026）.json",
+      "blobSHA": "411f625c5e4efc7bc048069adfe16e9abd03ad4d",
+      "sha256": "2e9500096e385c2154f0516021e7079a42552b5000dc16818a2caea171aceb2a",
+      "byteIdentical": true
+    },
+    {
+      "path": "presets/ブッカー賞 日本語版（2000-2026）.json",
+      "blobSHA": "0d8721735b06e7bbd9c316ba7f7d9e6b08043a20",
+      "sha256": "9222dfa90374d82013a69ba940bc8d37dbb796f5f08e645763556bb13d084970",
+      "byteIdentical": true
+    }
+  ],
+  "summary": "189冊を再調査。43冊の表紙・内容紹介・出版社URLを更新。146冊は保持。前回289冊・エドガー賞は変更なし。"
+}

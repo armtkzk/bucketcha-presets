@@ -1,0 +1,78 @@
+{
+  "shelfID": "jp.hugo-best-novel.2000-2026",
+  "books": [
+    {
+      "id": "hugo-best-novel-2001-1",
+      "title": "ハリー・ポッターと炎のゴブレット 上",
+      "isbn13": "9784915512469",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "hugo-best-novel-2003-1",
+      "title": "ホミニッド",
+      "isbn13": "9784150115005",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "hugo-best-novel-2005-1",
+      "title": "ジョナサン・ストレンジとミスター・ノレル 1",
+      "isbn13": "9784863320932",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "hugo-best-novel-2008-1",
+      "title": "ユダヤ警官同盟 上",
+      "isbn13": "9784102036112",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/203611/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "hugo-best-novel-2011-1",
+      "title": "ブラックアウト",
+      "isbn13": "9784153350052",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "hugo-best-novel-2013-1",
+      "title": "レッドスーツ",
+      "isbn13": "9784153350137",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    }
+  ],
+  "counts": {
+    "updated": 0,
+    "source-only": 0,
+    "unresolved": 6,
+    "failed": 0
+  },
+  "inputSHA256": "db8a2b7d9bc6a84afa05558065e5462247897438dca3d96f5d605d260d87f345",
+  "manifestSHA256": "05f60889172eb127941d22d7e85e386e6a256947b443f9303d733f86ccb544cf",
+  "extractorSHA256": "ba415c8caba44e42b50b2f1b611ec59389d298a86d70c1267805f3ad3951ffeb",
+  "synopsisRulesSHA256": "4eecf2afc89f4fbc6121c820bc631300ffbe777caf46017f4297c0d551f7f4e2",
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "fullBaselineSHA256": "2e9500096e385c2154f0516021e7079a42552b5000dc16818a2caea171aceb2a",
+  "baselineCommit": "eae84e371ed97738d5006bff3a4f4952343bff23"
+}

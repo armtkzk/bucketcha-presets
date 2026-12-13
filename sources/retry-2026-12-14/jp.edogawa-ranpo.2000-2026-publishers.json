@@ -1,0 +1,106 @@
+{
+  "shelfID": "jp.edogawa-ranpo.2000-2026",
+  "policy": "Retry only 189 unresolved rows; preserve editions, all other metadata, and previous successful updates.",
+  "books": [
+    {
+      "id": "edogawa-ranpo-2002-1",
+      "isbn13": "9784062114585",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062114585",
+      "previousResearch": {
+        "id": "edogawa-ranpo-2002-1",
+        "isbn13": "9784062114585",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "researchURL": "https://www.kodansha.co.jp/search?keywords=9784062114585",
+        "researchResult": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062114585",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784062114585",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      },
+      "retryResearchURL": "https://www.kodansha.co.jp/search?keywords=9784062114585",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062114585"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2006-2",
+      "isbn13": "9784062135610",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062135610",
+      "previousResearch": {
+        "id": "edogawa-ranpo-2006-2",
+        "isbn13": "9784062135610",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "researchURL": "https://www.kodansha.co.jp/search?keywords=9784062135610",
+        "researchResult": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062135610",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784062135610",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      },
+      "retryResearchURL": "https://www.kodansha.co.jp/search?keywords=9784062135610",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062135610"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2008-2",
+      "isbn13": "9784062149075",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062149075",
+      "previousResearch": {
+        "id": "edogawa-ranpo-2008-2",
+        "isbn13": "9784062149075",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "researchURL": "https://www.kodansha.co.jp/search?keywords=9784062149075",
+        "researchResult": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062149075",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784062149075",
+        "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784062149075"
+      },
+      "retryResearchURL": "https://www.kodansha.co.jp/search?keywords=9784062149075",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062149075"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2011-1",
+      "isbn13": "9784062171434",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062171434",
+      "previousResearch": {
+        "id": "edogawa-ranpo-2011-1",
+        "isbn13": "9784062171434",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "researchURL": "https://www.kodansha.co.jp/search?keywords=9784062171434",
+        "researchResult": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062171434",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784062171434",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      },
+      "retryResearchURL": "https://www.kodansha.co.jp/search?keywords=9784062171434",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062171434"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2013-1",
+      "isbn13": "9784062185097",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062185097",
+      "previousResearch": {
+        "id": "edogawa-ranpo-2013-1",
+        "isbn13": "9784062185097",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "researchURL": "https://www.kodansha.co.jp/search?keywords=9784062185097",
+        "researchResult": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062185097",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784062185097",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      },
+      "retryResearchURL": "https://www.kodansha.co.jp/search?keywords=9784062185097",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062185097"
+      }
+    }
+  ]
+}

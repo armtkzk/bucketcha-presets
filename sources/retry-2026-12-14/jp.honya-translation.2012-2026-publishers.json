@@ -1,0 +1,82 @@
+{
+  "shelfID": "jp.honya-translation.2012-2026",
+  "policy": "Retry only 189 unresolved rows; preserve editions, all other metadata, and previous successful updates.",
+  "books": [
+    {
+      "id": "honya-translation-2013-1",
+      "isbn13": "9784105900960",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/590096/",
+      "previousResearch": {
+        "id": "honya-translation-2013-1",
+        "isbn13": "9784105900960",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/590096/",
+        "attemptedURL": "https://www.shinchosha.co.jp/book/590096/"
+      },
+      "retryResearchURL": "https://www.shinchosha.co.jp/book/590096/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.shinchosha.co.jp/book/590096/"
+      }
+    },
+    {
+      "id": "honya-translation-2018-1",
+      "isbn13": "9784908059773",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "previousResearch": {
+        "id": "honya-translation-2018-1",
+        "isbn13": "9784908059773",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784908059773",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      }
+    },
+    {
+      "id": "honya-translation-2020-1",
+      "isbn13": "9784396635688",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "previousResearch": {
+        "id": "honya-translation-2020-1",
+        "isbn13": "9784396635688",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784396635688",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      }
+    },
+    {
+      "id": "honya-translation-2022-1",
+      "isbn13": "9784396636128",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "previousResearch": {
+        "id": "honya-translation-2022-1",
+        "isbn13": "9784396636128",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784396636128",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      }
+    },
+    {
+      "id": "honya-translation-2024-1",
+      "isbn13": "9784087735246",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?jdcn=08773524948903000000",
+      "previousResearch": {
+        "id": "honya-translation-2024-1",
+        "isbn13": "9784087735246",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?jdcn=08773524948903000000",
+        "attemptedURL": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08773524948903000000"
+      },
+      "retryResearchURL": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08773524948903000000",
+      "retryResearchResult": {
+        "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?jdcn=08773524948903000000"
+      }
+    }
+  ]
+}

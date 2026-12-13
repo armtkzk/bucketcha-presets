@@ -1,0 +1,439 @@
+{
+  "reviewedEditions": 43,
+  "contactSheets": [
+    "covers-1.jpg",
+    "covers-2.jpg"
+  ],
+  "books": [
+    {
+      "isbn13": "9784560090190",
+      "title": "地図になかった世界",
+      "imageSHA256": "9217f562c199ccf6511b94994cc5a71a52e54199dfd30a228d9f47437fdd9959",
+      "dimensions": [
+        200,
+        290
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784560090213",
+      "title": "ティンカーズ",
+      "imageSHA256": "f6177bc61c2368f0d8e8b2fc93fa5c32a2ca03a382aa8c50161ddabf67950f3f",
+      "dimensions": [
+        200,
+        288
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784003277010",
+      "title": "クオ・ワディス　（上）",
+      "imageSHA256": "f612a450c67ce0c7f459c10fad6dc0b63e437a1b10339d951027b90cab805d7b",
+      "dimensions": [
+        350,
+        499
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784003255513",
+      "title": "ジャン・クリストフ 1",
+      "imageSHA256": "acb9f665d6e7c8b55874c8bc8fc97ac7533db536caeee6d8e47383718cc8061e",
+      "dimensions": [
+        350,
+        494
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784560072172",
+      "title": "U217　ペンギンの島",
+      "imageSHA256": "27f078492975e92f052d3c9a0b5c02dddcaab9cc2f65444af9ca53a867668b39",
+      "dimensions": [
+        190,
+        300
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784003364512",
+      "title": "創造的進化",
+      "imageSHA256": "65e9ffd2bb8f7a9d1cab9e8b5b44261540b046e206d4b0bd57897c7cac4857a1",
+      "dimensions": [
+        350,
+        495
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784003243312",
+      "title": "ブッデンブローク家の人びと　（上）",
+      "imageSHA256": "51f24f1c2adf25e78cf9f5a31641aa6e56565933b40e4e48c2e9b9e968a38978",
+      "dimensions": [
+        350,
+        499
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784003225820",
+      "title": "荒地",
+      "imageSHA256": "18c16550645d36e60a12928a9b8912d8f6414eff58ceeaad233799d6df956444",
+      "dimensions": [
+        350,
+        494
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784003232347",
+      "title": "響きと怒り　（上）",
+      "imageSHA256": "a4989c049bedfc55511bb3bcee85aa5b92e78b4715cd36066ef9a547ee3ae55e",
+      "dimensions": [
+        350,
+        501
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784003364932",
+      "title": "ラッセル　幸福論",
+      "imageSHA256": "350f2f47ceb6e9d7ee791793eeaa2c598070541317592e98541c36e9303ddcb4",
+      "dimensions": [
+        350,
+        492
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784003275719",
+      "title": "バラバ",
+      "imageSHA256": "634299d966a59a21ef3162f28ae4ac731a1ba2330b07eaf80f426c71cb56226e",
+      "dimensions": [
+        350,
+        499
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784409130315",
+      "title": "嘔吐　新訳 （単行本）",
+      "imageSHA256": "d4671df47a3da712244ab6ca012da6c611102f7f34c347ed5360a89ed935fbdd",
+      "dimensions": [
+        200,
+        284
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784003263310",
+      "title": "静かなドン　1",
+      "imageSHA256": "6140a70a643b014b232e02f7c1de0586c37b0835372d4ddb48b1e17601eeb407",
+      "dimensions": [
+        350,
+        499
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784560071830",
+      "title": "U183　ゴドーを待ちながら",
+      "imageSHA256": "e504058fca5878dd13f9ae9e63c298effddf3b4d0ba53031017f2a192d175eb3",
+      "dimensions": [
+        189,
+        300
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784003279618",
+      "title": "緑の家　（上）",
+      "imageSHA256": "ed21e6bfda5d8ebf181839fbe17d012eb48e5a30cb5d2af7c1db7972ff066531",
+      "dimensions": [
+        350,
+        499
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784003204719",
+      "title": "赤い高粱　（上）（文庫）",
+      "imageSHA256": "a8a386e1789f9b48a08b1bba7f411d5563a7b4839c7fbe60d9fc9f92f9698fbd",
+      "dimensions": [
+        350,
+        493
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784560027257",
+      "title": "暗いブティック通り",
+      "imageSHA256": "0bda7cb53927985402dbcf6c5b16322487923c342157ea2a81226b84d2ec05a9",
+      "dimensions": [
+        200,
+        288
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784006032951",
+      "title": "戦争は女の顔をしていない",
+      "imageSHA256": "6a05ca9a0c12a3ddf95cf7e8c075f3acda7b03368903d16dc9ecfa947601c22d",
+      "dimensions": [
+        350,
+        489
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784560090329",
+      "title": "逃亡派",
+      "imageSHA256": "edb6493065b8f28bcd6e518b4be6235b5a91ea249d8bb6b6c4cefb5bfb515cba",
+      "dimensions": [
+        200,
+        290
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784560094624",
+      "title": "楽園 （単行本）",
+      "imageSHA256": "1ace711d01c695831d176c538a5091f49564b6103a821e8b77763075ea18005b",
+      "dimensions": [
+        200,
+        289
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784004311126",
+      "title": "ルポ 貧困大国アメリカ",
+      "imageSHA256": "759b3b80be7c0db6bb5ed53f1aef4f334a67b3509d0b0315bbd9b8f196a68b97",
+      "dimensions": [
+        319,
+        525
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784334039899",
+      "title": "バッタを倒しにアフリカへ",
+      "imageSHA256": "1fe8d53322e108c9559642c17ab7b9dbc42ff91b0b8f30ed8cb9bb1b176edb8d",
+      "dimensions": [
+        180,
+        285
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784004317852",
+      "title": "独ソ戦　絶滅戦争の惨禍",
+      "imageSHA256": "4f75ac24321ace3b9749429971e79349727f4cfdb576af322ed683fdb7faeef0",
+      "dimensions": [
+        325,
+        525
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784000014083",
+      "title": "月の満ち欠け（単行本）",
+      "imageSHA256": "0a96d030c25d6428b9753c714aa7b6f26ebc0174d0f88f6aa51e947fc3db877e",
+      "dimensions": [
+        350,
+        497
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784334101398",
+      "title": "ツミデミック",
+      "imageSHA256": "7285b01144652c5a1ff9c552dc22790b5e1b56cc55584b705eadbc021f7fbc7f",
+      "dimensions": [
+        180,
+        255
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784334912567",
+      "title": "平場の月",
+      "imageSHA256": "8c8e10d324c0385bf865934593593decb7dddb0aef5c4415ce7ee0c40b550cc4",
+      "dimensions": [
+        180,
+        261
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784326152896",
+      "title": "女性状無意識＜テクノガイネーシス＞",
+      "imageSHA256": "318c0bcc3b97023101aa2da5965d6b38e47bf4c006bebf586c7290b34d551c59",
+      "dimensions": [
+        200,
+        297
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784326800445",
+      "title": "日本SF論争史",
+      "imageSHA256": "051b204a2405feacebf038b5ce11f1e572400e75aa752605809874da420ff1bd",
+      "dimensions": [
+        200,
+        287
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784198938895",
+      "title": "突変",
+      "imageSHA256": "84f40f53414e9be47b2317f377e535b2918dd3935433e4831e59694cf8cc4a99",
+      "dimensions": [
+        200,
+        282
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784000256025",
+      "title": "ルミナリーズ",
+      "imageSHA256": "8dfe48aead0525b411112004b205117be64bd7ecd7fa9881364d35b19e02224b",
+      "dimensions": [
+        350,
+        495
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784560096291",
+      "title": "奥のほそ道 （単行本）",
+      "imageSHA256": "0b6287b1a092ffb34d77cfb6fa2e1ed7e1ce94ab09b818f09e785b975ae71a50",
+      "dimensions": [
+        200,
+        286
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784560093665",
+      "title": "少女、女、ほか",
+      "imageSHA256": "d2ef77409e4b98426c28f93ad15bb4f1e0233f1d75f8acc049faac9d83e1eb16",
+      "dimensions": [
+        200,
+        295
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784794216632",
+      "title": "３ 自由の国で",
+      "imageSHA256": "6d67fbea947087179dd649ea8c02188c1abecc37527f0258ba5aa8820fd7d033",
+      "dimensions": [
+        133,
+        190
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784904855409",
+      "title": "少年が来る",
+      "imageSHA256": "a4787f05976ee6bbb3924b979c00d85b646fd867fc1c0d915ad7ce5636f0c1ee",
+      "dimensions": [
+        460,
+        642
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784915841514",
+      "title": "終わりと始まり",
+      "imageSHA256": "99d3020b3602113f10ab71a57cb431658e867f7c8370f34359ddd03fe0cc7dab",
+      "dimensions": [
+        667,
+        1002
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784894344099",
+      "title": "わたしの名は紅",
+      "imageSHA256": "f997c16479ca3676a0403c05f58f1801adf5b44ebb97fca6cc9af94ea2601a7e",
+      "dimensions": [
+        156,
+        240
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784834022735",
+      "title": "ニルスのふしぎな旅（上）",
+      "imageSHA256": "b22bbe99ac27eedfd6282b6a8b4bcb6be179db8f5897db18ce2d89449afd3bb4",
+      "dimensions": [
+        600,
+        790
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784091875716",
+      "title": "岳　１",
+      "imageSHA256": "231c8b0d83c2dc9e5d8620ccab16c8e9bf28bf40c58513d4fd4e4594976cf18b",
+      "dimensions": [
+        140,
+        199
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784091867698",
+      "title": "響～小説家になる方法～　１",
+      "imageSHA256": "6f1f72316ef29ee328388654b4519d9bf098d03d801cefc0104306cfce3ae0c4",
+      "dimensions": [
+        140,
+        197
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784091670410",
+      "title": "バルバラ異界　1",
+      "imageSHA256": "9e05d535bdce371d7b80e7ac3ed77edeee58ea885e6644f85de2ee7479dcf67d",
+      "dimensions": [
+        140,
+        196
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784091884947",
+      "title": "ＷＯＭＢＳ　１",
+      "imageSHA256": "c66885e0dc8928a8cbfd6379ef0a4ad28123135eaee22e12810fe3269a4dbeb9",
+      "dimensions": [
+        140,
+        200
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784087211351",
+      "title": "人新世の「資本論」 - 集英社新書",
+      "imageSHA256": "4d6958ef320ac57232e797995af5dddcb6f566d39bb62bf6b98b882633e39fdd",
+      "dimensions": [
+        309,
+        500
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    },
+    {
+      "isbn13": "9784087213126",
+      "title": "なぜ働いていると本が読めなくなるのか - 集英社新書",
+      "imageSHA256": "88c06e463440da737af4638b464781d37aef152f66a0d57641020c66af3be872",
+      "dimensions": [
+        310,
+        500
+      ],
+      "review": "Codex visually confirmed publisher cover title and volume; no placeholder/logo/related book. Synopsis reviewed after deterministic biography/contents/recommendation boundaries."
+    }
+  ]
+}

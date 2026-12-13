@@ -1,0 +1,111 @@
+{
+  "shelfID": "jp.hugo-best-novel.2000-2026",
+  "policy": "Retry only 189 unresolved rows; preserve editions, all other metadata, and previous successful updates.",
+  "books": [
+    {
+      "id": "hugo-best-novel-2001-1",
+      "isbn13": "9784915512469",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "previousResearch": {
+        "id": "hugo-best-novel-2001-1",
+        "isbn13": "9784915512469",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784915512469",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2003-1",
+      "isbn13": "9784150115005",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "previousResearch": {
+        "id": "hugo-best-novel-2003-1",
+        "isbn13": "9784150115005",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784150115005",
+        "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784150115005",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      },
+      "retryResearchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784150115005",
+      "retryResearchResult": {
+        "error": "dict() got multiple values for keyword argument 'status'"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2005-1",
+      "isbn13": "9784863320932",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "previousResearch": {
+        "id": "hugo-best-novel-2005-1",
+        "isbn13": "9784863320932",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784863320932",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2008-1",
+      "isbn13": "9784102036112",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/203611/",
+      "previousResearch": {
+        "id": "hugo-best-novel-2008-1",
+        "isbn13": "9784102036112",
+        "sourceURL": null,
+        "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/203611/",
+        "attemptedURL": "https://www.shinchosha.co.jp/book/203611/"
+      },
+      "retryResearchURL": "https://www.shinchosha.co.jp/book/203611/",
+      "retryResearchResult": {
+        "error": "HTTP 404: https://www.shinchosha.co.jp/book/203611/"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2011-1",
+      "isbn13": "9784153350052",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "previousResearch": {
+        "id": "hugo-best-novel-2011-1",
+        "isbn13": "9784153350052",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784153350052",
+        "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784153350052",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      },
+      "retryResearchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784153350052",
+      "retryResearchResult": {
+        "error": "dict() got multiple values for keyword argument 'status'"
+      }
+    },
+    {
+      "id": "hugo-best-novel-2013-1",
+      "isbn13": "9784153350137",
+      "sourceURL": null,
+      "note": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "previousResearch": {
+        "id": "hugo-best-novel-2013-1",
+        "isbn13": "9784153350137",
+        "sourceURL": null,
+        "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+        "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784153350137",
+        "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+        "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784153350137",
+        "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+      },
+      "retryResearchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784153350137",
+      "retryResearchResult": {
+        "error": "dict() got multiple values for keyword argument 'status'"
+      }
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "shelfID": "jp.akutagawa.2000-2026",
+  "books": [
+    {
+      "id": "akutagawa-2003-3",
+      "title": "蛇にピアス",
+      "isbn13": "9784087746839",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-774683-9&mode=1",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2005-1",
+      "title": "土の中の子供",
+      "isbn13": "9784104588046",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/458804/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2006-2",
+      "title": "ひとり日和",
+      "isbn13": "9784309018089",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 候補ページ検証結果: Publisher has no cover artwork",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2009-1",
+      "title": "終の住処",
+      "isbn13": "9784103177111",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/317711/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2010-1",
+      "title": "乙女の密告",
+      "isbn13": "9784103276616",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/327661/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2011-1",
+      "title": "共喰い",
+      "isbn13": "9784087714470",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2013-1",
+      "title": "爪と目",
+      "isbn13": "9784103345114",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/334511/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2019-1",
+      "title": "むらさきのスカートの女",
+      "isbn13": "9784022516121",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2019-2",
+      "title": "背高泡立草",
+      "isbn13": "9784087717105",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771710-5",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "akutagawa-2024-4",
+      "title": "ゲーテはすべてを言った",
+      "isbn13": "9784022520395",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: dict() got multiple values for keyword argument 'status'",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    }
+  ],
+  "counts": {
+    "updated": 0,
+    "source-only": 0,
+    "unresolved": 10,
+    "failed": 0
+  },
+  "inputSHA256": "7484a65f9529ca18e5ae42a67d36f5192923e9e35dcce7c1b3f088e880a714fd",
+  "manifestSHA256": "9eb2eafead77d5fa6035ec4d31d7e6559a2ab52eba82b38e9ab485a08bed5b47",
+  "extractorSHA256": "ba415c8caba44e42b50b2f1b611ec59389d298a86d70c1267805f3ad3951ffeb",
+  "synopsisRulesSHA256": "4eecf2afc89f4fbc6121c820bc631300ffbe777caf46017f4297c0d551f7f4e2",
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "fullBaselineSHA256": "fc76a3af0168d6447834ec39373206862f5ee5826a5361c3c05497047761da53",
+  "baselineCommit": "eae84e371ed97738d5006bff3a4f4952343bff23"
+}

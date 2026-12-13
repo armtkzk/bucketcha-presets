@@ -1,0 +1,68 @@
+{
+  "shelfID": "jp.edogawa-ranpo.2000-2026",
+  "books": [
+    {
+      "id": "edogawa-ranpo-2002-1",
+      "title": "滅びのモノクローム",
+      "isbn13": "9784062114585",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062114585",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "edogawa-ranpo-2006-2",
+      "title": "三年坂 火の夢",
+      "isbn13": "9784062135610",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062135610",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "edogawa-ranpo-2008-2",
+      "title": "訣別の森",
+      "isbn13": "9784062149075",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062149075",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "edogawa-ranpo-2011-1",
+      "title": "よろずのことに気をつけよ",
+      "isbn13": "9784062171434",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062171434",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "edogawa-ranpo-2013-1",
+      "title": "襲名犯",
+      "isbn13": "9784062185097",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062185097",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    }
+  ],
+  "counts": {
+    "updated": 0,
+    "source-only": 0,
+    "unresolved": 5,
+    "failed": 0
+  },
+  "inputSHA256": "32b998d4d2548449fcac12d5e7a7a9735f99c4fd7baa02e78895289462f7f1de",
+  "manifestSHA256": "3b74a3a013805286c9f6620c06a35518116fb789b7de995d92cd5ef65628c2e4",
+  "extractorSHA256": "ba415c8caba44e42b50b2f1b611ec59389d298a86d70c1267805f3ad3951ffeb",
+  "synopsisRulesSHA256": "4eecf2afc89f4fbc6121c820bc631300ffbe777caf46017f4297c0d551f7f4e2",
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "fullBaselineSHA256": "a1f7481c64550e05009f6b62b46d2db7dcf74963eb95c8543b717989e2c98bc1",
+  "baselineCommit": "eae84e371ed97738d5006bff3a4f4952343bff23"
+}

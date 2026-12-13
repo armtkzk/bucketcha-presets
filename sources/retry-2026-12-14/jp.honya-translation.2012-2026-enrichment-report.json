@@ -1,0 +1,68 @@
+{
+  "shelfID": "jp.honya-translation.2012-2026",
+  "books": [
+    {
+      "id": "honya-translation-2013-1",
+      "title": "タイガーズ・ワイフ",
+      "isbn13": "9784105900960",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 404: https://www.shinchosha.co.jp/book/590096/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "honya-translation-2018-1",
+      "title": "カラヴァル",
+      "isbn13": "9784908059773",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "honya-translation-2020-1",
+      "title": "アーモンド",
+      "isbn13": "9784396635688",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "honya-translation-2022-1",
+      "title": "三十の反撃",
+      "isbn13": "9784396636128",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "honya-translation-2024-1",
+      "title": "ようこそ、ヒュナム洞書店へ",
+      "isbn13": "9784087735246",
+      "sourceURL": null,
+      "resolutionNote": "再調査でも既存ISBNと一致する公式商品ページ・主書影・内容紹介の一式を確認できず。既存3項目と版を保持。 再取得結果: HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?jdcn=08773524948903000000",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    }
+  ],
+  "counts": {
+    "updated": 0,
+    "source-only": 0,
+    "unresolved": 5,
+    "failed": 0
+  },
+  "inputSHA256": "fc366c0fccf57b7d7be5ef2d80bfa799bb3b922628a72debcbc000017f60df79",
+  "manifestSHA256": "21f4bbf67b3821f508ac5d3ad7b663e0752b49b9227cd8b4f872e9e4a821260f",
+  "extractorSHA256": "ba415c8caba44e42b50b2f1b611ec59389d298a86d70c1267805f3ad3951ffeb",
+  "synopsisRulesSHA256": "4eecf2afc89f4fbc6121c820bc631300ffbe777caf46017f4297c0d551f7f4e2",
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "fullBaselineSHA256": "d210419709ef7e4b8d9fd91084a1bf9b348556b3737e93e61a3e988eada71f0e",
+  "baselineCommit": "eae84e371ed97738d5006bff3a4f4952343bff23"
+}

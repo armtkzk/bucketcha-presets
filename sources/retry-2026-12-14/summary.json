@@ -1,0 +1,126 @@
+{
+  "baselineCommit": "eae84e371ed97738d5006bff3a4f4952343bff23",
+  "targetBooks": 189,
+  "updated": 43,
+  "sourceURLChanges": 43,
+  "remaining": 146,
+  "shelves": [
+    {
+      "shelfID": "jp.pulitzer-fiction.2000-2026",
+      "path": "presets/ピューリッツァー賞 フィクション部門 日本語版（2000-2026）.json",
+      "targetBooks": 11,
+      "updated": 2,
+      "changed": 2,
+      "sourceURLChanges": 2,
+      "remaining": 9
+    },
+    {
+      "shelfID": "jp.honya-translation.2012-2026",
+      "path": "presets/本屋大賞 翻訳小説部門（2012-2026）.json",
+      "targetBooks": 5,
+      "updated": 0,
+      "changed": 0,
+      "sourceURLChanges": 0,
+      "remaining": 5
+    },
+    {
+      "shelfID": "jp.nobel-literature.representative-works",
+      "path": "presets/ノーベル文学賞 受賞者の代表作 日本語版.json",
+      "targetBooks": 57,
+      "updated": 23,
+      "changed": 23,
+      "sourceURLChanges": 23,
+      "remaining": 34
+    },
+    {
+      "shelfID": "jp.shinsho-taisho.2008-2026",
+      "path": "presets/新書大賞（2008-2026）.json",
+      "targetBooks": 5,
+      "updated": 5,
+      "changed": 5,
+      "sourceURLChanges": 5,
+      "remaining": 0
+    },
+    {
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "path": "presets/江戸川乱歩賞（2000-2026）.json",
+      "targetBooks": 5,
+      "updated": 0,
+      "changed": 0,
+      "sourceURLChanges": 0,
+      "remaining": 5
+    },
+    {
+      "shelfID": "jp.manga-taisho.2008-2026",
+      "path": "presets/マンガ大賞（2008-2026）.json",
+      "targetBooks": 6,
+      "updated": 2,
+      "changed": 2,
+      "sourceURLChanges": 2,
+      "remaining": 4
+    },
+    {
+      "shelfID": "jp.naoki.2000-2026",
+      "path": "presets/直木賞（2000-2026）.json",
+      "targetBooks": 15,
+      "updated": 2,
+      "changed": 2,
+      "sourceURLChanges": 2,
+      "remaining": 13
+    },
+    {
+      "shelfID": "jp.akutagawa.2000-2026",
+      "path": "presets/芥川賞（2000-2026）.json",
+      "targetBooks": 10,
+      "updated": 0,
+      "changed": 0,
+      "sourceURLChanges": 0,
+      "remaining": 10
+    },
+    {
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "path": "presets/山本周五郎賞（1988-2026）.json",
+      "targetBooks": 27,
+      "updated": 1,
+      "changed": 1,
+      "sourceURLChanges": 1,
+      "remaining": 26
+    },
+    {
+      "shelfID": "jp.japan-sf.1980-2026",
+      "path": "presets/日本SF大賞（1980-2026）.json",
+      "targetBooks": 32,
+      "updated": 5,
+      "changed": 5,
+      "sourceURLChanges": 5,
+      "remaining": 27
+    },
+    {
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "path": "presets/ヒューゴー賞 長編部門 日本語版（2000-2026）.json",
+      "targetBooks": 6,
+      "updated": 0,
+      "changed": 0,
+      "sourceURLChanges": 0,
+      "remaining": 6
+    },
+    {
+      "shelfID": "jp.booker.2000-2026",
+      "path": "presets/ブッカー賞 日本語版（2000-2026）.json",
+      "targetBooks": 10,
+      "updated": 3,
+      "changed": 3,
+      "sourceURLChanges": 3,
+      "remaining": 7
+    }
+  ],
+  "validation": {
+    "unitTests": 21,
+    "offlineByteIdentical": true,
+    "metadataPreserved": true,
+    "excludedEdgar": true,
+    "coverEditionsReviewed": 43,
+    "appDecodedBooks": 478,
+    "appDecodedShelves": 12
+  }
+}

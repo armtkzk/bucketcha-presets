@@ -1,0 +1,660 @@
+{
+  "recheck.json": {
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152083791": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152085542": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.shinkyo-pb.com/books/%E3%82%AE%E3%83%AC%E3%82%A2%E3%83%89/": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152089267": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152091628": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152093233": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.shinchosha.co.jp/book/590129/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/590129/"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152097026": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.shinchosha.co.jp/book/590096/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/590096/"
+    },
+    "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08773524948903000000": {
+      "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?jdcn=08773524948903000000"
+    },
+    "https://www.shinchosha.co.jp/book/228401/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/228401/"
+    },
+    "https://www.shichosha.co.jp/newrelease/item_1168.html": {
+      "error": "Command '['curl', '--silent', '--show-error', '--location', '--proto', '=https', '--proto-redir', '=https', '--max-time', '30', '--output', '/var/folders/ft/r3gmg79s56v7_bmq2tqjt2j40000gn/T/tmp4qsf08pi/body', '--write-out', '%{json}', 'https://www.shichosha.co.jp/newrelease/item_1168.html']' returned non-zero exit status 60."
+    },
+    "https://www.h-up.com/products/isbn978-4-588-12016-9": {
+      "error": "HTTP 429: https://www.h-up.com/products/isbn978-4-588-12016-9"
+    },
+    "https://www.kodansha.co.jp/search?keywords=9784062044349": {
+      "error": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062044349"
+    },
+    "https://www.h-up.com/products/isbn978-4-588-00114-7": {
+      "error": "HTTP 429: https://www.h-up.com/products/isbn978-4-588-00114-7"
+    },
+    "https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-760349-0": {
+      "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-760349-0"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152083159": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.shichosha.co.jp/newrelease/item_582.html": {
+      "error": "Command '['curl', '--silent', '--show-error', '--location', '--proto', '=https', '--proto-redir', '=https', '--max-time', '30', '--output', '/var/folders/ft/r3gmg79s56v7_bmq2tqjt2j40000gn/T/tmpb_qxb0c6/body', '--write-out', '%{json}', 'https://www.shichosha.co.jp/newrelease/item_582.html']' returned non-zero exit status 60."
+    },
+    "https://www.kodansha.co.jp/search?keywords=9784062114585": {
+      "error": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062114585"
+    },
+    "https://www.kodansha.co.jp/search?keywords=9784062135610": {
+      "error": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062135610"
+    },
+    "https://www.kodansha.co.jp/search?keywords=9784062149075": {
+      "error": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062149075"
+    },
+    "https://www.kodansha.co.jp/search?keywords=9784062171434": {
+      "error": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062171434"
+    },
+    "https://www.kodansha.co.jp/search?keywords=9784062185097": {
+      "error": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062185097"
+    },
+    "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-782457-5&mode=1": {
+      "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-782457-5&mode=1"
+    },
+    "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-890082-7&mode=1": {
+      "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-890082-7&mode=1"
+    },
+    "https://www.akitashoten.co.jp/comics/4253227546": {
+      "error": "HTTP 404: https://www.akitashoten.co.jp/comics/4253227546"
+    },
+    "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880843-7": {
+      "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-880843-7"
+    },
+    "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771492-0&mode=1": {
+      "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771492-0&mode=1"
+    },
+    "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771653-5&mode=1": {
+      "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771653-5&mode=1"
+    },
+    "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771727-3": {
+      "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771727-3"
+    },
+    "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08771731014732000000": {
+      "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?jdcn=08771731014732000000"
+    },
+    "https://www.shueisha.co.jp/books/items/contents_amp.html?isbn=978-4-08-771801-0": {
+      "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents_amp.html?isbn=978-4-08-771801-0"
+    },
+    "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-774683-9&mode=1": {
+      "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-774683-9&mode=1"
+    },
+    "https://www.shinchosha.co.jp/book/458804/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/458804/"
+    },
+    "https://www.shinchosha.co.jp/book/317711/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/317711/"
+    },
+    "https://www.shinchosha.co.jp/book/327661/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/327661/"
+    },
+    "https://www.shinchosha.co.jp/book/334511/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/334511/"
+    },
+    "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771710-5": {
+      "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771710-5"
+    },
+    "https://publications.asahi.com/product/25150.html": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.shinchosha.co.jp/book/360602/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/360602/"
+    },
+    "https://www.chuko.co.jp/product/001775/": {
+      "error": "HTTP 404: https://www.chuko.co.jp/product/001775/"
+    },
+    "https://www.shinchosha.co.jp/book/602714/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/602714/"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152034649": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.shinchosha.co.jp/book/331407/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/331407/"
+    },
+    "https://www.shinchosha.co.jp/book/602742/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/602742/"
+    },
+    "https://www.shinchosha.co.jp/book/439301/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/439301/"
+    },
+    "https://www.chuko.co.jp/product/003308/": {
+      "error": "HTTP 404: https://www.chuko.co.jp/product/003308/"
+    },
+    "https://www.shinchosha.co.jp/book/475001/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/475001/"
+    },
+    "https://www.chuko.co.jp/product/003705/": {
+      "error": "HTTP 404: https://www.chuko.co.jp/product/003705/"
+    },
+    "https://www.shinchosha.co.jp/book/397107/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/397107/"
+    },
+    "https://www.shinchosha.co.jp/book/325921/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/325921/"
+    },
+    "https://www.shinchosha.co.jp/book/331751/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/331751/"
+    },
+    "https://www.shinchosha.co.jp/book/301474/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/301474/"
+    },
+    "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771637-5": {
+      "error": "HTTP 503: https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771637-5"
+    },
+    "https://www.shinchosha.co.jp/book/419004/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/419004/"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152096791": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.shinchosha.co.jp/book/302312/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/302312/"
+    },
+    "https://www.futabasha.co.jp/book/97845759303200000000?type=1": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.chuko.co.jp/product/500046/": {
+      "error": "HTTP 404: https://www.chuko.co.jp/product/500046/"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152034076": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152035387": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.chuko.co.jp/product/002380/": {
+      "error": "HTTP 404: https://www.chuko.co.jp/product/002380/"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152084125": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784150307219": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.shinchosha.co.jp/book/459802/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/459802/"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152089922": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152095534": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784150115005": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.shinchosha.co.jp/book/203611/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/203611/"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784153350052": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784153350137": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152085238": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.shinchosha.co.jp/book/590061/": {
+      "error": "HTTP 404: https://www.shinchosha.co.jp/book/590061/"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152089052": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    },
+    "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152098672": {
+      "error": "dict() got multiple values for keyword argument 'status'"
+    }
+  },
+  "hayakawa-candidates.json": {
+    "9784152083791": {
+      "book": {
+        "id": "pulitzer-fiction-2001-1",
+        "title": "カヴァリエ&クレイの驚くべき冒険",
+        "subtitle": null,
+        "author": "マイケル・シェイボン",
+        "publisher": "早川書房",
+        "isbn13": "9784152083791",
+        "isbn10": "4152083794",
+        "publishedDate": "2001-11",
+        "pageCount": 344,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://www.books.or.jp/book-details/9784152083791"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0005208379/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0005208379/"
+    },
+    "9784152085542": {
+      "book": {
+        "id": "pulitzer-fiction-2003-1",
+        "title": "ミドルセックス",
+        "subtitle": null,
+        "author": "ジェフリー・ユージェニデス",
+        "publisher": "早川書房",
+        "isbn13": "9784152085542",
+        "isbn10": "4152085541",
+        "publishedDate": "2004-05",
+        "pageCount": 733,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://www.neowing.co.jp/product/NEOBK-269732"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0005208554/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0005208554/"
+    },
+    "9784152089267": {
+      "book": {
+        "id": "pulitzer-fiction-2007-1",
+        "title": "ザ・ロード",
+        "subtitle": null,
+        "author": "コーマック・マッカーシー",
+        "publisher": "早川書房",
+        "isbn13": "9784152089267",
+        "isbn10": "4152089261",
+        "publishedDate": "2008-06",
+        "pageCount": 270,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://ci.nii.ac.jp/ncid/BA86240351"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0005208926/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0005208926/"
+    },
+    "9784152091628": {
+      "book": {
+        "id": "pulitzer-fiction-2009-1",
+        "title": "オリーヴ・キタリッジの生活",
+        "subtitle": null,
+        "author": "エリザベス・ストラウト",
+        "publisher": "早川書房",
+        "isbn13": "9784152091628",
+        "isbn10": "4152091622",
+        "publishedDate": "2010-10",
+        "pageCount": 405,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000011015770"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0005209162/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0005209162/"
+    },
+    "9784152093233": {
+      "book": {
+        "id": "pulitzer-fiction-2011-1",
+        "title": "ならずものがやってくる",
+        "subtitle": null,
+        "author": "ジェニファー・イーガン",
+        "publisher": "早川書房",
+        "isbn13": "9784152093233",
+        "isbn10": "4152093234",
+        "publishedDate": "2012-09",
+        "pageCount": 440,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://opsv-fit.lib.fit.ac.jp/en/recordID/catalog.bib/BB10475785"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0005209323/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0005209323/"
+    },
+    "9784152097026": {
+      "book": {
+        "id": "pulitzer-fiction-2016-1",
+        "title": "シンパサイザー",
+        "subtitle": null,
+        "author": "ヴィエト・タン・ウェン",
+        "publisher": "早川書房",
+        "isbn13": "9784152097026",
+        "isbn10": "4152097027",
+        "publishedDate": "2017-08",
+        "pageCount": 494,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://www.lib.pref.ibaraki.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1003000277012"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0005209702/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0005209702/"
+    },
+    "9784152083159": {
+      "book": {
+        "id": "nobel-literature-2003-1",
+        "title": "恥辱",
+        "subtitle": null,
+        "author": "J・M・クッツェー",
+        "publisher": "早川書房",
+        "isbn13": "9784152083159",
+        "isbn10": "4152083158",
+        "publishedDate": "2000-11",
+        "pageCount": 290,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002944080"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0005208315/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0005208315/"
+    },
+    "9784152034649": {
+      "book": {
+        "id": "yamamoto-shugoro-1991-1",
+        "title": "ダック・コール",
+        "subtitle": null,
+        "author": "稲見一良",
+        "publisher": "早川書房",
+        "isbn13": "9784152034649",
+        "isbn10": "4152034645",
+        "publishedDate": "1991-02",
+        "pageCount": 286,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://www.lib.city.ebetsu.hokkaido.jp/licsxp-webopac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1009110008580"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0005203464/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0005203464/"
+    },
+    "9784152096791": {
+      "book": {
+        "id": "japan-sf-2017-1",
+        "title": "ゲームの王国 上",
+        "subtitle": null,
+        "author": "小川哲",
+        "publisher": "早川書房",
+        "isbn13": "9784152096791",
+        "isbn10": "4152096799",
+        "publishedDate": "2017-08",
+        "pageCount": 391,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://www.lib.chigasaki.kanagawa.jp/TOSHOW/asp/WwShousaiKen.aspx?FCode=1874044"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0005209679/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0005209679/"
+    },
+    "9784152034076": {
+      "book": {
+        "id": "japan-sf-1989-1",
+        "title": "上弦の月を喰べる獅子",
+        "subtitle": null,
+        "author": "夢枕獏",
+        "publisher": "早川書房",
+        "isbn13": "9784152034076",
+        "isbn10": "4152034076",
+        "publishedDate": "1989-08",
+        "pageCount": 572,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://www.kinokuniya.co.jp/f/dsg-01-9784152034076"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0005203407/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0005203407/"
+    },
+    "9784152035387": {
+      "book": {
+        "id": "japan-sf-1993-1",
+        "title": "ヴィーナス・シティ",
+        "subtitle": null,
+        "author": "柾悟郎",
+        "publisher": "早川書房",
+        "isbn13": "9784152035387",
+        "isbn10": "4152035382",
+        "publishedDate": "1992-11",
+        "pageCount": 313,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000073-I10201621"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0005203538/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0005203538/"
+    },
+    "9784152084125": {
+      "book": {
+        "id": "japan-sf-2002-2",
+        "title": "傀儡后",
+        "subtitle": null,
+        "author": "牧野修",
+        "publisher": "早川書房",
+        "isbn13": "9784152084125",
+        "isbn10": "415208412X",
+        "publishedDate": "2002-04",
+        "pageCount": 336,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://www.books.or.jp/book-details/9784152084125"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0005208412/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0005208412/"
+    },
+    "9784150307219": {
+      "book": {
+        "id": "japan-sf-2003-1",
+        "title": "マルドゥック・スクランブル",
+        "subtitle": "The First Compression-圧縮",
+        "author": "冲方丁",
+        "publisher": "早川書房",
+        "isbn13": "9784150307219",
+        "isbn10": "4150307210",
+        "publishedDate": "2003-05",
+        "pageCount": 316,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://www.hanmoto.com/bd/isbn/9784150307219"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0000030721/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0000030721/"
+    },
+    "9784152089922": {
+      "book": {
+        "id": "japan-sf-2009-1",
+        "title": "ハーモニー",
+        "subtitle": null,
+        "author": "伊藤計劃",
+        "publisher": "早川書房",
+        "isbn13": "9784152089922",
+        "isbn10": "415208992X",
+        "publishedDate": "2008-12",
+        "pageCount": 354,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://www.hanmoto.com/bd/isbn/9784152089922"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0005208992/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0005208992/"
+    },
+    "9784152095534": {
+      "book": {
+        "id": "japan-sf-2015-1",
+        "title": "コロンビア・ゼロ",
+        "subtitle": "新・航空宇宙軍史",
+        "author": "谷甲州",
+        "publisher": "早川書房",
+        "isbn13": "9784152095534",
+        "isbn10": "4152095539",
+        "publishedDate": "2015-07",
+        "pageCount": 269,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://www.lib.city.minato.tokyo.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1000001429119"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0005209553/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0005209553/"
+    },
+    "9784150115005": {
+      "book": {
+        "id": "hugo-best-novel-2003-1",
+        "title": "ホミニッド",
+        "subtitle": "原人",
+        "author": "ロバート・J・ソウヤー",
+        "publisher": "早川書房",
+        "isbn13": "9784150115005",
+        "isbn10": "4150115001",
+        "publishedDate": "2005-02",
+        "pageCount": 519,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://www.lib-sakai.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000500035937"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0000011500/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0000011500/"
+    },
+    "9784153350052": {
+      "book": {
+        "id": "hugo-best-novel-2011-1",
+        "title": "ブラックアウト",
+        "subtitle": null,
+        "author": "コニー・ウィリス",
+        "publisher": "早川書房",
+        "isbn13": "9784153350052",
+        "isbn10": "4153350052",
+        "publishedDate": "2012-08",
+        "pageCount": 766,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://www.lib.pref.yamanashi.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1009951072245"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0000335005/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0000335005/"
+    },
+    "9784153350137": {
+      "book": {
+        "id": "hugo-best-novel-2013-1",
+        "title": "レッドスーツ",
+        "subtitle": null,
+        "author": "ジョン・スコルジー",
+        "publisher": "早川書房",
+        "isbn13": "9784153350137",
+        "isbn10": "4153350133",
+        "publishedDate": "2014-02-07",
+        "pageCount": 344,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://www.hanmoto.com/bd/isbn/9784153350137"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0000335013/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0000335013/"
+    },
+    "9784152083876": {
+      "book": {
+        "id": "booker-2000-1",
+        "title": "昏き目の暗殺者",
+        "subtitle": null,
+        "author": "マーガレット・アトウッド",
+        "publisher": "早川書房",
+        "isbn13": "9784152083876",
+        "isbn10": "4152083875",
+        "publishedDate": "2002-11-28",
+        "pageCount": 680,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000112331/"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0005208387/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0005208387/"
+    },
+    "9784152085238": {
+      "book": {
+        "id": "booker-2001-1",
+        "title": "ケリー・ギャングの真実の歴史",
+        "subtitle": null,
+        "author": "ピーター・ケアリー",
+        "publisher": "早川書房",
+        "isbn13": "9784152085238",
+        "isbn10": "4152085231",
+        "publishedDate": "2003-10",
+        "pageCount": 526,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000004265934"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0005208523/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0005208523/"
+    },
+    "9784152089052": {
+      "book": {
+        "id": "booker-2006-1",
+        "title": "喪失の響き",
+        "subtitle": null,
+        "author": "キラン・デサイ",
+        "publisher": "早川書房",
+        "isbn13": "9784152089052",
+        "isbn10": "4152089059",
+        "publishedDate": "2008-03-25",
+        "pageCount": 504,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://www.books.or.jp/book-details/9784152089052"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0005208905/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0005208905/"
+    },
+    "9784152098672": {
+      "book": {
+        "id": "booker-2015-1",
+        "title": "七つの殺人に関する簡潔な記録",
+        "subtitle": null,
+        "author": "マーロン・ジェイムズ",
+        "publisher": "早川書房",
+        "isbn13": "9784152098672",
+        "isbn10": "4152098678",
+        "publishedDate": "2019-06-20",
+        "pageCount": 720,
+        "bookDescription": null,
+        "coverImageURL": null,
+        "sourceURL": "https://www.hanmoto.com/bd/isbn/9784152098672"
+      },
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0005209867/",
+      "error": "HTTP 404: https://www.hayakawa-online.co.jp/shop/g/g0005209867/"
+    }
+  },
+  "shueisha-research.json": {
+    "https://www.bungei.shueisha.co.jp/shinkan/urasabishigawa/": {
+      "title": "心淋し川 | 集英社 文芸ステーション",
+      "isbns": [
+        "<div class=\"bookDetail__metaArea\">\n<!--                           <p class=\"text--bold\">\n2020年09月04日発売\n</p>\n-->\n<!-- <p>\n【第164回直木賞受賞！】<br />\n江戸の片隅、小さなどぶ川沿いに建ち並ぶ長屋。<br />\n住人たちは人生という川のどん詰まりでもがいていた。<br />\n懸命に生を紡ぐ人々の切なる願いが胸に沁みる感動連作！\n</p> -->\n<!--                           <p class=\"text--bold\">\nISBN：978-4-08-771727-3\n</p>\n-->\n<p class=\"text--bold\">\n定価：1,760円（10％税込）\n</p>\n</div>"
+      ],
+      "links": []
+    },
+    "https://www.bungei.shueisha.co.jp/shinkan/chizutokobushi/": {
+      "title": "地図と拳 | 集英社 文芸ステーション",
+      "isbns": [
+        "<div class=\"bookDetail__metaArea\">\n<!--                           <p class=\"text--bold\">\n2022年06月24日発売\n</p>\n-->\n<!-- <p>\n第13回山田風太郎賞受賞作！　日露戦争前夜から第2次大戦までの半世紀、満洲の名もない都市で繰り広げられる知略と殺戮。日本SF界の新星が放つ歴史×空想巨編。\n</p> -->\n<!--                           <p class=\"text--bold\">\nISBN：9784087718010\n</p>\n-->\n<p class=\"text--bold\">\n定価：2,420円（10％税込）\n</p>\n</div>"
+      ],
+      "links": []
+    },
+    "https://www.bungei.shueisha.co.jp/contents/hyousa/index.html": {
+      "title": "漂砂のうたう｜木内昇｜集英社 WEB文芸 RENZABURO レンザブロー",
+      "isbns": [],
+      "links": []
+    },
+    "https://shinsho.shueisha.co.jp/kikan/1212-b/": {
+      "title": "なぜ働いていると本が読めなくなるのか – 集英社新書",
+      "isbns": [
+        "<li>ISBN：978-4-08-721312-6</li>"
+      ],
+      "links": []
+    },
+    "https://www.bungei.shueisha.co.jp/shinkan/?y=early2015": {
+      "title": "2015年以前の書籍一覧 | 集英社 文芸ステーション",
+      "isbns": [],
+      "links": []
+    }
+  }
+}
