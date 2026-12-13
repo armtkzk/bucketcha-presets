@@ -44,14 +44,18 @@
                   "minLength": 1
                 },
                 "coverImageURL": {
-                  "type": "string",
+                  "type": [
+                    "string",
+                    "null"
+                  ],
                   "format": "uri",
                   "pattern": "^https://"
                 }
               },
               "required": [
                 "id",
-                "title"
+                "title",
+                "coverImageURL"
               ],
               "additionalProperties": false
             },

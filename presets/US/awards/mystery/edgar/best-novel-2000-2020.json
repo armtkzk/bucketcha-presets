@@ -6,350 +6,380 @@
     {
       "id": "edgar-best-novel-2000",
       "title": "Bones",
-      "contributors": [
-        {
-          "name": "Jan Burke",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://openlibrary.org/books/OL7722271M",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/427838-L.jpg?default=false",
       "subtitle": "An Irene Kelly Mystery",
+      "author": "Jan Burke",
+      "authorBiography": null,
       "publisher": "Simon & Schuster",
       "isbn13": "9780684855516",
+      "isbn10": "0684855518",
       "publishedDate": "1999-09-08",
-      "isbn10": "0684855518"
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/427838-L.jpg?default=false",
+      "sourceURL": "https://openlibrary.org/books/OL7722271M"
     },
     {
       "id": "edgar-best-novel-2001",
       "title": "The Bottoms",
-      "contributors": [
-        {
-          "name": "Joe R. Lansdale",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://openlibrary.org/books/OL6783024M",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/691907-L.jpg?default=false",
       "subtitle": null,
+      "author": "Joe R. Lansdale",
+      "authorBiography": null,
       "publisher": "Mysterious Press",
       "isbn13": "9780892967049",
+      "isbn10": "0892967048",
       "publishedDate": "2000",
-      "isbn10": "0892967048"
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/691907-L.jpg?default=false",
+      "sourceURL": "https://openlibrary.org/books/OL6783024M"
     },
     {
       "id": "edgar-best-novel-2002",
       "title": "Silent Joe",
-      "contributors": [
-        {
-          "name": "T. Jefferson Parker",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://openlibrary.org/books/OL6791057M",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/545766-L.jpg?default=false",
       "subtitle": null,
+      "author": "T. Jefferson Parker",
+      "authorBiography": null,
       "publisher": "Hyperion",
       "isbn13": "9780786867288",
+      "isbn10": "0786867280",
       "publishedDate": "2001",
-      "isbn10": "0786867280"
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/545766-L.jpg?default=false",
+      "sourceURL": "https://openlibrary.org/books/OL6791057M"
     },
     {
       "id": "edgar-best-novel-2003",
       "title": "Winter and Night",
-      "contributors": [
-        {
-          "name": "S.J. Rozan",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://openlibrary.org/books/OL23246350M",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/6882472-L.jpg?default=false",
       "subtitle": null,
+      "author": "S.J. Rozan",
+      "authorBiography": null,
       "publisher": "St. Martin's Minotaur",
       "isbn13": "9780312245559",
+      "isbn10": "0312245556",
       "publishedDate": "2002",
-      "isbn10": "0312245556"
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/6882472-L.jpg?default=false",
+      "sourceURL": "https://openlibrary.org/books/OL23246350M"
     },
     {
       "id": "edgar-best-novel-2004",
       "title": "Resurrection Men",
-      "contributors": [
-        {
-          "name": "Ian Rankin",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://www.hachettebookgroup.com/titles/ian-rankin/resurrection-men/9780316099219/",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/14656688-L.jpg?default=false",
       "subtitle": null,
+      "author": "Ian Rankin",
+      "authorBiography": null,
       "publisher": "Little, Brown Paperbacks",
       "isbn13": "9780316099219",
-      "publishedDate": "2010-10-13"
+      "isbn10": null,
+      "publishedDate": "2010-10-13",
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/14656688-L.jpg?default=false",
+      "sourceURL": "https://www.hachettebookgroup.com/titles/ian-rankin/resurrection-men/9780316099219/"
     },
     {
       "id": "edgar-best-novel-2005",
       "title": "California Girl",
-      "contributors": [
-        {
-          "name": "T. Jefferson Parker",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://openlibrary.org/books/OL37347494M",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/13476360-L.jpg?default=false",
       "subtitle": null,
+      "author": "T. Jefferson Parker",
+      "authorBiography": null,
       "publisher": "William Morrow & Company",
       "isbn13": "9780060749422",
-      "publishedDate": "2004"
+      "isbn10": null,
+      "publishedDate": "2004",
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/13476360-L.jpg?default=false",
+      "sourceURL": "https://openlibrary.org/books/OL37347494M"
     },
     {
       "id": "edgar-best-novel-2006",
       "title": "Citizen Vince",
-      "contributors": [
-        {
-          "name": "Jess Walter",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://openlibrary.org/books/OL37997146M",
       "subtitle": null,
+      "author": "Jess Walter",
+      "authorBiography": null,
       "publisher": "Hodder & Stoughton",
       "isbn13": "9780340819951",
-      "publishedDate": "2005"
+      "isbn10": null,
+      "publishedDate": "2005",
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": null,
+      "sourceURL": "https://openlibrary.org/books/OL37997146M"
     },
     {
       "id": "edgar-best-novel-2007",
       "title": "The Janissary Tree",
-      "contributors": [
-        {
-          "name": "Jason Goodwin",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://openlibrary.org/books/OL3411181M",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/223086-L.jpg?default=false",
       "subtitle": null,
+      "author": "Jason Goodwin",
+      "authorBiography": null,
       "publisher": "Farrar, Straus and Giroux",
       "isbn13": "9780374178604",
+      "isbn10": "0374178607",
       "publishedDate": "2006",
-      "isbn10": "0374178607"
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/223086-L.jpg?default=false",
+      "sourceURL": "https://openlibrary.org/books/OL3411181M"
     },
     {
       "id": "edgar-best-novel-2008",
       "title": "Down River",
-      "contributors": [
-        {
-          "name": "John Hart",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://openlibrary.org/books/OL9676801M",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/8291141-L.jpg?default=false",
       "subtitle": null,
+      "author": "John Hart",
+      "authorBiography": null,
       "publisher": "St. Martin's Minotaur",
       "isbn13": "9780312359317",
+      "isbn10": "0312359314",
       "publishedDate": "2007-10-02",
-      "isbn10": "0312359314"
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/8291141-L.jpg?default=false",
+      "sourceURL": "https://openlibrary.org/books/OL9676801M"
     },
     {
       "id": "edgar-best-novel-2009",
       "title": "Blue Heaven",
-      "contributors": [
-        {
-          "name": "C.J. Box",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://openlibrary.org/books/OL29055476M",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/10441129-L.jpg?default=false",
       "subtitle": null,
+      "author": "C.J. Box",
+      "authorBiography": null,
       "publisher": "Atlantic Books, Limited",
       "isbn13": "9781848872943",
-      "publishedDate": "2011"
+      "isbn10": null,
+      "publishedDate": "2011",
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/10441129-L.jpg?default=false",
+      "sourceURL": "https://openlibrary.org/books/OL29055476M"
     },
     {
       "id": "edgar-best-novel-2010",
       "title": "The Last Child",
-      "contributors": [
-        {
-          "name": "John Hart",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://us.macmillan.com/books/9780312642365/thelastchild/",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/6302458-L.jpg?default=false",
       "subtitle": "A Novel",
+      "author": "John Hart",
+      "authorBiography": null,
       "publisher": "Minotaur Books",
       "isbn13": "9780312642365",
+      "isbn10": "0312642369",
       "publishedDate": "2010-03-09",
-      "isbn10": "0312642369"
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/6302458-L.jpg?default=false",
+      "sourceURL": "https://us.macmillan.com/books/9780312642365/thelastchild/"
     },
     {
       "id": "edgar-best-novel-2011",
       "title": "The Lock Artist",
-      "contributors": [
-        {
-          "name": "Steve Hamilton",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://us.macmillan.com/books/9780312696955/thelockartist/",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/6714410-L.jpg?default=false",
       "subtitle": "A Novel",
+      "author": "Steve Hamilton",
+      "authorBiography": null,
       "publisher": "Minotaur Books",
       "isbn13": "9780312696955",
-      "publishedDate": "2011-03-01"
+      "isbn10": null,
+      "publishedDate": "2011-03-01",
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/6714410-L.jpg?default=false",
+      "sourceURL": "https://us.macmillan.com/books/9780312696955/thelockartist/"
     },
     {
       "id": "edgar-best-novel-2012",
       "title": "Gone",
-      "contributors": [
-        {
-          "name": "Mo Hayder",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://openlibrary.org/books/OL26815167M",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/8474069-L.jpg?default=false",
       "subtitle": null,
+      "author": "Mo Hayder",
+      "authorBiography": null,
       "publisher": "Atlantic Monthly Press",
       "isbn13": "9780802119643",
+      "isbn10": "0802119646",
       "publishedDate": "2011-02-01",
-      "isbn10": "0802119646"
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/8474069-L.jpg?default=false",
+      "sourceURL": "https://openlibrary.org/books/OL26815167M"
     },
     {
       "id": "edgar-best-novel-2013",
       "title": "Live by Night",
-      "contributors": [
-        {
-          "name": "Dennis Lehane",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://openlibrary.org/books/OL26410106M",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/13347356-L.jpg?default=false",
       "subtitle": null,
+      "author": "Dennis Lehane",
+      "authorBiography": null,
       "publisher": "William Morrow",
       "isbn13": "9780060004873",
+      "isbn10": "0060004878",
       "publishedDate": "2012",
-      "isbn10": "0060004878"
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/13347356-L.jpg?default=false",
+      "sourceURL": "https://openlibrary.org/books/OL26410106M"
     },
     {
       "id": "edgar-best-novel-2014",
       "title": "Ordinary Grace",
-      "contributors": [
-        {
-          "name": "William Kent Krueger",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://openlibrary.org/books/OL25936247M",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/14835548-L.jpg?default=false",
       "subtitle": null,
+      "author": "William Kent Krueger",
+      "authorBiography": null,
       "publisher": "Atria Books",
       "isbn13": "9781451645828",
+      "isbn10": "1451645821",
       "publishedDate": "2013",
-      "isbn10": "1451645821"
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/14835548-L.jpg?default=false",
+      "sourceURL": "https://openlibrary.org/books/OL25936247M"
     },
     {
       "id": "edgar-best-novel-2015",
       "title": "Mr. Mercedes",
-      "contributors": [
-        {
-          "name": "Stephen King",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://openlibrary.org/books/OL25446889M",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/14657151-L.jpg?default=false",
       "subtitle": null,
+      "author": "Stephen King",
+      "authorBiography": null,
       "publisher": "Scribner",
       "isbn13": "9781476754451",
+      "isbn10": "1476754454",
       "publishedDate": "2014-06",
-      "isbn10": "1476754454"
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/14657151-L.jpg?default=false",
+      "sourceURL": "https://openlibrary.org/books/OL25446889M"
     },
     {
       "id": "edgar-best-novel-2016",
       "title": "Let Me Die in His Footsteps",
-      "contributors": [
-        {
-          "name": "Lori Roy",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://openlibrary.org/books/OL27497840M",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/8955149-L.jpg?default=false",
       "subtitle": null,
+      "author": "Lori Roy",
+      "authorBiography": null,
       "publisher": "The Text Publishing Company",
       "isbn13": "9781925240474",
+      "isbn10": "1925240479",
       "publishedDate": "2015-06-24",
-      "isbn10": "1925240479"
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/8955149-L.jpg?default=false",
+      "sourceURL": "https://openlibrary.org/books/OL27497840M"
     },
     {
       "id": "edgar-best-novel-2017",
       "title": "Before the Fall",
-      "contributors": [
-        {
-          "name": "Noah Hawley",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://openlibrary.org/books/OL40786645M",
       "subtitle": null,
+      "author": "Noah Hawley",
+      "authorBiography": null,
       "publisher": "Grand Central Publishing",
       "isbn13": "9781455562473",
-      "publishedDate": "2016"
+      "isbn10": null,
+      "publishedDate": "2016",
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": null,
+      "sourceURL": "https://openlibrary.org/books/OL40786645M"
     },
     {
       "id": "edgar-best-novel-2018",
       "title": "Bluebird, Bluebird",
-      "contributors": [
-        {
-          "name": "Attica Locke",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://openlibrary.org/books/OL26886249M",
       "subtitle": "a novel",
+      "author": "Attica Locke",
+      "authorBiography": null,
       "publisher": "Mulholland Books",
       "isbn13": "9780316363297",
-      "publishedDate": "2017",
       "isbn10": "0316363294",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/14428466-L.jpg?default=false"
+      "publishedDate": "2017",
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/14428466-L.jpg?default=false",
+      "sourceURL": "https://openlibrary.org/books/OL26886249M"
     },
     {
       "id": "edgar-best-novel-2019",
       "title": "Down the River Unto the Sea",
-      "contributors": [
-        {
-          "name": "Walter Mosley",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://openlibrary.org/books/OL26753765M",
       "subtitle": null,
+      "author": "Walter Mosley",
+      "authorBiography": null,
       "publisher": "Mulholland Books",
       "isbn13": "9780316439985",
-      "publishedDate": "2018-02-20",
       "isbn10": "0316439983",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/8403050-L.jpg?default=false"
+      "publishedDate": "2018-02-20",
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/8403050-L.jpg?default=false",
+      "sourceURL": "https://openlibrary.org/books/OL26753765M"
     },
     {
       "id": "edgar-best-novel-2020",
       "title": "The Stranger Diaries",
-      "contributors": [
-        {
-          "name": "Elly Griffiths",
-          "role": "author"
-        }
-      ],
-      "sourceURL": "https://openlibrary.org/books/OL34639884M",
-      "coverImageURL": "https://covers.openlibrary.org/b/id/15685693-L.jpg?default=false",
       "subtitle": null,
+      "author": "Elly Griffiths",
+      "authorBiography": null,
       "publisher": "Quercus",
       "isbn13": "9781786487391",
-      "publishedDate": "2018"
+      "isbn10": null,
+      "publishedDate": "2018",
+      "pageCount": null,
+      "edition": null,
+      "format": null,
+      "bookDescription": null,
+      "genres": null,
+      "coverImageURL": "https://covers.openlibrary.org/b/id/15685693-L.jpg?default=false",
+      "sourceURL": "https://openlibrary.org/books/OL34639884M"
     }
   ]
 }

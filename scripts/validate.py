@@ -43,8 +43,8 @@ for entry in entries:
     previews = [{key: book[key] for key in ('id', 'title', 'coverImageURL') if key in book} for book in books[:9]]
     require(entry['previewBooks'] == previews, 'Preview books do not match the first books')
     for book in books:
-        https(book['sourceURL'])
-        if 'coverImageURL' in book: https(book['coverImageURL'])
-        values = [isbn13(book[key]) for key in ('isbn10', 'isbn13') if key in book]
+        if book['sourceURL'] is not None: https(book['sourceURL'])
+        if book['coverImageURL'] is not None: https(book['coverImageURL'])
+        values = [isbn13(book[key]) for key in ('isbn10', 'isbn13') if book[key] is not None]
         require(len(set(values)) <= 1, 'Conflicting ISBNs')
 print(f"Validated {len(entries)} preset(s), {book_total} book(s).")
