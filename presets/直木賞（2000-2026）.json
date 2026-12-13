@@ -1,7 +1,7 @@
 {
   "id": "jp.naoki.2000-2026",
   "title": "直木賞（2000–2026）",
-  "description": "直木三十五賞は大衆文学作品を対象とする文学賞である。2000年上半期から2026年上半期までの受賞作品を受賞期順に収録する。該当作なしの回は除く。複数巻は第1巻を採用する方針とし、版の未確認項目は未設定。 書誌・収録範囲の照合途中のデータであり、確定版ではない。",
+  "description": "直木三十五賞は日本文学振興会が主催する、大衆文学作品を対象とした文学賞である。2000年上半期から2026年上半期までの受賞作品を収録する。",
   "books": [
     {
       "id": "naoki-2000-1",
@@ -9,13 +9,13 @@
       "subtitle": null,
       "author": "船戸与一",
       "publisher": "集英社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784087744675",
+      "isbn10": "4087744671",
+      "publishedDate": "2000-05",
+      "pageCount": 516,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.e-hon.ne.jp/bec/SA/Detail?Action_id=121&Sza_id=F3&refShinCode=0100000000000030689825"
     },
     {
       "id": "naoki-2000-2",
@@ -23,13 +23,13 @@
       "subtitle": null,
       "author": "金城一紀",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062100540",
+      "isbn10": "4062100541",
+      "publishedDate": "2000-03-30",
+      "pageCount": 244,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000179919"
     },
     {
       "id": "naoki-2000-3",
@@ -37,13 +37,13 @@
       "subtitle": null,
       "author": "山本文緒",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163196305",
+      "isbn10": "4163196307",
+      "publishedDate": "2000-10",
+      "pageCount": 272,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163196305"
     },
     {
       "id": "naoki-2000-4",
@@ -51,13 +51,13 @@
       "subtitle": null,
       "author": "重松清",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784104075034",
+      "isbn10": "4104075035",
+      "publishedDate": "2000-08",
+      "pageCount": 293,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000049-I000007501278"
     },
     {
       "id": "naoki-2001-1",
@@ -65,13 +65,13 @@
       "subtitle": null,
       "author": "藤田宜永",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163200606",
+      "isbn10": "4163200606",
+      "publishedDate": "2001-05",
+      "pageCount": 394,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.apl.pref.akita.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009810257309"
     },
     {
       "id": "naoki-2001-2",
@@ -79,13 +79,13 @@
       "subtitle": null,
       "author": "唯川恵",
       "publisher": "マガジンハウス",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784838712984",
+      "isbn10": "4838712987",
+      "publishedDate": "2001-09",
+      "pageCount": 293,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.apl.pref.akita.jp/licsxp-opac/WOpacSdiTmeMtaListToTifTilDetailAction.do?tilcod=1009810287168"
     },
     {
       "id": "naoki-2001-3",
@@ -93,13 +93,13 @@
       "subtitle": null,
       "author": "山本一力",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163204307",
+      "isbn10": "416320430X",
+      "publishedDate": "2001-10",
+      "pageCount": 365,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.library.city.sapporo.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1001001305788"
     },
     {
       "id": "naoki-2002-1",
@@ -107,13 +107,13 @@
       "subtitle": null,
       "author": "乙川優三郎",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163206806",
+      "isbn10": "4163206809",
+      "publishedDate": "2002-01",
+      "pageCount": 240,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163206806"
     },
     {
       "id": "naoki-2003-1",
@@ -121,13 +121,13 @@
       "subtitle": null,
       "author": "村山由佳",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163216508",
+      "isbn10": "4163216502",
+      "publishedDate": "2003-03",
+      "pageCount": 392,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163216508"
     },
     {
       "id": "naoki-2003-2",
@@ -135,13 +135,13 @@
       "subtitle": null,
       "author": "石田衣良",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784104595013",
+      "isbn10": "4104595012",
+      "publishedDate": "2003-05",
+      "pageCount": 251,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000010536097&urlNotFlag=1"
     },
     {
       "id": "naoki-2003-3",
@@ -149,13 +149,13 @@
       "subtitle": null,
       "author": "京極夏彦",
       "publisher": "角川書店",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784048735018",
+      "isbn10": "4048735012",
+      "publishedDate": "2003",
+      "pageCount": 779,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.lics-saas.nexs-service.jp/sangolibrary/webopac/searchdetail.do?biblioid=394750"
     },
     {
       "id": "naoki-2003-4",
@@ -163,13 +163,13 @@
       "subtitle": null,
       "author": "江國香織",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103808060",
+      "isbn10": "4103808063",
+      "publishedDate": "2003-11-20",
+      "pageCount": 256,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shinchosha.co.jp/book/380806/"
     },
     {
       "id": "naoki-2004-1",
@@ -177,13 +177,13 @@
       "subtitle": null,
       "author": "熊谷達也",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163225708",
+      "isbn10": "4163225706",
+      "publishedDate": "2004-01-28",
+      "pageCount": 464,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163225708"
     },
     {
       "id": "naoki-2004-2",
@@ -191,13 +191,13 @@
       "subtitle": null,
       "author": "奥田英朗",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163228709",
+      "isbn10": "4163228705",
+      "publishedDate": "2004-04-25",
+      "pageCount": 272,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163228709"
     },
     {
       "id": "naoki-2004-3",
@@ -205,13 +205,13 @@
       "subtitle": null,
       "author": "角田光代",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163235103",
+      "isbn10": "4163235108",
+      "publishedDate": "2004-11",
+      "pageCount": 288,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007546620"
     },
     {
       "id": "naoki-2005-1",
@@ -219,13 +219,13 @@
       "subtitle": null,
       "author": "朱川湊人",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163238401",
+      "isbn10": "4163238409",
+      "publishedDate": "2005-04",
+      "pageCount": 264,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.library.yachiyo.chiba.jp/TOSHOW/asp/WwShousaiKen.aspx?FCode=492591"
     },
     {
       "id": "naoki-2005-2",
@@ -233,13 +233,13 @@
       "subtitle": null,
       "author": "東野圭吾",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163238609",
+      "isbn10": "4163238603",
+      "publishedDate": "2005",
+      "pageCount": 352,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.lib.sagamihara.kanagawa.jp/TOSHOW/asp/WwShousaiKen.aspx?FCode=1181435"
     },
     {
       "id": "naoki-2006-1",
@@ -247,13 +247,13 @@
       "subtitle": null,
       "author": "森絵都",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163249209",
+      "isbn10": "4163249206",
+      "publishedDate": "2006-05",
+      "pageCount": 313,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://tosho.nishi.or.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000013903"
     },
     {
       "id": "naoki-2006-2",
@@ -261,13 +261,13 @@
       "subtitle": null,
       "author": "三浦しをん",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163246703",
+      "isbn10": "4163246703",
+      "publishedDate": "2006-03",
+      "pageCount": 334,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.library.city.sapporo.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1006600311310"
     },
     {
       "id": "naoki-2007-1",
@@ -275,13 +275,13 @@
       "subtitle": null,
       "author": "松井今朝子",
       "publisher": "幻冬舎",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784344012950",
+      "isbn10": "434401295X",
+      "publishedDate": "2007-03-14",
+      "pageCount": 258,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.gentosha.co.jp/book/detail/9784344012950/"
     },
     {
       "id": "naoki-2007-2",
@@ -289,13 +289,13 @@
       "subtitle": null,
       "author": "桜庭一樹",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163264301",
+      "isbn10": "4163264302",
+      "publishedDate": "2007-10",
+      "pageCount": 381,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009153679"
     },
     {
       "id": "naoki-2008-1",
@@ -303,13 +303,13 @@
       "subtitle": null,
       "author": "井上荒野",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784104731022",
+      "isbn10": "4104731021",
+      "publishedDate": "2008-05",
+      "pageCount": 208,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shinchosha.co.jp/book/473102/"
     },
     {
       "id": "naoki-2008-2",
@@ -317,13 +317,13 @@
       "subtitle": null,
       "author": "山本兼一",
       "publisher": "PHP研究所",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784569702766",
+      "isbn10": "4569702767",
+      "publishedDate": "2008-11",
+      "pageCount": 418,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacTifTilListToTifTilDetailAction.do?tilcod=1000011747484&urlNotFlag=1"
     },
     {
       "id": "naoki-2008-3",
@@ -331,13 +331,13 @@
       "subtitle": null,
       "author": "天童荒太",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163276403",
+      "isbn10": "4163276408",
+      "publishedDate": "2008-11",
+      "pageCount": 456,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163276403"
     },
     {
       "id": "naoki-2009-1",
@@ -345,13 +345,13 @@
       "subtitle": null,
       "author": "北村薫",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163280806",
+      "isbn10": "4163280804",
+      "publishedDate": "2009-04",
+      "pageCount": 264,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163280806"
     },
     {
       "id": "naoki-2009-2",
@@ -359,13 +359,13 @@
       "subtitle": null,
       "author": "佐々木譲",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163283302",
+      "isbn10": "4163283307",
+      "publishedDate": "2009-07",
+      "pageCount": 318,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://mcl.makubetsu.jp/Opac/Search/Details/X00813219"
     },
     {
       "id": "naoki-2009-3",
@@ -373,13 +373,13 @@
       "subtitle": null,
       "author": "白石一文",
       "publisher": "祥伝社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784396633288",
+      "isbn10": "4396633289",
+      "publishedDate": "2009-11",
+      "pageCount": 295,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://tosho.nishi.or.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000362450"
     },
     {
       "id": "naoki-2010-1",
@@ -387,13 +387,13 @@
       "subtitle": null,
       "author": "中島京子",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163292304",
+      "isbn10": "4163292306",
+      "publishedDate": "2010-05",
+      "pageCount": 319,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000010881229"
     },
     {
       "id": "naoki-2010-2",
@@ -401,13 +401,13 @@
       "subtitle": null,
       "author": "道尾秀介",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163295602",
+      "isbn10": "4163295607",
+      "publishedDate": "2010-09",
+      "pageCount": 333,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.lib.city.minato.tokyo.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1000000841740"
     },
     {
       "id": "naoki-2010-3",
@@ -415,13 +415,13 @@
       "subtitle": null,
       "author": "木内昇",
       "publisher": "集英社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784087713732",
+      "isbn10": "4087713733",
+      "publishedDate": "2010-09",
+      "pageCount": 297,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://library.city.fuchu.tokyo.jp/licsxp-opac/WOpacSdiTmeMtaListToTifTilDetailAction.do?tilcod=1000000446151"
     },
     {
       "id": "naoki-2011-1",
@@ -429,13 +429,13 @@
       "subtitle": null,
       "author": "池井戸潤",
       "publisher": "小学館",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784093862929",
+      "isbn10": "4093862923",
+      "publishedDate": "2010-11",
+      "pageCount": 407,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail.do?bibid=1108229152&lang=ja"
     },
     {
       "id": "naoki-2011-2",
@@ -443,13 +443,13 @@
       "subtitle": null,
       "author": "葉室麟",
       "publisher": "祥伝社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784396633738",
+      "isbn10": "4396633734",
+      "publishedDate": "2011-11",
+      "pageCount": 327,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://tosho.nishi.or.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000609258"
     },
     {
       "id": "naoki-2012-1",
@@ -457,13 +457,13 @@
       "subtitle": null,
       "author": "辻村深月",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163813509",
+      "isbn10": "4163813500",
+      "publishedDate": "2012-05",
+      "pageCount": 231,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I023606157"
     },
     {
       "id": "naoki-2012-2",
@@ -471,13 +471,13 @@
       "subtitle": null,
       "author": "安部龍太郎",
       "publisher": "日本経済新聞出版社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784532171131",
+      "isbn10": "453217113X",
+      "publishedDate": "2012-09-14",
+      "pageCount": 350,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://tosho.nishi.or.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000705423"
     },
     {
       "id": "naoki-2012-3",
@@ -485,13 +485,13 @@
       "subtitle": null,
       "author": "朝井リョウ",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103330615",
+      "isbn10": "4103330619",
+      "publishedDate": "2012-11-30",
+      "pageCount": 288,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shinchosha.co.jp/book/333061/"
     },
     {
       "id": "naoki-2013-1",
@@ -499,13 +499,13 @@
       "subtitle": null,
       "author": "桜木紫乃",
       "publisher": "集英社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784087714920",
+      "isbn10": "4087714926",
+      "publishedDate": "2013-01-04",
+      "pageCount": 200,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771492-0&mode=1"
     },
     {
       "id": "naoki-2013-2",
@@ -513,13 +513,13 @@
       "subtitle": null,
       "author": "姫野カオルコ",
       "publisher": "幻冬舎",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784344024465",
+      "isbn10": "434402446X",
+      "publishedDate": "2013-09",
+      "pageCount": 312,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.gentosha.co.jp/book/detail/9784344024465/"
     },
     {
       "id": "naoki-2013-3",
@@ -527,13 +527,13 @@
       "subtitle": null,
       "author": "朝井まかて",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062185004",
+      "isbn10": "4062185008",
+      "publishedDate": "2013-08",
+      "pageCount": 281,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.lib.pref.ibaraki.jp/licsxp-kopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001002192630"
     },
     {
       "id": "naoki-2014-1",
@@ -541,13 +541,13 @@
       "subtitle": null,
       "author": "黒川博行",
       "publisher": "KADOKAWA",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784041106846",
+      "isbn10": "4041106842",
+      "publishedDate": "2014-01-31",
+      "pageCount": 472,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kadokawa.co.jp/product/321301000074/"
     },
     {
       "id": "naoki-2014-2",
@@ -555,13 +555,13 @@
       "subtitle": null,
       "author": "西加奈子",
       "publisher": "小学館",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784093863926",
+      "isbn10": "409386392X",
+      "publishedDate": "2014-11",
+      "pageCount": 375,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://library.city.fuchu.tokyo.jp/licsxp-opac/WOpacMsgRankListToTifTilDetailDispAction.do?tilcod=1000000982343"
     },
     {
       "id": "naoki-2015-1",
@@ -569,13 +569,13 @@
       "subtitle": null,
       "author": "東山彰良",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062194853",
+      "isbn10": "4062194856",
+      "publishedDate": "2015-05-13",
+      "pageCount": 410,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000189227"
     },
     {
       "id": "naoki-2015-2",
@@ -583,13 +583,13 @@
       "subtitle": null,
       "author": "青山文平",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163902920",
+      "isbn10": "4163902929",
+      "publishedDate": "2015-07-10",
+      "pageCount": 256,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163902920"
     },
     {
       "id": "naoki-2016-1",
@@ -597,13 +597,13 @@
       "subtitle": null,
       "author": "荻原浩",
       "publisher": "集英社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784087716535",
+      "isbn10": "4087716538",
+      "publishedDate": "2016-03-25",
+      "pageCount": 240,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771653-5&mode=1"
     },
     {
       "id": "naoki-2016-2",
@@ -611,13 +611,13 @@
       "subtitle": null,
       "author": "恩田陸",
       "publisher": "幻冬舎",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784344030039",
+      "isbn10": "4344030036",
+      "publishedDate": "2016-09-23",
+      "pageCount": 512,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.gentosha.co.jp/book/detail/9784344030039/"
     },
     {
       "id": "naoki-2017-1",
@@ -625,13 +625,13 @@
       "subtitle": null,
       "author": "佐藤正午",
       "publisher": "岩波書店",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784000014083",
+      "isbn10": "4000014080",
+      "publishedDate": "2017-04",
+      "pageCount": 322,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://tosho.nishi.or.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000001168463"
     },
     {
       "id": "naoki-2017-2",
@@ -639,13 +639,13 @@
       "subtitle": null,
       "author": "門井慶喜",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062207508",
+      "isbn10": "4062207508",
+      "publishedDate": "2017-09-13",
+      "pageCount": 408,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000190479"
     },
     {
       "id": "naoki-2018-1",
@@ -653,27 +653,27 @@
       "subtitle": null,
       "author": "島本理生",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163908410",
+      "isbn10": "4163908412",
+      "publishedDate": "2018-05",
+      "pageCount": 299,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.lib.city.ebetsu.hokkaido.jp/licsxp-webopac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1000001370491"
     },
     {
       "id": "naoki-2018-2",
       "title": "宝島",
-      "subtitle": null,
+      "subtitle": "HERO's ISLAND",
       "author": "真藤順丈",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065118634",
+      "isbn10": "4065118638",
+      "publishedDate": "2018-06",
+      "pageCount": 541,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000038-I3985600"
     },
     {
       "id": "naoki-2019-1",
@@ -681,13 +681,13 @@
       "subtitle": "妹背山婦女庭訓 魂結び",
       "author": "大島真寿美",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163909875",
+      "isbn10": "4163909877",
+      "publishedDate": "2019-03",
+      "pageCount": 361,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.lics-saas.nexs-service.jp/sangolibrary/webopac/searchdetail.do?biblioid=968946"
     },
     {
       "id": "naoki-2019-2",
@@ -695,13 +695,13 @@
       "subtitle": null,
       "author": "川越宗一",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163910413",
+      "isbn10": "4163910417",
+      "publishedDate": "2019-08",
+      "pageCount": 426,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.lics-saas.nexs-service.jp/sangolibrary/webopac/searchdetail.do?biblioid=973086"
     },
     {
       "id": "naoki-2020-1",
@@ -709,13 +709,13 @@
       "subtitle": null,
       "author": "馳星周",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163912042",
+      "isbn10": "4163912045",
+      "publishedDate": "2020-05",
+      "pageCount": 308,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://tosho.nishi.or.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000001477477"
     },
     {
       "id": "naoki-2020-2",
@@ -723,13 +723,13 @@
       "subtitle": null,
       "author": "西條奈加",
       "publisher": "集英社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784087717273",
+      "isbn10": "4087717275",
+      "publishedDate": "2020-09-04",
+      "pageCount": 248,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771727-3"
     },
     {
       "id": "naoki-2021-1",
@@ -737,13 +737,13 @@
       "subtitle": null,
       "author": "佐藤究",
       "publisher": "KADOKAWA",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784041096987",
+      "isbn10": "4041096987",
+      "publishedDate": "2021-02",
+      "pageCount": 553,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://kw.maruzen.co.jp/ims/itemDetail.html?itmCd=1032685808"
     },
     {
       "id": "naoki-2021-2",
@@ -751,13 +751,13 @@
       "subtitle": null,
       "author": "澤田瞳子",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163913650",
+      "isbn10": "4163913653",
+      "publishedDate": "2021-05",
+      "pageCount": 328,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hanmoto.com/bd/isbn/9784163913650"
     },
     {
       "id": "naoki-2021-3",
@@ -765,13 +765,13 @@
       "subtitle": null,
       "author": "今村翔吾",
       "publisher": "集英社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784087717310",
+      "isbn10": "4087717313",
+      "publishedDate": "2021-10-26",
+      "pageCount": 560,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08771731014732000000"
     },
     {
       "id": "naoki-2021-4",
@@ -779,13 +779,13 @@
       "subtitle": null,
       "author": "米澤穂信",
       "publisher": "KADOKAWA",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784041113936",
+      "isbn10": "4041113938",
+      "publishedDate": "2021-06",
+      "pageCount": 445,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I031457384"
     },
     {
       "id": "naoki-2022-1",
@@ -793,13 +793,13 @@
       "subtitle": null,
       "author": "窪美澄",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163915418",
+      "isbn10": "4163915419",
+      "publishedDate": "2022-05",
+      "pageCount": 224,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hanmoto.com/bd/isbn/9784163915418"
     },
     {
       "id": "naoki-2022-2",
@@ -807,13 +807,13 @@
       "subtitle": null,
       "author": "小川哲",
       "publisher": "集英社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784087718010",
+      "isbn10": "4087718018",
+      "publishedDate": "2022-06-24",
+      "pageCount": 640,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shueisha.co.jp/books/items/contents_amp.html?isbn=978-4-08-771801-0"
     },
     {
       "id": "naoki-2022-3",
@@ -821,13 +821,13 @@
       "subtitle": null,
       "author": "千早茜",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103341949",
+      "isbn10": "4103341947",
+      "publishedDate": "2022-09-29",
+      "pageCount": 320,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shinchosha.co.jp/book/334194/"
     },
     {
       "id": "naoki-2023-1",
@@ -835,13 +835,13 @@
       "subtitle": null,
       "author": "垣根涼介",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163916958",
+      "isbn10": "4163916954",
+      "publishedDate": "2023-05",
+      "pageCount": 549,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://lib2.lib.pref.toyama.jp/opac/WOpacMsgRankListToTifTilDetailDispAction.do?tilcod=1000001011906"
     },
     {
       "id": "naoki-2023-2",
@@ -849,13 +849,13 @@
       "subtitle": null,
       "author": "永井紗耶子",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103520238",
+      "isbn10": "410352023X",
+      "publishedDate": "2023-01-18",
+      "pageCount": 272,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shinchosha.co.jp/book/352023/"
     },
     {
       "id": "naoki-2023-3",
@@ -863,13 +863,13 @@
       "subtitle": null,
       "author": "河﨑秋子",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103553410",
+      "isbn10": "4103553413",
+      "publishedDate": "2023-11-20",
+      "pageCount": 304,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hanmoto.com/bd/isbn/9784103553410"
     },
     {
       "id": "naoki-2023-4",
@@ -877,13 +877,13 @@
       "subtitle": null,
       "author": "万城目学",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163917320",
+      "isbn10": "4163917322",
+      "publishedDate": "2023-08-03",
+      "pageCount": 208,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hanmoto.com/bd/isbn/9784163917320"
     },
     {
       "id": "naoki-2024-1",
@@ -891,13 +891,13 @@
       "subtitle": null,
       "author": "一穂ミチ",
       "publisher": "光文社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784334101398",
+      "isbn10": "4334101399",
+      "publishedDate": "2023-11",
+      "pageCount": 270,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.lib.city.ebetsu.hokkaido.jp/licsxp-webopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000001832337"
     },
     {
       "id": "naoki-2024-2",
@@ -905,13 +905,13 @@
       "subtitle": null,
       "author": "伊与原新",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103362142",
+      "isbn10": "4103362146",
+      "publishedDate": "2024-09-26",
+      "pageCount": 272,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shinchosha.co.jp/book/336214/"
     },
     {
       "id": "naoki-2025-1",
@@ -919,13 +919,13 @@
       "subtitle": null,
       "author": "嶋津輝",
       "publisher": "東京創元社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784488029364",
+      "isbn10": "4488029361",
+      "publishedDate": "2025-11-14",
+      "pageCount": 228,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488029364"
     },
     {
       "id": "naoki-2026-1",
@@ -933,13 +933,13 @@
       "subtitle": null,
       "author": "朝倉かすみ",
       "publisher": "光文社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784334109523",
+      "isbn10": "4334109527",
+      "publishedDate": "2026-04",
+      "pageCount": 309,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.library.pref.chiba.lg.jp/licsxp-iopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000101337670"
     }
   ],
   "region": "JP"

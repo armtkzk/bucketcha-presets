@@ -1,7 +1,7 @@
 {
   "id": "jp.pulitzer-fiction.2000-2026",
   "title": "ピューリッツァー賞 フィクション部門 日本語版（2000–2026）",
-  "description": "ピューリッツァー賞フィクション部門の2000年から2026年までの受賞作のうち、日本語版の収録候補を収録する。 書誌・収録範囲の照合途中のデータであり、確定版ではない。",
+  "description": "ピューリッツァー賞フィクション部門は、米国の文学作品を対象とする文学賞である。2000年から2026年の受賞作品のうち、日本語版が刊行された作品を収録する。複数巻の作品は第1巻を採用する。",
   "books": [
     {
       "id": "pulitzer-fiction-2000-1",
@@ -9,13 +9,13 @@
       "subtitle": null,
       "author": "ジュンパ・ラヒリ",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784105900199",
+      "isbn10": "4105900196",
+      "publishedDate": "2000-08",
+      "pageCount": 267,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kinokuniya.co.jp/f/dsg-01-9784105900199"
     },
     {
       "id": "pulitzer-fiction-2001-1",
@@ -23,13 +23,13 @@
       "subtitle": null,
       "author": "マイケル・シェイボン",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152083791",
+      "isbn10": "4152083794",
+      "publishedDate": "2001-11",
+      "pageCount": 344,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.books.or.jp/book-details/9784152083791"
     },
     {
       "id": "pulitzer-fiction-2003-1",
@@ -37,13 +37,13 @@
       "subtitle": null,
       "author": "ジェフリー・ユージェニデス",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152085542",
+      "isbn10": "4152085541",
+      "publishedDate": "2004-05",
+      "pageCount": 733,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.neowing.co.jp/product/NEOBK-269732"
     },
     {
       "id": "pulitzer-fiction-2004-1",
@@ -51,13 +51,13 @@
       "subtitle": null,
       "author": "エドワード・P・ジョーンズ",
       "publisher": "白水社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784560090190",
+      "isbn10": "456009019X",
+      "publishedDate": "2011-12",
+      "pageCount": 447,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.library.pref.ishikawa.lg.jp/shosho/detail/bib/1100000511378"
     },
     {
       "id": "pulitzer-fiction-2005-1",
@@ -65,13 +65,13 @@
       "subtitle": null,
       "author": "マリリン・ロビンソン",
       "publisher": "新教出版社",
-      "isbn13": null,
-      "isbn10": null,
+      "isbn13": "9784400640011",
+      "isbn10": "4400640019",
       "publishedDate": "2017-10-25",
-      "pageCount": null,
+      "pageCount": 350,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shinkyo-pb.com/books/%E3%82%AE%E3%83%AC%E3%82%A2%E3%83%89/"
     },
     {
       "id": "pulitzer-fiction-2006-1",
@@ -79,13 +79,13 @@
       "subtitle": "もうひとつの若草物語",
       "author": "ジェラルディン・ブルックス",
       "publisher": "武田ランダムハウスジャパン",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784270005828",
+      "isbn10": "4270005823",
+      "publishedDate": "2010-05",
+      "pageCount": 381,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.rakuten.co.jp/rb/6487848/"
     },
     {
       "id": "pulitzer-fiction-2007-1",
@@ -93,13 +93,13 @@
       "subtitle": null,
       "author": "コーマック・マッカーシー",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152089267",
+      "isbn10": "4152089261",
+      "publishedDate": "2008-06",
+      "pageCount": 270,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ci.nii.ac.jp/ncid/BA86240351"
     },
     {
       "id": "pulitzer-fiction-2008-1",
@@ -107,13 +107,13 @@
       "subtitle": null,
       "author": "ジュノ・ディアス",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784105900892",
+      "isbn10": "4105900897",
+      "publishedDate": "2011-02-25",
+      "pageCount": 416,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shinchosha.co.jp/book/590089/"
     },
     {
       "id": "pulitzer-fiction-2009-1",
@@ -121,13 +121,13 @@
       "subtitle": null,
       "author": "エリザベス・ストラウト",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152091628",
+      "isbn10": "4152091622",
+      "publishedDate": "2010-10",
+      "pageCount": 405,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000011015770"
     },
     {
       "id": "pulitzer-fiction-2010-1",
@@ -135,13 +135,13 @@
       "subtitle": null,
       "author": "ポール・ハーディング",
       "publisher": "白水社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784560090213",
+      "isbn10": "4560090211",
+      "publishedDate": "2012",
+      "pageCount": 208,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.google.co.jp/books?hl=ja&id=xKb7uQAACAAJ"
     },
     {
       "id": "pulitzer-fiction-2011-1",
@@ -149,41 +149,41 @@
       "subtitle": null,
       "author": "ジェニファー・イーガン",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152093233",
+      "isbn10": "4152093234",
+      "publishedDate": "2012-09",
+      "pageCount": 440,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://opsv-fit.lib.fit.ac.jp/en/recordID/catalog.bib/BB10475785"
     },
     {
       "id": "pulitzer-fiction-2013-1",
-      "title": "半島の密使",
+      "title": "半島の密使 上",
       "subtitle": null,
       "author": "アダム・ジョンソン",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784102181812",
+      "isbn10": "4102181814",
+      "publishedDate": "2013-05-28",
+      "pageCount": 480,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shinchosha.co.jp/book/218181/"
     },
     {
       "id": "pulitzer-fiction-2014-1",
-      "title": "ゴールドフィンチ",
+      "title": "ゴールドフィンチ 1",
       "subtitle": null,
       "author": "ドナ・タート",
       "publisher": "河出書房新社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784309207070",
+      "isbn10": "4309207073",
+      "publishedDate": "2016-06-28",
+      "pageCount": 306,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309207070/"
     },
     {
       "id": "pulitzer-fiction-2015-1",
@@ -191,13 +191,13 @@
       "subtitle": null,
       "author": "アンソニー・ドーア",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784105901295",
+      "isbn10": "410590129X",
+      "publishedDate": "2016-08-26",
+      "pageCount": 526,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hanmoto.com/bd/isbn/9784105901295"
     },
     {
       "id": "pulitzer-fiction-2016-1",
@@ -205,13 +205,13 @@
       "subtitle": null,
       "author": "ヴィエト・タン・ウェン",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152097026",
+      "isbn10": "4152097027",
+      "publishedDate": "2017-08",
+      "pageCount": 494,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.lib.pref.ibaraki.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1003000277012"
     },
     {
       "id": "pulitzer-fiction-2017-1",
@@ -219,13 +219,13 @@
       "subtitle": null,
       "author": "コルソン・ホワイトヘッド",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152097309",
+      "isbn10": "4152097302",
+      "publishedDate": "2017-12",
+      "pageCount": 395,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I028664620"
     },
     {
       "id": "pulitzer-fiction-2018-1",
@@ -233,13 +233,13 @@
       "subtitle": null,
       "author": "アンドリュー・ショーン・グリア",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152098771",
+      "isbn10": "4152098775",
+      "publishedDate": "2019-08-20",
+      "pageCount": 328,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209877/"
     },
     {
       "id": "pulitzer-fiction-2019-1",
@@ -247,13 +247,13 @@
       "subtitle": null,
       "author": "リチャード・パワーズ",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
+      "isbn13": "9784105058760",
+      "isbn10": "4105058762",
       "publishedDate": "2019-10-30",
-      "pageCount": null,
+      "pageCount": 680,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shinchosha.co.jp/book/505876/"
     },
     {
       "id": "pulitzer-fiction-2020-1",
@@ -261,13 +261,13 @@
       "subtitle": null,
       "author": "コルソン・ホワイトヘッド",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": "2020-11-19",
-      "pageCount": null,
+      "isbn13": "9784152099785",
+      "isbn10": "415209978X",
+      "publishedDate": "2020-11",
+      "pageCount": 269,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I030738766"
     },
     {
       "id": "pulitzer-fiction-2023-1",
@@ -275,13 +275,13 @@
       "subtitle": "絆／わが人生／追憶の記／未来",
       "author": "エルナン・ディアズ",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
+      "isbn13": "9784152102362",
+      "isbn10": "4152102365",
       "publishedDate": "2023-05-26",
-      "pageCount": null,
+      "pageCount": 480,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210236/"
     },
     {
       "id": "pulitzer-fiction-2025-1",
@@ -289,13 +289,13 @@
       "subtitle": null,
       "author": "パーシヴァル・エヴェレット",
       "publisher": "河出書房新社",
-      "isbn13": null,
-      "isbn10": null,
+      "isbn13": "9784309209289",
+      "isbn10": "4309209289",
       "publishedDate": "2025-06-27",
-      "pageCount": null,
+      "pageCount": 416,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309209289/"
     }
   ],
   "region": "JP"

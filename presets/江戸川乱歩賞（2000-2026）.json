@@ -1,7 +1,7 @@
 {
   "id": "jp.edogawa-ranpo.2000-2026",
   "title": "江戸川乱歩賞（2000–2026）",
-  "description": "江戸川乱歩賞は日本推理作家協会が主催する新人向け推理小説賞である。2000年から2026年までの受賞作を対象とし、刊行時の書名を採用する。該当作なしの年は除く。 書誌・収録範囲の照合途中のデータであり、確定版ではない。",
+  "description": "江戸川乱歩賞は、日本推理作家協会が主催する新人の長編推理小説を対象とした文学賞である。本棚には2000年から2026年までの受賞作を収録する。",
   "books": [
     {
       "id": "edogawa-ranpo-2000-1",
@@ -9,13 +9,13 @@
       "subtitle": null,
       "author": "首藤瓜於",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062103893",
+      "isbn10": "4062103893",
+      "publishedDate": "2000-09-11",
+      "pageCount": 322,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000180243"
     },
     {
       "id": "edogawa-ranpo-2001-1",
@@ -23,13 +23,13 @@
       "subtitle": null,
       "author": "高野和明",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062108560",
+      "isbn10": "4062108569",
+      "publishedDate": "2001-08-06",
+      "pageCount": 351,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000180696"
     },
     {
       "id": "edogawa-ranpo-2002-1",
@@ -37,13 +37,13 @@
       "subtitle": null,
       "author": "三浦明博",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062114585",
+      "isbn10": "4062114585",
+      "publishedDate": "2002-08",
+      "pageCount": 317,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.lib.pref.yamanashi.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1009950052480"
     },
     {
       "id": "edogawa-ranpo-2003-1",
@@ -51,13 +51,13 @@
       "subtitle": null,
       "author": "不知火京介",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062120012",
+      "isbn10": "4062120011",
+      "publishedDate": "2003-08-09",
+      "pageCount": 385,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000181815"
     },
     {
       "id": "edogawa-ranpo-2003-2",
@@ -65,13 +65,13 @@
       "subtitle": null,
       "author": "赤井三尋",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062119894",
+      "isbn10": "4062119897",
+      "publishedDate": "2003-08-09",
+      "pageCount": 338,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000181803"
     },
     {
       "id": "edogawa-ranpo-2004-1",
@@ -79,13 +79,13 @@
       "subtitle": null,
       "author": "神山裕右",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062125352",
+      "isbn10": "4062125358",
+      "publishedDate": "2004-08",
+      "pageCount": 335,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000182340"
     },
     {
       "id": "edogawa-ranpo-2005-1",
@@ -93,13 +93,13 @@
       "subtitle": null,
       "author": "薬丸岳",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062130554",
+      "isbn10": "4062130556",
+      "publishedDate": "2005-08-10",
+      "pageCount": 350,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000182855"
     },
     {
       "id": "edogawa-ranpo-2006-1",
@@ -107,13 +107,13 @@
       "subtitle": null,
       "author": "鏑木蓮",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062135603",
+      "isbn10": "4062135604",
+      "publishedDate": "2006-08-11",
+      "pageCount": 333,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000183359"
     },
     {
       "id": "edogawa-ranpo-2006-2",
@@ -121,13 +121,13 @@
       "subtitle": null,
       "author": "早瀬乱",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062135610",
+      "isbn10": "4062135612",
+      "publishedDate": "2006-08",
+      "pageCount": 380,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kinokuniya.co.jp/f/dsg-01-9784062135610"
     },
     {
       "id": "edogawa-ranpo-2007-1",
@@ -135,13 +135,13 @@
       "subtitle": null,
       "author": "曽根圭介",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062142342",
+      "isbn10": "4062142341",
+      "publishedDate": "2007-08-11",
+      "pageCount": 309,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000184025"
     },
     {
       "id": "edogawa-ranpo-2008-1",
@@ -149,13 +149,13 @@
       "subtitle": null,
       "author": "翔田寛",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062149181",
+      "isbn10": "4062149184",
+      "publishedDate": "2008-08-08",
+      "pageCount": 360,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000184700"
     },
     {
       "id": "edogawa-ranpo-2008-2",
@@ -163,13 +163,13 @@
       "subtitle": null,
       "author": "末浦広海",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062149075",
+      "isbn10": "4062149079",
+      "publishedDate": "2008-08",
+      "pageCount": 325,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.e-hon.ne.jp/bec/SA/Detail?Action_id=121&Sza_id=F3&refShinCode=0100000000000032113590"
     },
     {
       "id": "edogawa-ranpo-2009-1",
@@ -177,13 +177,13 @@
       "subtitle": null,
       "author": "遠藤武文",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062157063",
+      "isbn10": "4062157063",
+      "publishedDate": "2009-08-08",
+      "pageCount": 328,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000185476"
     },
     {
       "id": "edogawa-ranpo-2010-1",
@@ -191,13 +191,13 @@
       "subtitle": null,
       "author": "横関大",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062164658",
+      "isbn10": "4062164655",
+      "publishedDate": "2010-08",
+      "pageCount": 326,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000186232"
     },
     {
       "id": "edogawa-ranpo-2011-1",
@@ -205,13 +205,13 @@
       "subtitle": null,
       "author": "川瀬七緒",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062171434",
+      "isbn10": "4062171430",
+      "publishedDate": "2011-08",
+      "pageCount": 347,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.rakuten.co.jp/rb/11316438/"
     },
     {
       "id": "edogawa-ranpo-2011-2",
@@ -219,13 +219,13 @@
       "subtitle": null,
       "author": "玖村まゆみ",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062171328",
+      "isbn10": "4062171325",
+      "publishedDate": "2011-08",
+      "pageCount": 319,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000186894"
     },
     {
       "id": "edogawa-ranpo-2012-1",
@@ -233,13 +233,13 @@
       "subtitle": null,
       "author": "高野史緒",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062178501",
+      "isbn10": "4062178508",
+      "publishedDate": "2012-08",
+      "pageCount": 312,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000187607"
     },
     {
       "id": "edogawa-ranpo-2013-1",
@@ -247,13 +247,13 @@
       "subtitle": null,
       "author": "竹吉優輔",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062185097",
+      "isbn10": "4062185091",
+      "publishedDate": "2013-08",
+      "pageCount": 329,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.e-hon.ne.jp/bec/SA/Detail?Action_id=121&Sza_id=F3&refShinCode=0100000000000032961461"
     },
     {
       "id": "edogawa-ranpo-2014-1",
@@ -261,13 +261,13 @@
       "subtitle": null,
       "author": "下村敦史",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062190947",
+      "isbn10": "406219094X",
+      "publishedDate": "2014-08",
+      "pageCount": 334,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000188841"
     },
     {
       "id": "edogawa-ranpo-2015-1",
@@ -275,13 +275,13 @@
       "subtitle": null,
       "author": "呉勝浩",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062196673",
+      "isbn10": "4062196670",
+      "publishedDate": "2015-08-05",
+      "pageCount": 366,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000189409"
     },
     {
       "id": "edogawa-ranpo-2016-1",
@@ -289,27 +289,27 @@
       "subtitle": null,
       "author": "佐藤究",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062202190",
+      "isbn10": "4062202190",
+      "publishedDate": "2016-08",
+      "pageCount": 309,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000189950"
     },
     {
       "id": "edogawa-ranpo-2018-1",
       "title": "到達不能極",
       "subtitle": null,
-      "author": "齋藤詠月",
+      "author": "斉藤詠一",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065130605",
+      "isbn10": "4065130603",
+      "publishedDate": "2018-09",
+      "pageCount": 325,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000313539"
     },
     {
       "id": "edogawa-ranpo-2019-1",
@@ -317,13 +317,13 @@
       "subtitle": null,
       "author": "神護かずみ",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065170977",
+      "isbn10": "4065170974",
+      "publishedDate": "2019-09",
+      "pageCount": 317,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000324753"
     },
     {
       "id": "edogawa-ranpo-2020-1",
@@ -331,13 +331,13 @@
       "subtitle": null,
       "author": "佐野広実",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065211205",
+      "isbn10": "4065211204",
+      "publishedDate": "2020-09-30",
+      "pageCount": 365,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000345225"
     },
     {
       "id": "edogawa-ranpo-2021-1",
@@ -345,27 +345,27 @@
       "subtitle": null,
       "author": "伏尾美紀",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065249963",
+      "isbn10": "4065249961",
+      "publishedDate": "2021-10-06",
+      "pageCount": 397,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000355739"
     },
     {
       "id": "edogawa-ranpo-2021-2",
       "title": "老虎残夢",
       "subtitle": null,
-      "author": "桃ノ雑派",
+      "author": "桃野雑派",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065245620",
+      "isbn10": "4065245621",
+      "publishedDate": "2021-09-16",
+      "pageCount": 333,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000354630"
     },
     {
       "id": "edogawa-ranpo-2022-1",
@@ -373,27 +373,27 @@
       "subtitle": null,
       "author": "荒木あかね",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065289204",
+      "isbn10": "4065289203",
+      "publishedDate": "2022-08-24",
+      "pageCount": 368,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000368583"
     },
     {
       "id": "edogawa-ranpo-2023-1",
-      "title": "蒼天の鳥たち",
+      "title": "蒼天の鳥",
       "subtitle": null,
       "author": "三上幸四郎",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065289211",
+      "isbn10": "4065289211",
+      "publishedDate": "2023-08-23",
+      "pageCount": 320,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000368584"
     },
     {
       "id": "edogawa-ranpo-2024-1",
@@ -401,13 +401,13 @@
       "subtitle": null,
       "author": "霜月流",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065368312",
+      "isbn10": "4065368316",
+      "publishedDate": "2024-10-23",
+      "pageCount": 243,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000397828"
     },
     {
       "id": "edogawa-ranpo-2024-2",
@@ -415,13 +415,13 @@
       "subtitle": null,
       "author": "日野瑛太郎",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065361917",
+      "isbn10": "4065361915",
+      "publishedDate": "2024-08",
+      "pageCount": 281,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000394028"
     },
     {
       "id": "edogawa-ranpo-2025-1",
@@ -429,27 +429,27 @@
       "subtitle": null,
       "author": "野宮有",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065403303",
+      "isbn10": "4065403308",
+      "publishedDate": "2025-08",
+      "pageCount": 277,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000416893"
     },
     {
       "id": "edogawa-ranpo-2026-1",
-      "title": "天使の負託",
-      "subtitle": "エンジェル・バレット",
+      "title": "弾丸とヒマワリ",
+      "subtitle": null,
       "author": "箕輪尊文",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065440292",
+      "isbn10": "4065440297",
+      "publishedDate": "2026-09-09",
+      "pageCount": 281,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000428098"
     }
   ],
   "region": "JP"

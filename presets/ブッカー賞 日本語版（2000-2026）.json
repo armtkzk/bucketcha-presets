@@ -1,7 +1,7 @@
 {
   "id": "jp.booker.2000-2026",
   "title": "ブッカー賞 日本語版（2000–2026）",
-  "description": "英語で書かれた長編小説を対象とするブッカー賞の2000年から2026年までの受賞作のうち、日本語版の収録候補を収録する。国際ブッカー賞は含めない。 書誌・収録範囲の照合途中のデータであり、確定版ではない。",
+  "description": "ブッカー賞は、英語で書かれ英国またはアイルランドで刊行された小説を対象とする文学賞である。2000年から2026年の受賞作品のうち、日本語版が刊行された作品を収録する。複数巻の作品は第1巻を採用する。",
   "books": [
     {
       "id": "booker-2000-1",
@@ -9,13 +9,13 @@
       "subtitle": null,
       "author": "マーガレット・アトウッド",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152083876",
+      "isbn10": "4152083875",
+      "publishedDate": "2002-11-28",
+      "pageCount": 680,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000112331/"
     },
     {
       "id": "booker-2001-1",
@@ -23,13 +23,13 @@
       "subtitle": null,
       "author": "ピーター・ケアリー",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152085238",
+      "isbn10": "4152085231",
+      "publishedDate": "2003-10",
+      "pageCount": 526,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000004265934"
     },
     {
       "id": "booker-2002-1",
@@ -37,27 +37,27 @@
       "subtitle": null,
       "author": "ヤン・マーテル",
       "publisher": "竹書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784812415337",
+      "isbn10": "4812415330",
+      "publishedDate": "2004-02",
+      "pageCount": 479,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kinokuniya.co.jp/f/dsg-01-9784812415337"
     },
     {
       "id": "booker-2003-1",
       "title": "ヴァーノン・ゴッド・リトル",
       "subtitle": "死をめぐる21世紀の喜劇",
       "author": "D・B・C・ピエール",
-      "publisher": "フリュー",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "publisher": "ヴィレッジブックス",
+      "isbn13": "9784789732369",
+      "isbn10": "4789732363",
+      "publishedDate": "2007-12",
+      "pageCount": 396,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009222077"
     },
     {
       "id": "booker-2005-1",
@@ -65,13 +65,13 @@
       "subtitle": null,
       "author": "ジョン・バンヴィル",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784105900618",
+      "isbn10": "4105900617",
+      "publishedDate": "2007-08-27",
+      "pageCount": 255,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.lib.city.minato.tokyo.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1000000386830"
     },
     {
       "id": "booker-2006-1",
@@ -79,41 +79,41 @@
       "subtitle": null,
       "author": "キラン・デサイ",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152089052",
+      "isbn10": "4152089059",
+      "publishedDate": "2008-03-25",
+      "pageCount": 504,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.books.or.jp/book-details/9784152089052"
     },
     {
       "id": "booker-2008-1",
       "title": "グローバリズム出づる処の殺人者より",
       "subtitle": null,
-      "author": "アラヴィンド・アヴィガ",
+      "author": "アラヴィンド・アディガ",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163275604",
+      "isbn10": "4163275606",
+      "publishedDate": "2009-02-15",
+      "pageCount": 320,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.books.or.jp/book-details/9784163275604"
     },
     {
       "id": "booker-2009-1",
-      "title": "ウルフホール",
+      "title": "ウルフ・ホール 上",
       "subtitle": null,
       "author": "ヒラリー・マンテル",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152092052",
+      "isbn10": "415209205X",
+      "publishedDate": "2011-07",
+      "pageCount": 492,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://library.city.yamato.kanagawa.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1000000774304"
     },
     {
       "id": "booker-2011-1",
@@ -121,13 +121,13 @@
       "subtitle": null,
       "author": "ジュリアン・バーンズ",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784105900991",
+      "isbn10": "4105900994",
+      "publishedDate": "2012-12-21",
+      "pageCount": 192,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shinchosha.co.jp/book/590099/"
     },
     {
       "id": "booker-2012-1",
@@ -135,27 +135,27 @@
       "subtitle": null,
       "author": "ヒラリー・マンテル",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152094001",
+      "isbn10": "4152094001",
+      "publishedDate": "2013-09",
+      "pageCount": 604,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://library.city.yamato.kanagawa.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1001000203763"
     },
     {
       "id": "booker-2013-1",
       "title": "ルミナリーズ",
       "subtitle": null,
-      "author": "エレノア・カットン",
+      "author": "エレノア・キャトン",
       "publisher": "岩波書店",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784000256025",
+      "isbn10": "4000256025",
+      "publishedDate": "2022-11-28",
+      "pageCount": 748,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hanmoto.com/bd/isbn/9784000256025"
     },
     {
       "id": "booker-2014-1",
@@ -163,13 +163,13 @@
       "subtitle": null,
       "author": "リチャード・フラナガン",
       "publisher": "白水社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784560096291",
+      "isbn10": "4560096295",
+      "publishedDate": "2018-05-26",
+      "pageCount": 454,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hanmoto.com/bd/isbn/9784560096291"
     },
     {
       "id": "booker-2015-1",
@@ -177,13 +177,13 @@
       "subtitle": null,
       "author": "マーロン・ジェイムズ",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152098672",
+      "isbn10": "4152098678",
+      "publishedDate": "2019-06-20",
+      "pageCount": 720,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hanmoto.com/bd/isbn/9784152098672"
     },
     {
       "id": "booker-2017-1",
@@ -191,13 +191,13 @@
       "subtitle": null,
       "author": "ジョージ・ソーンダーズ",
       "publisher": "河出書房新社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784309207438",
+      "isbn10": "430920743X",
+      "publishedDate": "2018-07-25",
+      "pageCount": 448,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309207438/"
     },
     {
       "id": "booker-2018-1",
@@ -205,13 +205,13 @@
       "subtitle": null,
       "author": "アンナ・バーンズ",
       "publisher": "河出書房新社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784309208138",
+      "isbn10": "4309208134",
+      "publishedDate": "2020-12-01",
+      "pageCount": 400,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309208138/"
     },
     {
       "id": "booker-2019-1",
@@ -219,13 +219,13 @@
       "subtitle": null,
       "author": "マーガレット・アトウッド",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152099709",
+      "isbn10": "4152099704",
+      "publishedDate": "2020-10-01",
+      "pageCount": 600,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209970/"
     },
     {
       "id": "booker-2019-2",
@@ -233,13 +233,13 @@
       "subtitle": null,
       "author": "バーナディン・エヴァリスト",
       "publisher": "白水社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784560093665",
+      "isbn10": "4560093660",
+      "publishedDate": "2023-10-03",
+      "pageCount": 526,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hanmoto.com/bd/isbn/9784560093665"
     },
     {
       "id": "booker-2020-1",
@@ -247,13 +247,13 @@
       "subtitle": null,
       "author": "ダグラス・スチュアート",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152101259",
+      "isbn10": "4152101253",
+      "publishedDate": "2022-04-20",
+      "pageCount": 616,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210125/"
     },
     {
       "id": "booker-2021-1",
@@ -261,27 +261,27 @@
       "subtitle": null,
       "author": "デイモン・ガルガット",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152103390",
+      "isbn10": "4152103396",
+      "publishedDate": "2024-06-19",
+      "pageCount": 336,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hanmoto.com/bd/isbn/9784152103390"
     },
     {
       "id": "booker-2022-1",
-      "title": "マーリ・アルメイダの七つの月",
+      "title": "マーリ・アルメイダの七つの月 上",
       "subtitle": null,
       "author": "シェハン・カルナティラカ",
       "publisher": "河出書房新社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784309208954",
+      "isbn10": "4309208959",
+      "publishedDate": "2023-12-26",
+      "pageCount": 288,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309208954/"
     },
     {
       "id": "booker-2023-1",
@@ -289,13 +289,13 @@
       "subtitle": null,
       "author": "ポール・リンチ",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152105141",
+      "isbn10": "4152105143",
+      "publishedDate": "2026-05-01",
+      "pageCount": 360,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210514/"
     },
     {
       "id": "booker-2024-1",
@@ -303,13 +303,13 @@
       "subtitle": "ある一日の16回の夜明け",
       "author": "サマンサ・ハーヴィー",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152105332",
+      "isbn10": "415210533X",
+      "publishedDate": "2026-07-24",
+      "pageCount": 224,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hanmoto.com/bd/isbn/9784152105332"
     }
   ],
   "region": "JP"

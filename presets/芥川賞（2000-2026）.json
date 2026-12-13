@@ -1,7 +1,7 @@
 {
   "id": "jp.akutagawa.2000-2026",
   "title": "芥川賞（2000–2026）",
-  "description": "芥川龍之介賞は新進作家の純文学作品を対象とする文学賞である。2000年上半期から2026年上半期までの受賞作品を受賞期順に収録する。該当作なしの回は除く。単行本の正式書名・版の未確認項目は未設定。 書誌・収録範囲の照合途中のデータであり、確定版ではない。",
+  "description": "芥川龍之介賞は日本文学振興会が主催する、新進作家による純文学作品を対象とした文学賞である。2000年上半期から2026年上半期までの受賞作品を収録する。",
   "books": [
     {
       "id": "akutagawa-2000-1",
@@ -9,13 +9,13 @@
       "subtitle": null,
       "author": "松浦寿輝",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062103794",
+      "isbn10": "4062103796",
+      "publishedDate": "2000-07-28",
+      "pageCount": 152,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000180233"
     },
     {
       "id": "akutagawa-2000-2",
@@ -23,13 +23,13 @@
       "subtitle": null,
       "author": "町田康",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163193304",
+      "isbn10": "4163193308",
+      "publishedDate": "2000-07",
+      "pageCount": 188,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.lib.chigasaki.kanagawa.jp/TOSHOW/asp/WwShousaiKen.aspx?FCode=29579"
     },
     {
       "id": "akutagawa-2000-3",
@@ -37,13 +37,13 @@
       "subtitle": null,
       "author": "堀江敏幸",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062106351",
+      "isbn10": "4062106353",
+      "publishedDate": "2001-02-08",
+      "pageCount": 168,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000180484"
     },
     {
       "id": "akutagawa-2000-4",
@@ -51,13 +51,13 @@
       "subtitle": null,
       "author": "青来有一",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163198903",
+      "isbn10": "4163198903",
+      "publishedDate": "2001-02-20",
+      "pageCount": 320,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163198903"
     },
     {
       "id": "akutagawa-2001-1",
@@ -65,13 +65,13 @@
       "subtitle": null,
       "author": "玄侑宗久",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163205007",
+      "isbn10": "4163205004",
+      "publishedDate": "2001-08-30",
+      "pageCount": 173,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://genyu-sokyu.com/book/010830cyuinnohana"
     },
     {
       "id": "akutagawa-2001-2",
@@ -79,13 +79,13 @@
       "subtitle": null,
       "author": "長嶋有",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163206509",
+      "isbn10": "4163206507",
+      "publishedDate": "2002-02",
+      "pageCount": 168,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163206509"
     },
     {
       "id": "akutagawa-2002-1",
@@ -93,13 +93,13 @@
       "subtitle": null,
       "author": "吉田修一",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163211800",
+      "isbn10": "4163211802",
+      "publishedDate": "2002-08-28",
+      "pageCount": 184,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163211800"
     },
     {
       "id": "akutagawa-2002-2",
@@ -107,13 +107,13 @@
       "subtitle": null,
       "author": "大道珠貴",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163217604",
+      "isbn10": "4163217606",
+      "publishedDate": "2003-02-26",
+      "pageCount": 200,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163217604"
     },
     {
       "id": "akutagawa-2003-1",
@@ -121,13 +121,13 @@
       "subtitle": null,
       "author": "吉村萬壱",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163223407",
+      "isbn10": "4163223401",
+      "publishedDate": "2003-08-30",
+      "pageCount": 144,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163223407"
     },
     {
       "id": "akutagawa-2003-2",
@@ -135,13 +135,13 @@
       "subtitle": null,
       "author": "綿矢りさ",
       "publisher": "河出書房新社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784309015705",
+      "isbn10": "4309015700",
+      "publishedDate": "2003-08",
+      "pageCount": 142,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309015705"
     },
     {
       "id": "akutagawa-2003-3",
@@ -149,13 +149,13 @@
       "subtitle": null,
       "author": "金原ひとみ",
       "publisher": "集英社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784087746839",
+      "isbn10": "4087746836",
+      "publishedDate": "2004-01-05",
+      "pageCount": 128,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-774683-9&mode=1"
     },
     {
       "id": "akutagawa-2004-1",
@@ -163,13 +163,13 @@
       "subtitle": null,
       "author": "モブ・ノリオ",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163234601",
+      "isbn10": "4163234608",
+      "publishedDate": "2004-08",
+      "pageCount": 106,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.library.pref.ishikawa.lg.jp/shosho/detail/bib/1009910558188"
     },
     {
       "id": "akutagawa-2004-2",
@@ -177,13 +177,13 @@
       "subtitle": null,
       "author": "阿部和重",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062127936",
+      "isbn10": "4062127938",
+      "publishedDate": "2005-02-02",
+      "pageCount": 210,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000182594"
     },
     {
       "id": "akutagawa-2005-1",
@@ -191,13 +191,13 @@
       "subtitle": null,
       "author": "中村文則",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784104588046",
+      "isbn10": "4104588040",
+      "publishedDate": "2005-07",
+      "pageCount": 140,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ci.nii.ac.jp/ncid/BA72814656"
     },
     {
       "id": "akutagawa-2005-2",
@@ -205,13 +205,13 @@
       "subtitle": null,
       "author": "絲山秋子",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163248509",
+      "isbn10": "4163248501",
+      "publishedDate": "2006-02-24",
+      "pageCount": 112,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hanmoto.com/bd/isbn/9784163248509"
     },
     {
       "id": "akutagawa-2006-1",
@@ -219,13 +219,13 @@
       "subtitle": null,
       "author": "伊藤たかみ",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163254005",
+      "isbn10": "4163254005",
+      "publishedDate": "2006-08-29",
+      "pageCount": 128,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163254005"
     },
     {
       "id": "akutagawa-2006-2",
@@ -233,13 +233,13 @@
       "subtitle": null,
       "author": "青山七恵",
       "publisher": "河出書房新社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784309018089",
+      "isbn10": "4309018084",
+      "publishedDate": "2007-02-16",
+      "pageCount": 176,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309018089/"
     },
     {
       "id": "akutagawa-2007-1",
@@ -247,13 +247,13 @@
       "subtitle": null,
       "author": "諏訪哲史",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062142144",
+      "isbn10": "4062142147",
+      "publishedDate": "2007-07",
+      "pageCount": 189,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.library.yachiyo.chiba.jp/TOSHOW/asp/WwShousaiKen.aspx?FCode=702537"
     },
     {
       "id": "akutagawa-2007-2",
@@ -261,13 +261,13 @@
       "subtitle": null,
       "author": "川上未映子",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163270104",
+      "isbn10": "4163270108",
+      "publishedDate": "2008-02",
+      "pageCount": 138,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009276989"
     },
     {
       "id": "akutagawa-2008-1",
@@ -275,13 +275,13 @@
       "subtitle": null,
       "author": "楊逸",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163273600",
+      "isbn10": "4163273603",
+      "publishedDate": "2008-07",
+      "pageCount": 150,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://tosho.nishi.or.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000229630"
     },
     {
       "id": "akutagawa-2008-2",
@@ -289,13 +289,13 @@
       "subtitle": null,
       "author": "津村記久子",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062152877",
+      "isbn10": "4062152878",
+      "publishedDate": "2009-02",
+      "pageCount": 186,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacTifTilListToTifTilDetailAction.do?tilcod=1000011802391&urlNotFlag=1"
     },
     {
       "id": "akutagawa-2009-1",
@@ -303,13 +303,13 @@
       "subtitle": null,
       "author": "磯崎憲一郎",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103177111",
+      "isbn10": "410317711X",
+      "publishedDate": "2009-07",
+      "pageCount": 142,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1000011906029"
     },
     {
       "id": "akutagawa-2010-1",
@@ -317,13 +317,13 @@
       "subtitle": null,
       "author": "赤染晶子",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103276616",
+      "isbn10": "4103276614",
+      "publishedDate": "2010-07",
+      "pageCount": 121,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://tosho.nishi.or.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000438905"
     },
     {
       "id": "akutagawa-2010-2",
@@ -331,13 +331,13 @@
       "subtitle": null,
       "author": "西村賢太",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103032328",
+      "isbn10": "4103032324",
+      "publishedDate": "2011-01",
+      "pageCount": 152,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shinchosha.co.jp/book/303232/"
     },
     {
       "id": "akutagawa-2010-3",
@@ -345,13 +345,13 @@
       "subtitle": null,
       "author": "朝吹真理子",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103284628",
+      "isbn10": "4103284625",
+      "publishedDate": "2011-01",
+      "pageCount": 144,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shinchosha.co.jp/book/328462/"
     },
     {
       "id": "akutagawa-2011-1",
@@ -359,13 +359,13 @@
       "subtitle": null,
       "author": "田中慎弥",
       "publisher": "集英社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784087714470",
+      "isbn10": "4087714470",
+      "publishedDate": "2012-01",
+      "pageCount": 140,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://tosho.nishi.or.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000636098"
     },
     {
       "id": "akutagawa-2011-2",
@@ -373,13 +373,13 @@
       "subtitle": null,
       "author": "円城塔",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062175616",
+      "isbn10": "4062175614",
+      "publishedDate": "2012-01-28",
+      "pageCount": 178,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000187320"
     },
     {
       "id": "akutagawa-2012-1",
@@ -387,13 +387,13 @@
       "subtitle": null,
       "author": "鹿島田真希",
       "publisher": "河出書房新社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784309021225",
+      "isbn10": "4309021220",
+      "publishedDate": "2012-07-10",
+      "pageCount": 160,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309021225/"
     },
     {
       "id": "akutagawa-2012-2",
@@ -401,13 +401,13 @@
       "subtitle": null,
       "author": "黒田夏子",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163820002",
+      "isbn10": "4163820000",
+      "publishedDate": "2013-01-22",
+      "pageCount": 128,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163820002"
     },
     {
       "id": "akutagawa-2013-1",
@@ -415,13 +415,13 @@
       "subtitle": null,
       "author": "藤野可織",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103345114",
+      "isbn10": "410334511X",
+      "publishedDate": "2013-07",
+      "pageCount": 125,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://tosho.nishi.or.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000790025"
     },
     {
       "id": "akutagawa-2013-2",
@@ -429,13 +429,13 @@
       "subtitle": null,
       "author": "小山田浩子",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103336426",
+      "isbn10": "4103336420",
+      "publishedDate": "2014-01",
+      "pageCount": 160,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shinchosha.co.jp/book/333642/"
     },
     {
       "id": "akutagawa-2014-1",
@@ -443,13 +443,13 @@
       "subtitle": null,
       "author": "柴崎友香",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163901015",
+      "isbn10": "4163901019",
+      "publishedDate": "2014-07",
+      "pageCount": 141,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://opac.libnet.pref.okayama.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009811812178"
     },
     {
       "id": "akutagawa-2014-2",
@@ -457,13 +457,13 @@
       "subtitle": null,
       "author": "小野正嗣",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062192927",
+      "isbn10": "4062192926",
+      "publishedDate": "2014-12-16",
+      "pageCount": 226,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000189034"
     },
     {
       "id": "akutagawa-2015-1",
@@ -471,13 +471,13 @@
       "subtitle": null,
       "author": "又吉直樹",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163902302",
+      "isbn10": "4163902309",
+      "publishedDate": "2015-03",
+      "pageCount": 152,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163902302"
     },
     {
       "id": "akutagawa-2015-2",
@@ -485,13 +485,13 @@
       "subtitle": null,
       "author": "羽田圭介",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163903408",
+      "isbn10": "4163903402",
+      "publishedDate": "2015-08",
+      "pageCount": 128,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hanmoto.com/bd/isbn/9784163903408"
     },
     {
       "id": "akutagawa-2015-3",
@@ -499,13 +499,13 @@
       "subtitle": null,
       "author": "本谷有希子",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062199001",
+      "isbn10": "4062199009",
+      "publishedDate": "2016-01-21",
+      "pageCount": 170,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000189633"
     },
     {
       "id": "akutagawa-2015-4",
@@ -513,13 +513,13 @@
       "subtitle": null,
       "author": "滝口悠生",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163904122",
+      "isbn10": "4163904123",
+      "publishedDate": "2016-01",
+      "pageCount": 152,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163904122"
     },
     {
       "id": "akutagawa-2016-1",
@@ -527,13 +527,13 @@
       "subtitle": null,
       "author": "村田沙耶香",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163906188",
+      "isbn10": "4163906185",
+      "publishedDate": "2016-07",
+      "pageCount": 151,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I027486285"
     },
     {
       "id": "akutagawa-2016-2",
@@ -541,13 +541,13 @@
       "subtitle": null,
       "author": "山下澄人",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103503613",
+      "isbn10": "4103503610",
+      "publishedDate": "2016-10",
+      "pageCount": 168,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shinchosha.co.jp/book/350361/"
     },
     {
       "id": "akutagawa-2017-1",
@@ -555,13 +555,13 @@
       "subtitle": null,
       "author": "沼田真佑",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163907284",
+      "isbn10": "4163907289",
+      "publishedDate": "2017-07",
+      "pageCount": 94,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.library.pref.ishikawa.lg.jp/shosho/detail/bib/1000001062224"
     },
     {
       "id": "akutagawa-2017-2",
@@ -569,13 +569,13 @@
       "subtitle": null,
       "author": "石井遊佳",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103515319",
+      "isbn10": "4103515317",
+      "publishedDate": "2018-01",
+      "pageCount": 125,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://tosho.nishi.or.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000001238996"
     },
     {
       "id": "akutagawa-2017-3",
@@ -583,13 +583,13 @@
       "subtitle": null,
       "author": "若竹千佐子",
       "publisher": "河出書房新社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784309026374",
+      "isbn10": "4309026370",
+      "publishedDate": "2017-11-17",
+      "pageCount": 168,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309026374/"
     },
     {
       "id": "akutagawa-2018-1",
@@ -597,13 +597,13 @@
       "subtitle": null,
       "author": "高橋弘希",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163908731",
+      "isbn10": "4163908730",
+      "publishedDate": "2018-07",
+      "pageCount": 120,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail.do?bibid=1153213732&lang=ja"
     },
     {
       "id": "akutagawa-2018-2",
@@ -611,13 +611,13 @@
       "subtitle": null,
       "author": "上田岳弘",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065143476",
+      "isbn10": "4065143470",
+      "publishedDate": "2019-01",
+      "pageCount": 136,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://tosho.nishi.or.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000001344396"
     },
     {
       "id": "akutagawa-2018-3",
@@ -625,13 +625,13 @@
       "subtitle": null,
       "author": "町屋良平",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103522713",
+      "isbn10": "4103522712",
+      "publishedDate": "2019-01-30",
+      "pageCount": 144,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hanmoto.com/bd/isbn/9784103522713"
     },
     {
       "id": "akutagawa-2019-1",
@@ -639,13 +639,13 @@
       "subtitle": null,
       "author": "今村夏子",
       "publisher": "朝日新聞出版",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784022516121",
+      "isbn10": "4022516127",
+      "publishedDate": "2019-06",
+      "pageCount": 158,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I029695130"
     },
     {
       "id": "akutagawa-2019-2",
@@ -653,13 +653,13 @@
       "subtitle": null,
       "author": "古川真人",
       "publisher": "集英社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784087717105",
+      "isbn10": "4087717100",
+      "publishedDate": "2020-01-24",
+      "pageCount": 152,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-771710-5"
     },
     {
       "id": "akutagawa-2020-1",
@@ -667,13 +667,13 @@
       "subtitle": null,
       "author": "高山羽根子",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103533818",
+      "isbn10": "4103533811",
+      "publishedDate": "2020-07",
+      "pageCount": 158,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://library.city.joyo.kyoto.jp/Libsearch/DocumentDetail/exeDocDetailAllViewer?ps_SyosNO=3528746"
     },
     {
       "id": "akutagawa-2020-2",
@@ -681,13 +681,13 @@
       "subtitle": null,
       "author": "遠野遥",
       "publisher": "河出書房新社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784309029054",
+      "isbn10": "4309029051",
+      "publishedDate": "2020-07-06",
+      "pageCount": 144,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309029054/"
     },
     {
       "id": "akutagawa-2020-3",
@@ -695,13 +695,13 @@
       "subtitle": null,
       "author": "宇佐見りん",
       "publisher": "河出書房新社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784309029160",
+      "isbn10": "4309029167",
+      "publishedDate": "2020-09-11",
+      "pageCount": 128,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.books.or.jp/book-details/9784309029160"
     },
     {
       "id": "akutagawa-2021-1",
@@ -709,13 +709,13 @@
       "subtitle": null,
       "author": "石沢麻依",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065241882",
+      "isbn10": "406524188X",
+      "publishedDate": "2021-07-09",
+      "pageCount": 162,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000353872"
     },
     {
       "id": "akutagawa-2021-2",
@@ -723,13 +723,13 @@
       "subtitle": null,
       "author": "李琴峰",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163913902",
+      "isbn10": "4163913904",
+      "publishedDate": "2021-06-25",
+      "pageCount": 192,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163913902"
     },
     {
       "id": "akutagawa-2021-3",
@@ -737,13 +737,13 @@
       "subtitle": null,
       "author": "砂川文次",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065273654",
+      "isbn10": "406527365X",
+      "publishedDate": "2022-01-26",
+      "pageCount": 170,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000363291"
     },
     {
       "id": "akutagawa-2022-1",
@@ -751,13 +751,13 @@
       "subtitle": null,
       "author": "高瀬隼子",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065274095",
+      "isbn10": "4065274095",
+      "publishedDate": "2022-03-24",
+      "pageCount": 162,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000363638"
     },
     {
       "id": "akutagawa-2022-2",
@@ -765,13 +765,13 @@
       "subtitle": null,
       "author": "井戸川射子",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065296837",
+      "isbn10": "4065296838",
+      "publishedDate": "2022-11",
+      "pageCount": 135,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://tosho.nishi.or.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000001702814"
     },
     {
       "id": "akutagawa-2022-3",
@@ -779,13 +779,13 @@
       "subtitle": null,
       "author": "佐藤厚志",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103541127",
+      "isbn10": "4103541121",
+      "publishedDate": "2023-01-19",
+      "pageCount": 160,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shinchosha.co.jp/book/354112/"
     },
     {
       "id": "akutagawa-2023-1",
@@ -793,13 +793,13 @@
       "subtitle": null,
       "author": "市川沙央",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163917122",
+      "isbn10": "4163917128",
+      "publishedDate": "2023-06",
+      "pageCount": 93,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000038-I4555056"
     },
     {
       "id": "akutagawa-2023-2",
@@ -807,13 +807,13 @@
       "subtitle": null,
       "author": "九段理江",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103555117",
+      "isbn10": "4103555114",
+      "publishedDate": "2024-01-15",
+      "pageCount": 144,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hanmoto.com/bd/isbn/9784103555117"
     },
     {
       "id": "akutagawa-2024-1",
@@ -821,13 +821,13 @@
       "subtitle": null,
       "author": "朝比奈秋",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103557319",
+      "isbn10": "4103557311",
+      "publishedDate": "2024-07-12",
+      "pageCount": 144,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shinchosha.co.jp/book/355731/"
     },
     {
       "id": "akutagawa-2024-2",
@@ -835,13 +835,13 @@
       "subtitle": null,
       "author": "松永K三蔵",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065369609",
+      "isbn10": "4065369606",
+      "publishedDate": "2024-07-29",
+      "pageCount": 168,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000398207"
     },
     {
       "id": "akutagawa-2024-3",
@@ -849,13 +849,13 @@
       "subtitle": null,
       "author": "安堂ホセ",
       "publisher": "河出書房新社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784309039282",
+      "isbn10": "4309039286",
+      "publishedDate": "2024-11-01",
+      "pageCount": 160,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kawade.co.jp/sp/isbn/9784309039282/"
     },
     {
       "id": "akutagawa-2024-4",
@@ -863,13 +863,13 @@
       "subtitle": null,
       "author": "鈴木結生",
       "publisher": "朝日新聞出版",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784022520395",
+      "isbn10": "4022520396",
+      "publishedDate": "2025-01-15",
+      "pageCount": 192,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://publications.asahi.com/product/25150.html"
     },
     {
       "id": "akutagawa-2025-1",
@@ -877,13 +877,13 @@
       "subtitle": null,
       "author": "鳥山まこと",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065412275",
+      "isbn10": "4065412277",
+      "publishedDate": "2025-10-23",
+      "pageCount": 144,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000419253"
     },
     {
       "id": "akutagawa-2025-2",
@@ -891,13 +891,13 @@
       "subtitle": null,
       "author": "畠山丑雄",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784103567516",
+      "isbn10": "4103567511",
+      "publishedDate": "2026-01",
+      "pageCount": 144,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shinchosha.co.jp/book/356751/"
     },
     {
       "id": "akutagawa-2026-1",
@@ -905,13 +905,13 @@
       "subtitle": null,
       "author": "小砂川チト",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784065441121",
+      "isbn10": "4065441129",
+      "publishedDate": "2026-07-09",
+      "pageCount": 160,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000428611"
     }
   ],
   "region": "JP"

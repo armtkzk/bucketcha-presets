@@ -1,7 +1,7 @@
 {
   "id": "jp.honya-translation.2012-2026",
   "title": "本屋大賞 翻訳小説部門（2012–2026）",
-  "description": "本屋大賞の翻訳小説部門で2012年から2026年までに第1位となった作品を収録する。日本語翻訳版を対象とする。 書誌・収録範囲の照合途中のデータであり、確定版ではない。",
+  "description": "本屋大賞の翻訳小説部門は、日本で刊行された翻訳小説を対象に、書店員の投票によって第1位を選出する。本コレクションには、2012年から2026年までの第1位全15作品を収録している。書誌情報は受賞対象となった日本語紙書籍に準拠し、複数巻で構成される作品は第1巻を代表として採用する。",
   "books": [
     {
       "id": "honya-translation-2012-1",
@@ -9,13 +9,13 @@
       "subtitle": null,
       "author": "フェルディナント・フォン・シーラッハ",
       "publisher": "東京創元社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784488013363",
+      "isbn10": "4488013368",
+      "publishedDate": "2011-06-15",
+      "pageCount": 220,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488013363"
     },
     {
       "id": "honya-translation-2013-1",
@@ -23,13 +23,13 @@
       "subtitle": null,
       "author": "テア・オブレヒト",
       "publisher": "新潮社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784105900960",
+      "isbn10": "410590096X",
+      "publishedDate": "2012-08",
+      "pageCount": 382,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.lib.city.minato.tokyo.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1000001082248"
     },
     {
       "id": "honya-translation-2014-1",
@@ -39,8 +39,8 @@
       "publisher": "東京創元社",
       "isbn13": "9784488016555",
       "isbn10": "4488016553",
-      "publishedDate": null,
-      "pageCount": null,
+      "publishedDate": "2013-06-28",
+      "pageCount": 394,
       "bookDescription": null,
       "coverImageURL": null,
       "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488016555"
@@ -51,13 +51,13 @@
       "subtitle": null,
       "author": "ピエール・ルメートル",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784167901967",
+      "isbn10": "416790196X",
+      "publishedDate": "2014-09-02",
+      "pageCount": 464,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167901967"
     },
     {
       "id": "honya-translation-2016-1",
@@ -67,11 +67,11 @@
       "publisher": "早川書房",
       "isbn13": "9784152095701",
       "isbn10": "4152095709",
-      "publishedDate": "2015-10",
+      "publishedDate": "2015-10-22",
       "pageCount": 328,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": "https://www.books.or.jp/book-details/9784152095701"
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000113789/"
     },
     {
       "id": "honya-translation-2017-1",
@@ -81,8 +81,8 @@
       "publisher": "新潮社",
       "isbn13": "9784105069919",
       "isbn10": "4105069918",
-      "publishedDate": "2016-06",
-      "pageCount": null,
+      "publishedDate": "2016-06-30",
+      "pageCount": 176,
       "bookDescription": null,
       "coverImageURL": null,
       "sourceURL": "https://www.shinchosha.co.jp/book/506991/"
@@ -93,23 +93,23 @@
       "subtitle": "深紅色の少女",
       "author": "ステファニー・ガーバー",
       "publisher": "キノブックス",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784908059773",
+      "isbn10": "4908059772",
+      "publishedDate": "2017-08-22",
+      "pageCount": 407,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kinokuniya.co.jp/f/dsg-01-9784908059773"
     },
     {
       "id": "honya-translation-2019-1",
-      "title": "カササギ殺人事件 上",
+      "title": "カササギ殺人事件〈上〉",
       "subtitle": null,
       "author": "アンソニー・ホロヴィッツ",
       "publisher": "東京創元社",
       "isbn13": "9784488265076",
       "isbn10": "4488265073",
-      "publishedDate": "2018-09",
+      "publishedDate": "2018-09-28",
       "pageCount": 360,
       "bookDescription": null,
       "coverImageURL": null,
@@ -121,13 +121,13 @@
       "subtitle": null,
       "author": "ソン・ウォンピョン",
       "publisher": "祥伝社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784396635688",
+      "isbn10": "4396635680",
+      "publishedDate": "2019-07",
+      "pageCount": 267,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.books.or.jp/book-details/9784396635688"
     },
     {
       "id": "honya-translation-2021-1",
@@ -137,7 +137,7 @@
       "publisher": "早川書房",
       "isbn13": "9784152099198",
       "isbn10": "4152099194",
-      "publishedDate": "2020-03",
+      "publishedDate": "2020-03-05",
       "pageCount": 512,
       "bookDescription": null,
       "coverImageURL": null,
@@ -149,13 +149,13 @@
       "subtitle": null,
       "author": "ソン・ウォンピョン",
       "publisher": "祥伝社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784396636128",
+      "isbn10": "4396636121",
+      "publishedDate": "2021-08-11",
+      "pageCount": 298,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hanmoto.com/bd/isbn/9784396636128"
     },
     {
       "id": "honya-translation-2023-1",
@@ -163,13 +163,13 @@
       "subtitle": null,
       "author": "クリス・ウィタカー",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152101570",
+      "isbn10": "4152101571",
+      "publishedDate": "2022-08-17",
+      "pageCount": 520,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210157/"
     },
     {
       "id": "honya-translation-2024-1",
@@ -177,13 +177,13 @@
       "subtitle": null,
       "author": "ファン・ボルム",
       "publisher": "集英社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784087735246",
+      "isbn10": "4087735249",
+      "publishedDate": "2023-09-26",
+      "pageCount": 368,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.shueisha.co.jp/books/items/contents.html?jdcn=08773524948903000000"
     },
     {
       "id": "honya-translation-2025-1",
@@ -193,8 +193,8 @@
       "publisher": "早川書房",
       "isbn13": "9784152103499",
       "isbn10": "4152103493",
-      "publishedDate": null,
-      "pageCount": null,
+      "publishedDate": "2024-09-04",
+      "pageCount": 448,
       "bookDescription": null,
       "coverImageURL": null,
       "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210349/"
@@ -207,8 +207,8 @@
       "publisher": "講談社",
       "isbn13": "9784065354162",
       "isbn10": "4065354161",
-      "publishedDate": null,
-      "pageCount": null,
+      "publishedDate": "2025-09-18",
+      "pageCount": 416,
       "bookDescription": null,
       "coverImageURL": null,
       "sourceURL": "https://www.kodansha.co.jp/book/products/0000388937"

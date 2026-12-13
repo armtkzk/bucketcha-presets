@@ -1,7 +1,7 @@
 {
   "id": "jp.edgar-best-novel.2000-2026",
   "title": "エドガー賞 長編部門 日本語版（2000–2026）",
-  "description": "米国推理作家協会のエドガー賞最優秀長編賞の2000年から2026年までの受賞作のうち、日本語版の収録候補を収録する。 書誌・収録範囲の照合途中のデータであり、確定版ではない。",
+  "description": "エドガー賞は、アメリカ探偵作家クラブが主催するミステリ文学賞である。2000年から2026年の最優秀長編賞受賞作のうち、日本語版が刊行された作品を収録する。複数巻の作品は第1巻を採用する。",
   "books": [
     {
       "id": "edgar-best-novel-2000-1",
@@ -9,13 +9,13 @@
       "subtitle": null,
       "author": "ジャン・バーク",
       "publisher": "講談社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784062734714",
+      "isbn10": "4062734710",
+      "publishedDate": "2002-06",
+      "pageCount": 377,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://kuma9n-library.seesaa.net/article/451271286.html"
     },
     {
       "id": "edgar-best-novel-2001-1",
@@ -23,13 +23,13 @@
       "subtitle": null,
       "author": "ジョー・R・ランズデール",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152083760",
+      "isbn10": "415208376X",
+      "publishedDate": "2001-11-15",
+      "pageCount": 303,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.rakuten.co.jp/rb/1390775/"
     },
     {
       "id": "edgar-best-novel-2002-1",
@@ -37,13 +37,13 @@
       "subtitle": null,
       "author": "T・ジェファーソン・パーカー",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152084477",
+      "isbn10": "4152084472",
+      "publishedDate": "2002-10",
+      "pageCount": 397,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://library.kobegakuin.ac.jp/iwjs0004opc/ctlsrh.do?locale=ja&ncid=BA59676478&search_mode=detail&tab_num=0"
     },
     {
       "id": "edgar-best-novel-2003-1",
@@ -51,13 +51,13 @@
       "subtitle": null,
       "author": "S・J・ローザン",
       "publisher": "東京創元社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784488153090",
+      "isbn10": "4488153097",
+      "publishedDate": "2008-06-27",
+      "pageCount": 590,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488153090/"
     },
     {
       "id": "edgar-best-novel-2004-1",
@@ -65,13 +65,13 @@
       "subtitle": null,
       "author": "イアン・ランキン",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784150017286",
+      "isbn10": "415001728X",
+      "publishedDate": "2003-04",
+      "pageCount": 516,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.kinokuniya.co.jp/f/dsg-01-9784150017286"
     },
     {
       "id": "edgar-best-novel-2005-1",
@@ -79,13 +79,13 @@
       "subtitle": null,
       "author": "T・ジェファーソン・パーカー",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784152086761",
+      "isbn10": "4152086769",
+      "publishedDate": "2005-10",
+      "pageCount": 408,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.e-hon.ne.jp/bec/SA/Detail?Action_id=121&Sza_id=F2&refShinCode=0100000000000031605588"
     },
     {
       "id": "edgar-best-novel-2006-1",
@@ -93,13 +93,13 @@
       "subtitle": null,
       "author": "ジェス・ウォルター",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
+      "isbn13": "9784151766510",
+      "isbn10": "4151766510",
+      "publishedDate": "2006-12",
       "pageCount": null,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ameqland.sakura.ne.jp/sfw/walter.htm"
     },
     {
       "id": "edgar-best-novel-2007-1",
@@ -107,13 +107,13 @@
       "subtitle": null,
       "author": "ジェイソン・グッドウィン",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784151775017",
+      "isbn10": "4151775013",
+      "publishedDate": "2008-01",
+      "pageCount": 552,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009241431"
     },
     {
       "id": "edgar-best-novel-2008-1",
@@ -121,13 +121,13 @@
       "subtitle": null,
       "author": "ジョン・ハート",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784151767029",
+      "isbn10": "4151767029",
+      "publishedDate": "2009-02-06",
+      "pageCount": 576,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000433102/"
     },
     {
       "id": "edgar-best-novel-2009-1",
@@ -135,13 +135,13 @@
       "subtitle": null,
       "author": "C・J・ボックス",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784151779015",
+      "isbn10": "4151779019",
+      "publishedDate": "2008-08-21",
+      "pageCount": 554,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.netoff.co.jp/detail/0010708600/"
     },
     {
       "id": "edgar-best-novel-2010-1",
@@ -149,13 +149,13 @@
       "subtitle": null,
       "author": "ジョン・ハート",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784151767036",
+      "isbn10": "4151767037",
+      "publishedDate": "2010-04-09",
+      "pageCount": 368,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000433103/"
     },
     {
       "id": "edgar-best-novel-2011-1",
@@ -163,13 +163,13 @@
       "subtitle": null,
       "author": "スティーヴ・ハミルトン",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784150018542",
+      "isbn10": "4150018545",
+      "publishedDate": "2011-12-08",
+      "pageCount": 432,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000211854/"
     },
     {
       "id": "edgar-best-novel-2012-1",
@@ -177,41 +177,41 @@
       "subtitle": null,
       "author": "モー・ヘイダー",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784150018665",
+      "isbn10": "4150018669",
+      "publishedDate": "2012-12",
+      "pageCount": 494,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://tower.jp/item/6045902"
     },
     {
       "id": "edgar-best-novel-2013-1",
       "title": "夜に生きる",
       "subtitle": null,
       "author": "デニス・ルヘイン",
-      "publisher": null,
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "publisher": "早川書房",
+      "isbn13": "9784150018696",
+      "isbn10": "4150018693",
+      "publishedDate": "2013-03",
+      "pageCount": 484,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail.do?bibid=1113029611&lang=ja"
     },
     {
       "id": "edgar-best-novel-2014-1",
       "title": "ありふれた祈り",
       "subtitle": null,
-      "author": "ウィリアム・K・クルーガー",
+      "author": "ウィリアム・ケント・クルーガー",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784150018900",
+      "isbn10": "4150018901",
+      "publishedDate": "2014-12",
+      "pageCount": 398,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.rakuten.co.jp/rb/13050299/"
     },
     {
       "id": "edgar-best-novel-2015-1",
@@ -219,13 +219,27 @@
       "subtitle": null,
       "author": "スティーヴン・キング",
       "publisher": "文藝春秋",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784163905167",
+      "isbn10": "4163905162",
+      "publishedDate": "2016-08-22",
+      "pageCount": 360,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163905167"
+    },
+    {
+      "id": "edgar-best-novel-2016-1",
+      "title": "地中の記憶",
+      "subtitle": null,
+      "author": "ローリー・ロイ",
+      "publisher": "早川書房",
+      "isbn13": "9784150019174",
+      "isbn10": "4150019177",
+      "publishedDate": "2017-03",
+      "pageCount": 370,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://ci.nii.ac.jp/ncid/BB23751535"
     },
     {
       "id": "edgar-best-novel-2017-1",
@@ -233,13 +247,13 @@
       "subtitle": null,
       "author": "ノア・ホーリー",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784150019211",
+      "isbn10": "4150019215",
+      "publishedDate": "2017-07-06",
+      "pageCount": 506,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.lib.city.minato.tokyo.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1000001639671"
     },
     {
       "id": "edgar-best-novel-2018-1",
@@ -247,13 +261,27 @@
       "subtitle": null,
       "author": "アッティカ・ロック",
       "publisher": "早川書房",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784150019389",
+      "isbn10": "415001938X",
+      "publishedDate": "2018-12-06",
+      "pageCount": 368,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000211938/"
+    },
+    {
+      "id": "edgar-best-novel-2019-1",
+      "title": "流れは、いつか海へと",
+      "subtitle": null,
+      "author": "ウォルター・モズリイ",
+      "publisher": "早川書房",
+      "isbn13": "9784150019501",
+      "isbn10": "4150019509",
+      "publishedDate": "2019-12",
+      "pageCount": 320,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://books.rakuten.co.jp/rb/16092837/"
     },
     {
       "id": "edgar-best-novel-2020-1",
@@ -261,13 +289,83 @@
       "subtitle": null,
       "author": "エリー・グリフィス",
       "publisher": "東京創元社",
-      "isbn13": null,
-      "isbn10": null,
-      "publishedDate": null,
-      "pageCount": null,
+      "isbn13": "9784488170035",
+      "isbn10": "448817003X",
+      "publishedDate": "2021-07-21",
+      "pageCount": 510,
       "bookDescription": null,
       "coverImageURL": null,
-      "sourceURL": null
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488170035/"
+    },
+    {
+      "id": "edgar-best-novel-2021-1",
+      "title": "ブート・バザールの少年探偵",
+      "subtitle": null,
+      "author": "ディーパ・アーナパーラ",
+      "publisher": "早川書房",
+      "isbn13": "9784151845512",
+      "isbn10": "4151845518",
+      "publishedDate": "2021-04-14",
+      "pageCount": 544,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000448701/"
+    },
+    {
+      "id": "edgar-best-novel-2022-1",
+      "title": "真珠湾の冬",
+      "subtitle": null,
+      "author": "ジェイムズ・ケストレル",
+      "publisher": "早川書房",
+      "isbn13": "9784150019860",
+      "isbn10": "415001986X",
+      "publishedDate": "2022-12-06",
+      "pageCount": 488,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://books.rakuten.co.jp/rb/17317041/"
+    },
+    {
+      "id": "edgar-best-novel-2023-1",
+      "title": "死刑執行のノート",
+      "subtitle": null,
+      "author": "ダニヤ・クカフカ",
+      "publisher": "集英社",
+      "isbn13": "9784087607871",
+      "isbn10": "4087607879",
+      "publishedDate": "2023-11",
+      "pageCount": 439,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I033146428"
+    },
+    {
+      "id": "edgar-best-novel-2024-1",
+      "title": "破れざる旗の下に",
+      "subtitle": null,
+      "author": "ジェイムズ・リー・バーク",
+      "publisher": "早川書房",
+      "isbn13": "9784152103796",
+      "isbn10": "4152103795",
+      "publishedDate": "2024-11",
+      "pageCount": 337,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.apl.pref.akita.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1009921141898"
+    },
+    {
+      "id": "edgar-best-novel-2025-1",
+      "title": "果てしない残響",
+      "subtitle": null,
+      "author": "シャーロット・ヴァッセル",
+      "publisher": "早川書房",
+      "isbn13": "9784150020231",
+      "isbn10": "415002023X",
+      "publishedDate": "2026-01-07",
+      "pageCount": 488,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.hanmoto.com/bd/isbn/9784150020231"
     }
   ],
   "region": "JP"
