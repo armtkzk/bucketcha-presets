@@ -1,0 +1,245 @@
+{
+  "shelfID": "jp.edogawa-ranpo.2000-2026",
+  "policy": "Preserve editions and all metadata except sourceURL, coverImageURL and bookDescription. URLs reviewed by Codex; extraction uses fixed code.",
+  "books": [
+    {
+      "id": "edogawa-ranpo-2000-1",
+      "isbn13": "9784062103893",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000180243",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062103893 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000180243"
+    },
+    {
+      "id": "edogawa-ranpo-2001-1",
+      "isbn13": "9784062108560",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000180696",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062108560 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000180696"
+    },
+    {
+      "id": "edogawa-ranpo-2002-1",
+      "isbn13": "9784062114585",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.kodansha.co.jp/search?keywords=9784062114585",
+      "researchResult": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062114585",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784062114585",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "edogawa-ranpo-2003-1",
+      "isbn13": "9784062120012",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000181815",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062120012 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000181815"
+    },
+    {
+      "id": "edogawa-ranpo-2003-2",
+      "isbn13": "9784062119894",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000181803",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062119894 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000181803"
+    },
+    {
+      "id": "edogawa-ranpo-2004-1",
+      "isbn13": "9784062125352",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000182340",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062125352 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000182340"
+    },
+    {
+      "id": "edogawa-ranpo-2005-1",
+      "isbn13": "9784062130554",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000182855",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062130554 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000182855"
+    },
+    {
+      "id": "edogawa-ranpo-2006-1",
+      "isbn13": "9784062135603",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000183359",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062135603 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000183359"
+    },
+    {
+      "id": "edogawa-ranpo-2006-2",
+      "isbn13": "9784062135610",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.kodansha.co.jp/search?keywords=9784062135610",
+      "researchResult": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062135610",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784062135610",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "edogawa-ranpo-2007-1",
+      "isbn13": "9784062142342",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000184025",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062142342 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000184025"
+    },
+    {
+      "id": "edogawa-ranpo-2008-1",
+      "isbn13": "9784062149181",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000184700",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062149181 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000184700"
+    },
+    {
+      "id": "edogawa-ranpo-2008-2",
+      "isbn13": "9784062149075",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.kodansha.co.jp/search?keywords=9784062149075",
+      "researchResult": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062149075",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784062149075",
+      "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784062149075"
+    },
+    {
+      "id": "edogawa-ranpo-2009-1",
+      "isbn13": "9784062157063",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000185476",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062157063 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000185476"
+    },
+    {
+      "id": "edogawa-ranpo-2010-1",
+      "isbn13": "9784062164658",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000186232",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062164658 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000186232"
+    },
+    {
+      "id": "edogawa-ranpo-2011-1",
+      "isbn13": "9784062171434",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.kodansha.co.jp/search?keywords=9784062171434",
+      "researchResult": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062171434",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784062171434",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "edogawa-ranpo-2011-2",
+      "isbn13": "9784062171328",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000186894",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062171328 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000186894"
+    },
+    {
+      "id": "edogawa-ranpo-2012-1",
+      "isbn13": "9784062178501",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000187607",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062178501 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000187607"
+    },
+    {
+      "id": "edogawa-ranpo-2013-1",
+      "isbn13": "9784062185097",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.kodansha.co.jp/search?keywords=9784062185097",
+      "researchResult": "HTTP 404: https://www.kodansha.co.jp/search?keywords=9784062185097",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784062185097",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "edogawa-ranpo-2014-1",
+      "isbn13": "9784062190947",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000188841",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062190947 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000188841"
+    },
+    {
+      "id": "edogawa-ranpo-2015-1",
+      "isbn13": "9784062196673",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000189409",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062196673 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000189409"
+    },
+    {
+      "id": "edogawa-ranpo-2016-1",
+      "isbn13": "9784062202190",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000189950",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062202190 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000189950"
+    },
+    {
+      "id": "edogawa-ranpo-2018-1",
+      "isbn13": "9784065130605",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000313539",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065130605 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000313539"
+    },
+    {
+      "id": "edogawa-ranpo-2019-1",
+      "isbn13": "9784065170977",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000324753",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065170977 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000324753"
+    },
+    {
+      "id": "edogawa-ranpo-2020-1",
+      "isbn13": "9784065211205",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000345225",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065211205 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000345225"
+    },
+    {
+      "id": "edogawa-ranpo-2021-1",
+      "isbn13": "9784065249963",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000355739",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065249963 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000355739"
+    },
+    {
+      "id": "edogawa-ranpo-2021-2",
+      "isbn13": "9784065245620",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000354630",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065245620 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000354630"
+    },
+    {
+      "id": "edogawa-ranpo-2022-1",
+      "isbn13": "9784065289204",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000368583",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065289204 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000368583"
+    },
+    {
+      "id": "edogawa-ranpo-2023-1",
+      "isbn13": "9784065289211",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000368584",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065289211 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000368584"
+    },
+    {
+      "id": "edogawa-ranpo-2024-1",
+      "isbn13": "9784065368312",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000397828",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065368312 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000397828"
+    },
+    {
+      "id": "edogawa-ranpo-2024-2",
+      "isbn13": "9784065361917",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000394028",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065361917 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000394028"
+    },
+    {
+      "id": "edogawa-ranpo-2025-1",
+      "isbn13": "9784065403303",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000416893",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065403303 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000416893"
+    },
+    {
+      "id": "edogawa-ranpo-2026-1",
+      "isbn13": "9784065440292",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000428098",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065440292 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kodansha.co.jp/book/products/0000428098"
+    }
+  ]
+}

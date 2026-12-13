@@ -1,0 +1,876 @@
+{
+  "shelfID": "jp.edogawa-ranpo.2000-2026",
+  "books": [
+    {
+      "id": "edogawa-ranpo-2000-1",
+      "title": "脳男",
+      "isbn13": "9784062103893",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000180243",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062103893 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062103893",
+        "pageTitle": "脳男",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000180243",
+        "htmlSHA256": "4fe10fdc6f4a16a00aa9d77f4c206e9b5fa829fe47af304bf82c68c3f7a33538",
+        "htmlFetchedAt": "2026-12-13T16:19:52.452522+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000180243/hVtHkCJSEzWdZDEYSnMFlXMmRckr8GgpoPVDcLsH.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:59.664929+00:00",
+        "coverSHA256": "bfc112c1894a0b098ddb27b8a7ba7c93266e39b0e498b1c2f989555b77f1508e",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          160,
+          236
+        ],
+        "coverBytes": 12051,
+        "descriptionCharacters": 52,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2001-1",
+      "title": "13階段",
+      "isbn13": "9784062108560",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000180696",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062108560 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062108560",
+        "pageTitle": "１３階段",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000180696",
+        "htmlSHA256": "b07ccca2b7aa4a56edac2460e656c353dece3f3db92184123b15696dfdd58e3e",
+        "htmlFetchedAt": "2026-12-13T16:19:52.464625+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000180696/aZLnQB8zP9rP7YxyIIal5ckSz3vszAOYxhJsoy4h.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:37.813418+00:00",
+        "coverSHA256": "e21e14621ee7c8b44e01961c2cc4836c18851c9a087f3b4187ea11ae34220993",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          160,
+          234
+        ],
+        "coverBytes": 9049,
+        "descriptionCharacters": 124,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2002-1",
+      "title": "滅びのモノクローム",
+      "isbn13": "9784062114585",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "edogawa-ranpo-2003-1",
+      "title": "マッチメイク",
+      "isbn13": "9784062120012",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000181815",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062120012 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062120012",
+        "pageTitle": "マッチメイク",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000181815",
+        "htmlSHA256": "80a0169b7d8c1f678e164db301c2f5a5c8dcfd0aa2433e5a24ca5070e8205a93",
+        "htmlFetchedAt": "2026-12-13T16:19:52.743040+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000181815/dBxY9qCKbXoNhFvaUjCVzZm7zTEb8DXi2FnOFFvk.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:37.642297+00:00",
+        "coverSHA256": "c4e7d19214266a5dab5491e4f7c0428cec3d58fa7c93ba89315de6821503bafa",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          160,
+          234
+        ],
+        "coverBytes": 7889,
+        "descriptionCharacters": 103,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2003-2",
+      "title": "翳りゆく夏",
+      "isbn13": "9784062119894",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000181803",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062119894 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062119894",
+        "pageTitle": "翳りゆく夏",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000181803",
+        "htmlSHA256": "0c9790700d3eabbdb03c1e6cdd715953eda4f9b6216d8ddb7eb2e318f3d5aa9d",
+        "htmlFetchedAt": "2026-12-13T16:19:52.808429+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000181803/Bz5wSduRI4BQl4j3Jsjt7qygSBNg5th9IeHIpyS1.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:37.642790+00:00",
+        "coverSHA256": "3ebf5a113c2f1d3959c83affd5aacfeed613cac2f9c40013519781fc0298060d",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          160,
+          232
+        ],
+        "coverBytes": 8940,
+        "descriptionCharacters": 55,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2004-1",
+      "title": "カタコンベ",
+      "isbn13": "9784062125352",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000182340",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062125352 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062125352",
+        "pageTitle": "カタコンベ",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000182340",
+        "htmlSHA256": "6db2c71550bd0cc035d11902702f33395c92acda175d6f7004e0f1fa4b25d505",
+        "htmlFetchedAt": "2026-12-13T16:19:52.821317+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000182340/ceW3kbCPFQ8WRlHLfwTzzXEHiZeI815StHpKAHia.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:59.670810+00:00",
+        "coverSHA256": "98043cc50b56e763da0f321353f0e66e899e030d1beaa90f35f1f1eb8b5997b7",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          692
+        ],
+        "coverBytes": 56639,
+        "descriptionCharacters": 93,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2005-1",
+      "title": "天使のナイフ",
+      "isbn13": "9784062130554",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000182855",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062130554 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062130554",
+        "pageTitle": "天使のナイフ",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000182855",
+        "htmlSHA256": "0c20e9685825c1071bce49af7d05873376f7321d08d242ea758d69dd35e3f7e7",
+        "htmlFetchedAt": "2026-12-13T16:19:52.994099+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000182855/Ylckcbqawj7D9ZGJTu6Li0f3CSieXYaM3cEI9KMK.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:37.643037+00:00",
+        "coverSHA256": "935072e74f9a019697e7a8f42f6bf1a28cb4d646957dd45b9802a61f27bf6ac5",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          698
+        ],
+        "coverBytes": 50813,
+        "descriptionCharacters": 116,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2006-1",
+      "title": "東京ダモイ",
+      "isbn13": "9784062135603",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000183359",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062135603 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062135603",
+        "pageTitle": "東京ダモイ",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000183359",
+        "htmlSHA256": "f0d757973b5ce76f8ac381bbc92f794229cc9e8efca0c19b02a4e3e15c571f41",
+        "htmlFetchedAt": "2026-12-13T16:19:52.856345+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000183359/QG5hXOfcp4HWJJkWbONo6hLwVy0GJv1tjhRHlNPn.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:37.643258+00:00",
+        "coverSHA256": "9c75a92214c33c2351d58ee4db650a7b8490ef16737d0c8a2541c8bb6be6ec39",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          674
+        ],
+        "coverBytes": 44914,
+        "descriptionCharacters": 123,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2006-2",
+      "title": "三年坂 火の夢",
+      "isbn13": "9784062135610",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "edogawa-ranpo-2007-1",
+      "title": "沈底魚",
+      "isbn13": "9784062142342",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000184025",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062142342 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062142342",
+        "pageTitle": "沈底魚",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000184025",
+        "htmlSHA256": "133ec7d90e50488968ab198b929ed239d92b4c8bdd0f843a52ed8bb817ebdaf8",
+        "htmlFetchedAt": "2026-12-13T16:19:52.905600+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000184025/A5sfswDZwGOoFqcIw1PRqDmoRtobsraukeIX8lC8.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:59.892370+00:00",
+        "coverSHA256": "70c82a426527de73057f67860a70f67c85a073adb345e83048998bb0a2e50e00",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          500,
+          694
+        ],
+        "coverBytes": 49654,
+        "descriptionCharacters": 93,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2008-1",
+      "title": "誘拐児",
+      "isbn13": "9784062149181",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000184700",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062149181 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062149181",
+        "pageTitle": "誘拐児",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000184700",
+        "htmlSHA256": "9cc0434a5c7d7a968ea1b6c5b339aa7ebec606fb3d7d203fbca48d282467639a",
+        "htmlFetchedAt": "2026-12-13T16:19:53.035258+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000184700/RaBqHV5xPmlbwy3mlPeB82R6rr4Ya0Dit4mXu8Oi.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:37.961165+00:00",
+        "coverSHA256": "f82b1a2d1b4fb4c0ccc47e465c5b0c65ff110600ccbfdede4ee6d46b4f82898e",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          500,
+          734
+        ],
+        "coverBytes": 43692,
+        "descriptionCharacters": 154,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2008-2",
+      "title": "訣別の森",
+      "isbn13": "9784062149075",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "edogawa-ranpo-2009-1",
+      "title": "プリズン・トリック",
+      "isbn13": "9784062157063",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000185476",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062157063 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062157063",
+        "pageTitle": "プリズン・トリック",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000185476",
+        "htmlSHA256": "af0985e82044dd55eedca3928227c20f6a440554521666e2ba6e7d9c9961535d",
+        "htmlFetchedAt": "2026-12-13T16:19:53.016193+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000185476/bMWIQyk620dGlPNUlwIwURPO8NXfxLCQZDJ8XFbJ.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:38.216875+00:00",
+        "coverSHA256": "2858582aedd874877d03da0cee40b3c03ab3c8fcb8c64130f8f116d9168bcd5f",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          500,
+          717
+        ],
+        "coverBytes": 56760,
+        "descriptionCharacters": 72,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2010-1",
+      "title": "再会",
+      "isbn13": "9784062164658",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000186232",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062164658 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062164658",
+        "pageTitle": "再会",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000186232",
+        "htmlSHA256": "1cb118270151bcce8a34a9e315c41aba3ecc9f86fea30c23bd8270abe65832fa",
+        "htmlFetchedAt": "2026-12-13T16:19:53.080958+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000186232/HHXlw3ehpJBuSVxLORTf45egGn6R3bmrzwMbrEzM.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:00.167728+00:00",
+        "coverSHA256": "9b7a0f0a0305ea0f07fa295e31638a201f6ce9493cc3491753315185678de6f8",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          500,
+          722
+        ],
+        "coverBytes": 28370,
+        "descriptionCharacters": 125,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2011-1",
+      "title": "よろずのことに気をつけよ",
+      "isbn13": "9784062171434",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "edogawa-ranpo-2011-2",
+      "title": "完盗オンサイト",
+      "isbn13": "9784062171328",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000186894",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062171328 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062171328",
+        "pageTitle": "完盗オンサイト",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000186894",
+        "htmlSHA256": "ac5602d2ad8735d7d38c3821f3d4cfc1bf0ef20a1e7127f788912b1f525ffbb7",
+        "htmlFetchedAt": "2026-12-13T16:19:53.116416+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000186894/HyNaY8nbOUTzEdcvRnfH566FbfCZcVPKRmqCO9MC.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:38.325955+00:00",
+        "coverSHA256": "f6eb471eb9effec7a2d934be2aa2ec840799c16bf5228ce15e4937f3342ba075",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          919
+        ],
+        "coverBytes": 77546,
+        "descriptionCharacters": 218,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2012-1",
+      "title": "カラマーゾフの妹",
+      "isbn13": "9784062178501",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000187607",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062178501 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062178501",
+        "pageTitle": "カラマーゾフの妹",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000187607",
+        "htmlSHA256": "3bf6eeb66dd778c7302856c8217944e211205bcd6604dca16c73f7b363ddf56d",
+        "htmlFetchedAt": "2026-12-13T16:19:53.303264+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000187607/JmSV8sO36d7FJK5ayGuH3b7QOGOFlK55r7UmUeF0.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:00.000553+00:00",
+        "coverSHA256": "d404f60c1b26ab4f5e272609aacb1419562b0a074c5b90d0a41de6a74ff02faa",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          924
+        ],
+        "coverBytes": 108277,
+        "descriptionCharacters": 526,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2013-1",
+      "title": "襲名犯",
+      "isbn13": "9784062185097",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "edogawa-ranpo-2014-1",
+      "title": "闇に香る嘘",
+      "isbn13": "9784062190947",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000188841",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062190947 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062190947",
+        "pageTitle": "闇に香る嘘",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000188841",
+        "htmlSHA256": "767d3c5d0aebf3117882a7b2776ed9ca95b70013b42bdb84093567830b97267a",
+        "htmlFetchedAt": "2026-12-13T16:19:53.306513+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000188841/OfDnY6jtBPkhgCD6PJJGNwLRQdcwRrWpE2SBaqCd.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:59.952947+00:00",
+        "coverSHA256": "83e2100a53784771aef13cecad7b610093b8cf9317611b37d675bd4b48658adb",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          898
+        ],
+        "coverBytes": 50864,
+        "descriptionCharacters": 171,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2015-1",
+      "title": "道徳の時間",
+      "isbn13": "9784062196673",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000189409",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062196673 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062196673",
+        "pageTitle": "道徳の時間",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000189409",
+        "htmlSHA256": "216237e1ce9bcc25f59558919ba5285ee91733f56240a9cc35a53de106a69f32",
+        "htmlFetchedAt": "2026-12-13T16:19:53.318587+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000189409/Va60mhHZ1y22hRaecQ4EUReYf6guIbmp6sdJDECr.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:00.045491+00:00",
+        "coverSHA256": "b83bb0e8e0cee4e6658c64abe106af4e3253148570214841fde367848a7277d5",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          911
+        ],
+        "coverBytes": 60146,
+        "descriptionCharacters": 468,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2016-1",
+      "title": "QJKJQ",
+      "isbn13": "9784062202190",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000189950",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784062202190 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784062202190",
+        "pageTitle": "ＱＪＫＪＱ",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000189950",
+        "htmlSHA256": "5091d5841cb6eb264ecacef6d90c021dd1b68fa4e9fe06425a36471b87d0d54c",
+        "htmlFetchedAt": "2026-12-13T16:19:53.358550+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000189950/iHEmwaK8NjSpwvTbmL36MAV8jJE7i08igoyWDoYL.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:00.167387+00:00",
+        "coverSHA256": "fcaf77f33fd45ffc4226c8d370a1183550bf02a97fd6d0176845d0ecdef3eba0",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          911
+        ],
+        "coverBytes": 88253,
+        "descriptionCharacters": 154,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2018-1",
+      "title": "到達不能極",
+      "isbn13": "9784065130605",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000313539",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065130605 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065130605",
+        "pageTitle": "到達不能極",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000313539",
+        "htmlSHA256": "bcc8299cdb75fb940b10625a3bd7283d5f5343148a43d0be594a7642c46ed51b",
+        "htmlFetchedAt": "2026-12-13T16:19:53.455407+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000313539/EXYXfgHg33HYxZI8EnG4E2rYnwRkxYUAXxjtuhBv.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:00.053617+00:00",
+        "coverSHA256": "1293763a98264f09d4ef53c5f2c50918fa5b4dcd25308ed03421019254a3c08e",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          917
+        ],
+        "coverBytes": 46090,
+        "descriptionCharacters": 310,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2019-1",
+      "title": "ノワールをまとう女",
+      "isbn13": "9784065170977",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000324753",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065170977 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065170977",
+        "pageTitle": "ノワールをまとう女",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000324753",
+        "htmlSHA256": "67bbc53fe766faad5d9f8472751fd9fa063732f1414f3ffe132ed99700e1c0ab",
+        "htmlFetchedAt": "2026-12-13T16:19:53.823427+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000324753/Xq3BZ7Y4hSx6ZeTVod9YF3hcpKAa30HJKdf5gDK2.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:38.326307+00:00",
+        "coverSHA256": "7150a100d27c87840027393ed52f1eef12ccbf33aff0f4f113118ab9da5000bf",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          925
+        ],
+        "coverBytes": 95789,
+        "descriptionCharacters": 694,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2020-1",
+      "title": "わたしが消える",
+      "isbn13": "9784065211205",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000345225",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065211205 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065211205",
+        "pageTitle": "わたしが消える",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000345225",
+        "htmlSHA256": "45ba3ce363c4f617dcfcca6937cfebdf845c3a2225cf5ad31e9c25d9546b5c41",
+        "htmlFetchedAt": "2026-12-13T16:19:53.783822+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000345225/9utxQyeY22x4dg40l7jHDrNQ5Fj8xMF64Qi3aEkA.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:00.199712+00:00",
+        "coverSHA256": "a8c04d8986ba542e7704de53a253bc455774bb14923d40cbc079be0a76e7d538",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          922
+        ],
+        "coverBytes": 73146,
+        "descriptionCharacters": 409,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2021-1",
+      "title": "北緯43度のコールドケース",
+      "isbn13": "9784065249963",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000355739",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065249963 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065249963",
+        "pageTitle": "北緯４３度のコールドケース",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000355739",
+        "htmlSHA256": "60e52adf6ab267df9acca769573da082ade7a780d58391e0f31e9d9d3991fa45",
+        "htmlFetchedAt": "2026-12-13T16:19:53.891331+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000355739/VpxcfMy3BMSJHoHcpdLK35ERA8oNV6YDMAtk1MNT.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:38.185957+00:00",
+        "coverSHA256": "15ca75f03fd93b7ba6fc807de3d4348f9a3fe79a6f42ea47783ae03a8bdad548",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          913
+        ],
+        "coverBytes": 101650,
+        "descriptionCharacters": 260,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2021-2",
+      "title": "老虎残夢",
+      "isbn13": "9784065245620",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000354630",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065245620 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065245620",
+        "pageTitle": "老虎残夢",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000354630",
+        "htmlSHA256": "790ec3f8ff6d231d844ab189adae9901d3bce9a3cd9f13d704dacff0ed5523d8",
+        "htmlFetchedAt": "2026-12-13T16:19:53.755876+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000354630/R0fMuubdtjIekkIhgKMsNY4BlWjpxINMzjBFxA2T.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:38.219505+00:00",
+        "coverSHA256": "229d4cb010b0d8b892ca6e546592127d7f1d97bee4c7ba107575781a7828cccb",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          923
+        ],
+        "coverBytes": 115679,
+        "descriptionCharacters": 172,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2022-1",
+      "title": "此の世の果ての殺人",
+      "isbn13": "9784065289204",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000368583",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065289204 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065289204",
+        "pageTitle": "此の世の果ての殺人",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000368583",
+        "htmlSHA256": "e677c5e9239a37a0b4fe38fc53c35f2c1707bd961498aaae6c9b7e6a78c12904",
+        "htmlFetchedAt": "2026-12-13T16:19:53.641001+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000368583/5tfAL447fT0wfjMg6GF7wa7pix9m5SmeTekE1faa.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:00.373052+00:00",
+        "coverSHA256": "947dbd72d5fb31094ba69ba10e316aede9cc610ba32277fda1abc6cf0453eb9a",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          909
+        ],
+        "coverBytes": 105720,
+        "descriptionCharacters": 206,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2023-1",
+      "title": "蒼天の鳥",
+      "isbn13": "9784065289211",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000368584",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065289211 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065289211",
+        "pageTitle": "蒼天の鳥",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000368584",
+        "htmlSHA256": "4152be5fa648deb120d2d15f0a0f99c3c3cde9e9001ad4a43bbba39f0efcc510",
+        "htmlFetchedAt": "2026-12-13T16:19:53.753897+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000368584/KEs5BzPmNm63P65eHmmXOlPSdyhiMOowpMYhjxT1.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:38.325385+00:00",
+        "coverSHA256": "79cdf151cd3c910750c54490b16cd6784e176282335f06e7ab1b969535473ba0",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          913
+        ],
+        "coverBytes": 70178,
+        "descriptionCharacters": 591,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2024-1",
+      "title": "遊廓島心中譚",
+      "isbn13": "9784065368312",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000397828",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065368312 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065368312",
+        "pageTitle": "遊廓島心中譚",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000397828",
+        "htmlSHA256": "ff71286e5e36e2b359571e9d7feba92521d4de82db913655944ad714d891f3c1",
+        "htmlFetchedAt": "2026-12-13T16:19:53.763182+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000397828/HAeprJ0mMVH6fKNZBrXEu7AwE9SvizkNjnBL6YQT.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:00.495446+00:00",
+        "coverSHA256": "4849b68134ad73d701eb983e52971e763d2ab447867c0a3fb7f437faa26c5458",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          916
+        ],
+        "coverBytes": 114364,
+        "descriptionCharacters": 641,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2024-2",
+      "title": "フェイク・マッスル",
+      "isbn13": "9784065361917",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000394028",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065361917 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065361917",
+        "pageTitle": "フェイク・マッスル",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000394028",
+        "htmlSHA256": "d73b484e497caa169998d5b28befcba3cc3055ddf6447a6ef3e56a8b06bae3a2",
+        "htmlFetchedAt": "2026-12-13T16:19:53.799090+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000394028/OrCVysnbuMiyZhoklDB2PRjMsFBBvA3OgdZtA8xP.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:38.344335+00:00",
+        "coverSHA256": "b41989ffe312ede4168237575dff7b4ed3732e0c1c48fe057de8171328938177",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          920
+        ],
+        "coverBytes": 62986,
+        "descriptionCharacters": 425,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2025-1",
+      "title": "殺し屋の営業術",
+      "isbn13": "9784065403303",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000416893",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065403303 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065403303",
+        "pageTitle": "殺し屋の営業術",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000416893",
+        "htmlSHA256": "0a2e2701358e8fa501707ee1f0a5f6270d9daff6c17fc853ccefbdd7723e7898",
+        "htmlFetchedAt": "2026-12-13T16:19:54.109261+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000416893/hzRdC4OtYc3Eayp2ErUoRpZNAEZY5eyYqk9Tv0qq.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:38.624924+00:00",
+        "coverSHA256": "61b3f9f314044904e60d29f83eda19cf2f374fa763427820b023af7afc9b4468",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          917
+        ],
+        "coverBytes": 93299,
+        "descriptionCharacters": 471,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    },
+    {
+      "id": "edogawa-ranpo-2026-1",
+      "title": "弾丸とヒマワリ",
+      "isbn13": "9784065440292",
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000428098",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784065440292 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784065440292",
+        "pageTitle": "弾丸とヒマワリ",
+        "htmlFinalURL": "https://www.kodansha.co.jp/book/products/0000428098",
+        "htmlSHA256": "372de40bf208e5f7c66fd89d57fd5ee9d1801d943e283c5bfe1aa5a565e573df",
+        "htmlFetchedAt": "2026-12-13T16:19:54.091967+00:00",
+        "coverFinalURL": "https://dvs-cover.kodansha.co.jp/0000428098/d8IxB3mwIB7Z5Z53dLUVvuCDllhAzfNdMBcWaolk.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:38.659462+00:00",
+        "coverSHA256": "2bd472a2615abd78d5871a9960ed3986a2b89ab4638fe931874f11da025fae8e",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          640,
+          905
+        ],
+        "coverBytes": 141890,
+        "descriptionCharacters": 368,
+        "descriptionSelector": "[data-toggle=\"introduction\"] > .space-y-5 > p.text-kds-16"
+      }
+    }
+  ],
+  "counts": {
+    "updated": 27,
+    "source-only": 0,
+    "unresolved": 5,
+    "failed": 0
+  },
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "inputSHA256": "a629d06c79d70369e0c42a2e60f18b4a5fd48728b5f854f05b20089a4a256b54",
+  "manifestSHA256": "595e8a2396bd8266cfdeb2c885516289852fba566a23033bc8531c1278657d5d",
+  "synopsisRulesSHA256": "8bda83257a362a451ce850b64286e3d7acc1b0c6f9064786512c557317040528",
+  "extractorSHA256": "f8ecb7bb6273111b0b6ae40b9482f38e174f548bd175d0649ab46496f3b7cfb3"
+}
