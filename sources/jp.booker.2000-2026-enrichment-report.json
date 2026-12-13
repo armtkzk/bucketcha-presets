@@ -1,0 +1,481 @@
+{
+  "shelfID": "jp.booker.2000-2026",
+  "books": [
+    {
+      "id": "booker-2000-1",
+      "title": "昏き目の暗殺者",
+      "isbn13": "9784152083876",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000112331/",
+      "resolutionNote": "公式候補の抽出・検証に失敗。既存3項目を保持。Missing or ambiguous field: meta[property=\"og:image\"]",
+      "status": "failed",
+      "reason": "Missing or ambiguous field: meta[property=\"og:image\"]",
+      "changedFields": []
+    },
+    {
+      "id": "booker-2001-1",
+      "title": "ケリー・ギャングの真実の歴史",
+      "isbn13": "9784152085238",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "booker-2002-1",
+      "title": "パイの物語",
+      "isbn13": "9784812415337",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "booker-2003-1",
+      "title": "ヴァーノン・ゴッド・リトル",
+      "isbn13": "9784789732369",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "booker-2005-1",
+      "title": "海に帰る日",
+      "isbn13": "9784105900618",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/590061/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "booker-2006-1",
+      "title": "喪失の響き",
+      "isbn13": "9784152089052",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "booker-2008-1",
+      "title": "グローバリズム出づる処の殺人者より",
+      "isbn13": "9784163275604",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163275604",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163275604 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784163275604",
+        "pageTitle": "グローバリズム出づる処の殺人者より",
+        "htmlFinalURL": "https://books.bunshun.jp/ud/book/num/9784163275604",
+        "htmlSHA256": "b9f29747d80dcab92ae05ef8fc75995b3933f604d494d46de34f63c0e8888859",
+        "htmlFetchedAt": "2026-12-13T16:20:05.372429+00:00",
+        "coverFinalURL": "https://b-bunshun.ismcdn.jp/mwimgs/5/3/480/img_53b8212713b2af29ba377ef9bd4e5546297259.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:11.682777+00:00",
+        "coverSHA256": "9c9b8885216db899b6abb1f1fca390c49631228170d1d79728753297c838e560",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          480,
+          694
+        ],
+        "coverBytes": 111594,
+        "descriptionCharacters": 59,
+        "descriptionSelector": ".book-introduction__section > p.book-introduction__note, .book-introduction__section > p.note"
+      }
+    },
+    {
+      "id": "booker-2009-1",
+      "title": "ウルフ・ホール 上",
+      "isbn13": "9784152092052",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000111343/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152092052 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152092052",
+        "pageTitle": "ウルフ・ホール　上",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000111343/",
+        "htmlSHA256": "13191ce99f410a18d52206fcedbb480d9b65fafbb53fb88ae2a392a105ca621f",
+        "htmlFetchedAt": "2026-12-13T16:24:36.033701+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/111343.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:42.515073+00:00",
+        "coverSHA256": "4cab1ee18e200ef66db79d9503272adcc30b7db09286314a2faaa7d21ab9bcc8",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          759,
+          1100
+        ],
+        "coverBytes": 174495,
+        "descriptionCharacters": 519,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "booker-2011-1",
+      "title": "終わりの感覚",
+      "isbn13": "9784105900991",
+      "sourceURL": "https://www.shinchosha.co.jp/book/590099/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784105900991 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784105900991",
+        "pageTitle": "終わりの感覚",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/590099/",
+        "htmlSHA256": "5a6de4df8d2d2d4cbb2ca221697d5a93b2e80be72200735c89ea131ee0c2ba76",
+        "htmlFetchedAt": "2026-12-13T16:20:05.690165+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/590099/590099_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:11.658475+00:00",
+        "coverSHA256": "e236bace279a1aa88864eb0c5c5732cf81b7e3244c54bec8a2e7954a41dc43d1",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          412,
+          600
+        ],
+        "coverBytes": 157558,
+        "descriptionCharacters": 151,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "booker-2012-1",
+      "title": "罪人を召し出せ",
+      "isbn13": "9784152094001",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000113185/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152094001 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152094001",
+        "pageTitle": "罪人を召し出せ",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0000113185/",
+        "htmlSHA256": "d5e6e4ea852836271a05d9b271f0d54dd74226f725b62e23f1e2f0d094ac3ddc",
+        "htmlFetchedAt": "2026-12-13T16:24:35.972394+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/113185.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:42.515384+00:00",
+        "coverSHA256": "d3079de908f99a2a3a7d4a61fa20b1e6c7f4d7a099eea565974ad45f60db206e",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          759,
+          1101
+        ],
+        "coverBytes": 231198,
+        "descriptionCharacters": 255,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "booker-2013-1",
+      "title": "ルミナリーズ",
+      "isbn13": "9784000256025",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "booker-2014-1",
+      "title": "奥のほそ道",
+      "isbn13": "9784560096291",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "booker-2015-1",
+      "title": "七つの殺人に関する簡潔な記録",
+      "isbn13": "9784152098672",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "booker-2017-1",
+      "title": "リンカーンとさまよえる霊魂たち",
+      "isbn13": "9784309207438",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309207438/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309207438 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784309207438",
+        "pageTitle": "リンカーンとさまよえる霊魂たち",
+        "htmlFinalURL": "https://www.kawade.co.jp/np/isbn/9784309207438/",
+        "htmlSHA256": "eca4aaf3c7620620dc0f51f7b49d57358ce3e65d1a18978f9304be1ca4ca5403",
+        "htmlFetchedAt": "2026-12-13T16:20:05.052249+00:00",
+        "coverFinalURL": "https://www.kawade.co.jp/img/cover_l/9784309207438.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:12.025683+00:00",
+        "coverSHA256": "2be90404ce8bdf8b4522b4249fce4ede976b5b44341c4d437c8a38a3855a1508",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          2183,
+          3103
+        ],
+        "coverBytes": 1101341,
+        "descriptionCharacters": 84,
+        "descriptionSelector": "#bookcnt"
+      }
+    },
+    {
+      "id": "booker-2018-1",
+      "title": "ミルクマン",
+      "isbn13": "9784309208138",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309208138/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309208138 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784309208138",
+        "pageTitle": "ミルクマン",
+        "htmlFinalURL": "https://www.kawade.co.jp/np/isbn/9784309208138/",
+        "htmlSHA256": "d6240ab1687bdbd0f05b7dca962ca0ee6b96d1fa1921951d74b441fb7171dff2",
+        "htmlFetchedAt": "2026-12-13T16:20:05.055452+00:00",
+        "coverFinalURL": "https://www.kawade.co.jp/img/cover_l/9784309208138.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:12.268051+00:00",
+        "coverSHA256": "6f5801d0c660a753a97831f0c4104364a30dfa5c56075ab59bd87010d36cbb65",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          500,
+          714
+        ],
+        "coverBytes": 161687,
+        "descriptionCharacters": 85,
+        "descriptionSelector": "#bookcnt"
+      }
+    },
+    {
+      "id": "booker-2019-1",
+      "title": "誓願",
+      "isbn13": "9784152099709",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209970/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152099709 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152099709",
+        "pageTitle": "誓願",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209970/",
+        "htmlSHA256": "b478e1aa101f5bf046a4f473ecd97eca4d37cebcc5e490a835e4d31e48085655",
+        "htmlFetchedAt": "2026-12-13T16:20:05.362072+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/5209970.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:11.735021+00:00",
+        "coverSHA256": "e0cac1bf8520b6ac465a4f143fe90d48c1964bd5ec41c047af5a65ec75254d9b",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1330,
+          1925
+        ],
+        "coverBytes": 88151,
+        "descriptionCharacters": 120,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "booker-2019-2",
+      "title": "少女、女、ほか",
+      "isbn13": "9784560093665",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "booker-2020-1",
+      "title": "シャギー・ベイン",
+      "isbn13": "9784152101259",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210125/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152101259 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152101259",
+        "pageTitle": "シャギー・ベイン",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210125/",
+        "htmlSHA256": "919da933c33324e9a766f66b297684f7f39f782978f902ded394c86f84ae99a3",
+        "htmlFetchedAt": "2026-12-13T16:20:05.307241+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/613980.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:11.790006+00:00",
+        "coverSHA256": "6753223f09a27d8d18281ab8eb9e1cef17fe3fe16196513ab1acd8bf5a12fb22",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1761,
+          2560
+        ],
+        "coverBytes": 614482,
+        "descriptionCharacters": 124,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "booker-2021-1",
+      "title": "約束",
+      "isbn13": "9784152103390",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210339/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152103390 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152103390",
+        "pageTitle": "約束",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210339/",
+        "htmlSHA256": "c997f16de4bab989193e0cfa57bdb0518da28f0bab7fcabfe8b6e163c49fbfee",
+        "htmlFetchedAt": "2026-12-13T16:24:35.840590+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/614569.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:42.745624+00:00",
+        "coverSHA256": "8edd26db88619f45ac14dc454e877ab57ef34e617fd873f81c877a45231b3c03",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1769,
+          2560
+        ],
+        "coverBytes": 199365,
+        "descriptionCharacters": 120,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "booker-2022-1",
+      "title": "マーリ・アルメイダの七つの月 上",
+      "isbn13": "9784309208954",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309208954/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309208954 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784309208954",
+        "pageTitle": "マーリ・アルメイダの七つの月　上",
+        "htmlFinalURL": "https://www.kawade.co.jp/np/isbn/9784309208954/",
+        "htmlSHA256": "9bdc985321c5c9d7ead2f296643057af4453276eee9e2028961bab318955753d",
+        "htmlFetchedAt": "2026-12-13T16:20:05.175446+00:00",
+        "coverFinalURL": "https://www.kawade.co.jp/img/cover_l/9784309208954.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:12.198636+00:00",
+        "coverSHA256": "9e6193232c85f50fec11e68e5ced4bc1644a973e476e7d1c3128c7363abffc39",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          500,
+          719
+        ],
+        "coverBytes": 396091,
+        "descriptionCharacters": 272,
+        "descriptionSelector": "#bookcnt"
+      }
+    },
+    {
+      "id": "booker-2023-1",
+      "title": "預言者の歌",
+      "isbn13": "9784152105141",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210514/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152105141 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152105141",
+        "pageTitle": "預言者の歌（ハヤカワ・プラス）",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210514/",
+        "htmlSHA256": "152c1bace91f672f6a84d331e233ae8f973adcc6ca86d91f0fb786b6d6b8f32b",
+        "htmlFetchedAt": "2026-12-13T16:20:05.331928+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/5210514.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:11.844922+00:00",
+        "coverSHA256": "dfab900c06ca09c060e8ff6b63b134c7c41ac38e8a71cb1b088777f623685bf3",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1735,
+          2500
+        ],
+        "coverBytes": 100706,
+        "descriptionCharacters": 122,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "booker-2024-1",
+      "title": "オービタル",
+      "isbn13": "9784152105332",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210533/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152105332 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152105332",
+        "pageTitle": "オービタル　―ある一日の16回の夜明け―（ハヤカワ・プラス）",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210533/",
+        "htmlSHA256": "baf03083b39a57d7ac024de12d5055e74802ee7f08e53ebe5085016b0dd26f7f",
+        "htmlFetchedAt": "2026-12-13T16:24:35.982898+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/5210533.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:42.473803+00:00",
+        "coverSHA256": "02e9ab2e0d2ce93bb675b44d33a8653194d78b6bcc4623e5526676c471f9bab2",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1295,
+          1866
+        ],
+        "coverBytes": 93258,
+        "descriptionCharacters": 122,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    }
+  ],
+  "counts": {
+    "updated": 12,
+    "source-only": 0,
+    "unresolved": 9,
+    "failed": 1
+  },
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "inputSHA256": "def7568339f75e3b6f0eff2d3692a9ceae8bbbd120153259cd7fc2ab66bab136",
+  "manifestSHA256": "1aff4809844efa196551a0a8f10a83dc00c614734e9ea036f86215f811436135",
+  "synopsisRulesSHA256": "8bda83257a362a451ce850b64286e3d7acc1b0c6f9064786512c557317040528",
+  "extractorSHA256": "f8ecb7bb6273111b0b6ae40b9482f38e174f548bd175d0649ab46496f3b7cfb3"
+}

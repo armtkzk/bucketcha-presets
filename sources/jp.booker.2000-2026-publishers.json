@@ -1,0 +1,174 @@
+{
+  "shelfID": "jp.booker.2000-2026",
+  "policy": "Preserve editions and all metadata except sourceURL, coverImageURL and bookDescription. URLs reviewed by Codex; extraction uses fixed code.",
+  "books": [
+    {
+      "id": "booker-2000-1",
+      "isbn13": "9784152083876",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000112331/",
+      "note": "公式候補の抽出・検証に失敗。既存3項目を保持。Missing or ambiguous field: meta[property=\"og:image\"]",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000112331/"
+    },
+    {
+      "id": "booker-2001-1",
+      "isbn13": "9784152085238",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152085238",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152085238",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "booker-2002-1",
+      "isbn13": "9784812415337",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784812415337",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "booker-2003-1",
+      "isbn13": "9784789732369",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784789732369",
+      "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784789732369"
+    },
+    {
+      "id": "booker-2005-1",
+      "isbn13": "9784105900618",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/590061/",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/590061/"
+    },
+    {
+      "id": "booker-2006-1",
+      "isbn13": "9784152089052",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152089052",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152089052",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "booker-2008-1",
+      "isbn13": "9784163275604",
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163275604",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784163275604 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://books.bunshun.jp/ud/book/num/9784163275604"
+    },
+    {
+      "id": "booker-2009-1",
+      "isbn13": "9784152092052",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000111343/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152092052 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000111343/"
+    },
+    {
+      "id": "booker-2011-1",
+      "isbn13": "9784105900991",
+      "sourceURL": "https://www.shinchosha.co.jp/book/590099/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784105900991 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/590099/"
+    },
+    {
+      "id": "booker-2012-1",
+      "isbn13": "9784152094001",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0000113185/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152094001 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0000113185/"
+    },
+    {
+      "id": "booker-2013-1",
+      "isbn13": "9784000256025",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784000256025",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "booker-2014-1",
+      "isbn13": "9784560096291",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784560096291",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "booker-2015-1",
+      "isbn13": "9784152098672",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152098672",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152098672",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "booker-2017-1",
+      "isbn13": "9784309207438",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309207438/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309207438 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309207438/"
+    },
+    {
+      "id": "booker-2018-1",
+      "isbn13": "9784309208138",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309208138/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309208138 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309208138/"
+    },
+    {
+      "id": "booker-2019-1",
+      "isbn13": "9784152099709",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209970/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152099709 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209970/"
+    },
+    {
+      "id": "booker-2019-2",
+      "isbn13": "9784560093665",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784560093665",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "booker-2020-1",
+      "isbn13": "9784152101259",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210125/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152101259 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210125/"
+    },
+    {
+      "id": "booker-2021-1",
+      "isbn13": "9784152103390",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210339/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152103390 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210339/"
+    },
+    {
+      "id": "booker-2022-1",
+      "isbn13": "9784309208954",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309208954/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309208954 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309208954/"
+    },
+    {
+      "id": "booker-2023-1",
+      "isbn13": "9784152105141",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210514/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152105141 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210514/"
+    },
+    {
+      "id": "booker-2024-1",
+      "isbn13": "9784152105332",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210533/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152105332 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210533/"
+    }
+  ]
+}
