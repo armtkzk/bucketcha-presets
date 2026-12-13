@@ -1,0 +1,161 @@
+{
+  "commit": "414032b248dedf6b843c3ad2a0993ac330f804f2",
+  "shelves": [
+    {
+      "path": "presets/ピューリッツァー賞 フィクション部門 日本語版（2000-2026）.json",
+      "shelfID": "jp.pulitzer-fiction.2000-2026",
+      "books": 21,
+      "blobSHA": "7c387f0f2e3061dd1f3ac05b4e360a02061165dd",
+      "sha256": "6f752072def9a5fe25f4f85e29410b9d271a986e8431b8e6847b974a20ea7702",
+      "withISBN": 21,
+      "fields": {
+        "sourceURL": 21,
+        "coverImageURL": 0,
+        "bookDescription": 0
+      }
+    },
+    {
+      "path": "presets/本屋大賞 翻訳小説部門（2012-2026）.json",
+      "shelfID": "jp.honya-translation.2012-2026",
+      "books": 15,
+      "blobSHA": "984e0c07e0f9890958905cd5b12518e34f4a4fd8",
+      "sha256": "8a4f86f5eb480a719d002eaefe9d315d31a0cb23c486a7356e56915203278046",
+      "withISBN": 15,
+      "fields": {
+        "sourceURL": 15,
+        "coverImageURL": 0,
+        "bookDescription": 0
+      }
+    },
+    {
+      "path": "presets/ノーベル文学賞 受賞者の代表作 日本語版.json",
+      "shelfID": "jp.nobel-literature.representative-works",
+      "books": 89,
+      "blobSHA": "797147190568b26fcb62ef136cf1c7dbbde6de98",
+      "sha256": "a5d0445e7b8ae0a0e59a3df0b8f0755f33832842d94b7399647b62d75b6eb918",
+      "withISBN": 77,
+      "fields": {
+        "sourceURL": 89,
+        "coverImageURL": 0,
+        "bookDescription": 0
+      }
+    },
+    {
+      "path": "presets/新書大賞（2008-2026）.json",
+      "shelfID": "jp.shinsho-taisho.2008-2026",
+      "books": 19,
+      "blobSHA": "7a0d5c5f334c93eb187382903cb3cec33c725304",
+      "sha256": "f6bc809894810d6740ec77d77b6a027fe5c2727af73c1de44b686fb263c7da58",
+      "withISBN": 19,
+      "fields": {
+        "sourceURL": 19,
+        "coverImageURL": 0,
+        "bookDescription": 0
+      }
+    },
+    {
+      "path": "presets/江戸川乱歩賞（2000-2026）.json",
+      "shelfID": "jp.edogawa-ranpo.2000-2026",
+      "books": 32,
+      "blobSHA": "e0ddca9b2de81eef3f676a604c552fda61f252ff",
+      "sha256": "a629d06c79d70369e0c42a2e60f18b4a5fd48728b5f854f05b20089a4a256b54",
+      "withISBN": 32,
+      "fields": {
+        "sourceURL": 32,
+        "coverImageURL": 0,
+        "bookDescription": 0
+      }
+    },
+    {
+      "path": "presets/マンガ大賞（2008-2026）.json",
+      "shelfID": "jp.manga-taisho.2008-2026",
+      "books": 19,
+      "blobSHA": "4866ef59b92fb1234038274c1c9ef7747bf03742",
+      "sha256": "024695d1554a12e91684458c668202ebe405a9ea225b50714405dd8dc61eeb86",
+      "withISBN": 19,
+      "fields": {
+        "sourceURL": 19,
+        "coverImageURL": 0,
+        "bookDescription": 0
+      }
+    },
+    {
+      "path": "presets/直木賞（2000-2026）.json",
+      "shelfID": "jp.naoki.2000-2026",
+      "books": 67,
+      "blobSHA": "556c0e50072598afb1b882dfe71aa72201c659fd",
+      "sha256": "99a9d0af2874b5c9d2b4fee2dee56e611ff590e2ad886a8c875a39ebd94daf4e",
+      "withISBN": 67,
+      "fields": {
+        "sourceURL": 67,
+        "coverImageURL": 0,
+        "bookDescription": 0
+      }
+    },
+    {
+      "path": "presets/芥川賞（2000-2026）.json",
+      "shelfID": "jp.akutagawa.2000-2026",
+      "books": 65,
+      "blobSHA": "40818be0ae5c080ebc5afa7d985c46ad5efcb5c1",
+      "sha256": "3f00cdc29197d60e4c0f093bea4cb8e12665aba062e38bd5e7aa93097b10f25c",
+      "withISBN": 65,
+      "fields": {
+        "sourceURL": 65,
+        "coverImageURL": 0,
+        "bookDescription": 0
+      }
+    },
+    {
+      "path": "presets/山本周五郎賞（1988-2026）.json",
+      "shelfID": "jp.yamamoto-shugoro.1988-2026",
+      "books": 46,
+      "blobSHA": "9a354950c1b601c32045925171284818943ebbad",
+      "sha256": "24ef88b2ab37b4beae2e91714da1c3da38bd794c5250ba20dbb2da512e80db02",
+      "withISBN": 46,
+      "fields": {
+        "sourceURL": 46,
+        "coverImageURL": 0,
+        "bookDescription": 0
+      }
+    },
+    {
+      "path": "presets/日本SF大賞（1980-2026）.json",
+      "shelfID": "jp.japan-sf.1980-2026",
+      "books": 56,
+      "blobSHA": "f77e50c8dc418b83a1e7381a0bc2a829a2756fd1",
+      "sha256": "85c2645fbde076b36a6932178764dfb13444e2f9b12fce9d58d1bd1a8ca7c097",
+      "withISBN": 55,
+      "fields": {
+        "sourceURL": 56,
+        "coverImageURL": 0,
+        "bookDescription": 0
+      }
+    },
+    {
+      "path": "presets/ヒューゴー賞 長編部門 日本語版（2000-2026）.json",
+      "shelfID": "jp.hugo-best-novel.2000-2026",
+      "books": 27,
+      "blobSHA": "58800ec188e217317a23d8277a756793e17c9db4",
+      "sha256": "c7fc040987ec5505be9e30a133fa74ed6f4f36f2be4befb845e8ef2af125b0be",
+      "withISBN": 27,
+      "fields": {
+        "sourceURL": 27,
+        "coverImageURL": 0,
+        "bookDescription": 0
+      }
+    },
+    {
+      "path": "presets/ブッカー賞 日本語版（2000-2026）.json",
+      "shelfID": "jp.booker.2000-2026",
+      "books": 22,
+      "blobSHA": "504e3f80d10a7861d8e285f7839840e4a994fbc7",
+      "sha256": "def7568339f75e3b6f0eff2d3692a9ceae8bbbd120153259cd7fc2ab66bab136",
+      "withISBN": 22,
+      "fields": {
+        "sourceURL": 22,
+        "coverImageURL": 0,
+        "bookDescription": 0
+      }
+    }
+  ]
+}

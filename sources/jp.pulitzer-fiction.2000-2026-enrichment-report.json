@@ -1,0 +1,429 @@
+{
+  "shelfID": "jp.pulitzer-fiction.2000-2026",
+  "books": [
+    {
+      "id": "pulitzer-fiction-2000-1",
+      "title": "停電の夜に",
+      "isbn13": "9784105900199",
+      "sourceURL": "https://www.shinchosha.co.jp/book/590019/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784105900199 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784105900199",
+        "pageTitle": "停電の夜に",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/590019/",
+        "htmlSHA256": "cc797eb4244cf50c323bae4869ab32bf2e6dc38dbfe34b3a77bad07f2e7875c6",
+        "htmlFetchedAt": "2026-12-13T16:19:49.144878+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/590019/590019_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:04.603685+00:00",
+        "coverSHA256": "e2d5b58651fd43951223cf7ae4a2270bf75b46f873fd593bde71515efb212714",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          406,
+          600
+        ],
+        "coverBytes": 316662,
+        "descriptionCharacters": 151,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2001-1",
+      "title": "カヴァリエ&クレイの驚くべき冒険",
+      "isbn13": "9784152083791",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2003-1",
+      "title": "ミドルセックス",
+      "isbn13": "9784152085542",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2004-1",
+      "title": "地図になかった世界",
+      "isbn13": "9784560090190",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2005-1",
+      "title": "ギレアド",
+      "isbn13": "9784400640011",
+      "sourceURL": null,
+      "resolutionNote": "公式ISBNは一致するが、内容紹介HTMLが壊れており一部の文章が属性値に入っている。手入力で補完せず、既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2006-1",
+      "title": "マーチ家の父",
+      "isbn13": "9784270005828",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2007-1",
+      "title": "ザ・ロード",
+      "isbn13": "9784152089267",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2008-1",
+      "title": "オスカー・ワオの短く凄まじい人生",
+      "isbn13": "9784105900892",
+      "sourceURL": "https://www.shinchosha.co.jp/book/590089/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784105900892 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784105900892",
+        "pageTitle": "オスカー・ワオの短く凄まじい人生",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/590089/",
+        "htmlSHA256": "9852c1e8609e9f320ccb0860f5f5d5775cc60a21762caad8c85d2771d9ee0edd",
+        "htmlFetchedAt": "2026-12-13T16:19:49.384821+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/590089/590089_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:04.169676+00:00",
+        "coverSHA256": "d29129dfd3293841516d60cb83ee12ce33522078427b1cae3a196ad7e5b232fe",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          346,
+          500
+        ],
+        "coverBytes": 77903,
+        "descriptionCharacters": 151,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2009-1",
+      "title": "オリーヴ・キタリッジの生活",
+      "isbn13": "9784152091628",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2010-1",
+      "title": "ティンカーズ",
+      "isbn13": "9784560090213",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2011-1",
+      "title": "ならずものがやってくる",
+      "isbn13": "9784152093233",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2013-1",
+      "title": "半島の密使 上",
+      "isbn13": "9784102181812",
+      "sourceURL": "https://www.shinchosha.co.jp/book/218181/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102181812 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784102181812",
+        "pageTitle": "半島の密使〔上〕",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/218181/",
+        "htmlSHA256": "f243bc19925f3b6e1801b92dcfc7ba8bc876c4b1fe5e2939567671b4ea9d8f56",
+        "htmlFetchedAt": "2026-12-13T16:19:49.116554+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/218181/218181_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:04.341666+00:00",
+        "coverSHA256": "caf7e82489c26255ec14ac939d020957b84d33fa85bd6d3ccf007088a62acc56",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          351,
+          500
+        ],
+        "coverBytes": 114427,
+        "descriptionCharacters": 179,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2014-1",
+      "title": "ゴールドフィンチ 1",
+      "isbn13": "9784309207070",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309207070/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309207070 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784309207070",
+        "pageTitle": "ゴールドフィンチ　１",
+        "htmlFinalURL": "https://www.kawade.co.jp/np/isbn/9784309207070/",
+        "htmlSHA256": "80414579ff3a5c1d4187f9e8be9ca7b276487da891d559365568eb5190336cb9",
+        "htmlFetchedAt": "2026-12-13T16:19:48.778579+00:00",
+        "coverFinalURL": "https://www.kawade.co.jp/img/cover_l/9784309207070.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:04.133900+00:00",
+        "coverSHA256": "b94615533e3f4b81c92c74dc8dde7f762ae770d0202ef94a62b93c2b54076176",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          216,
+          312
+        ],
+        "coverBytes": 91406,
+        "descriptionCharacters": 93,
+        "descriptionSelector": "#bookcnt"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2015-1",
+      "title": "すべての見えない光",
+      "isbn13": "9784105901295",
+      "sourceURL": null,
+      "resolutionNote": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/590129/",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2016-1",
+      "title": "シンパサイザー",
+      "isbn13": "9784152097026",
+      "sourceURL": null,
+      "resolutionNote": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "status": "unresolved",
+      "reason": "No current publisher page for this edition",
+      "changedFields": []
+    },
+    {
+      "id": "pulitzer-fiction-2017-1",
+      "title": "地下鉄道",
+      "isbn13": "9784152097309",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209730/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152097309 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152097309",
+        "pageTitle": "地下鉄道",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209730/",
+        "htmlSHA256": "94e9ea7698c37c1609c4eccc2b287c63ef34958697879f6c58c8599a543b07aa",
+        "htmlFetchedAt": "2026-12-13T16:23:42.215562+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/5209730.jpg",
+        "coverFetchedAt": "2026-12-13T16:23:49.359396+00:00",
+        "coverSHA256": "3a6ecdb44f5d73021ff71364354c3845fef950e14bb5d292e95c9e83c26739c0",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          758,
+          1095
+        ],
+        "coverBytes": 433545,
+        "descriptionCharacters": 152,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2018-1",
+      "title": "レス",
+      "isbn13": "9784152098771",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209877/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152098771 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152098771",
+        "pageTitle": "レス",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209877/",
+        "htmlSHA256": "d37bb1fefa76042191985dbdc8dc86c5e21ac9f45f488d9681d3f31d0ed629d9",
+        "htmlFetchedAt": "2026-12-13T16:19:48.929206+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/612767.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:04.194461+00:00",
+        "coverSHA256": "4cc38697ca6843b65806e29f9feaef99ad57eb5598ba15d55bb198f2b75e83c0",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1763,
+          2560
+        ],
+        "coverBytes": 149157,
+        "descriptionCharacters": 121,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2019-1",
+      "title": "オーバーストーリー",
+      "isbn13": "9784105058760",
+      "sourceURL": "https://www.shinchosha.co.jp/book/505876/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784105058760 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784105058760",
+        "pageTitle": "オーバーストーリー",
+        "htmlFinalURL": "https://www.shinchosha.co.jp/book/505876/",
+        "htmlSHA256": "2ff84b2704aeffefc2ad2c3fbe84b8f99532b94baa3f887a2c0374897efec736",
+        "htmlFetchedAt": "2026-12-13T16:19:49.120245+00:00",
+        "coverFinalURL": "https://www.shinchosha.co.jp/images_v2/book/cover/505876/505876_xl.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:04.389368+00:00",
+        "coverSHA256": "0b55f11cb44087eaedeea63284c25b1a1cb5cb799bce5cf46feb56ae23521e70",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          416,
+          600
+        ],
+        "coverBytes": 294590,
+        "descriptionCharacters": 151,
+        "descriptionSelector": ".mod-r-detail__description"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2020-1",
+      "title": "ニッケル・ボーイズ",
+      "isbn13": "9784152099785",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209978/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152099785 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "sourceURL",
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152099785",
+        "pageTitle": "ニッケル・ボーイズ",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209978/",
+        "htmlSHA256": "7754ae90a196871383e176e58c5d3f4fb7e93e58d3240c9f6e93259abf11ed25",
+        "htmlFetchedAt": "2026-12-13T16:24:34.800453+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/613064.jpg",
+        "coverFetchedAt": "2026-12-13T16:24:41.776623+00:00",
+        "coverSHA256": "00f88ddca3569e16a6854ba2eb1e6d839c8f97732182ab6b842d3386f95a56b9",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1758,
+          2560
+        ],
+        "coverBytes": 59971,
+        "descriptionCharacters": 180,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2023-1",
+      "title": "トラスト",
+      "isbn13": "9784152102362",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210236/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152102362 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784152102362",
+        "pageTitle": "トラスト―絆／わが人生／追憶の記／未来―",
+        "htmlFinalURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210236/",
+        "htmlSHA256": "dc30716b1128d40fb4cdc40d0981debe039853e227155c3b38489676b89c3d09",
+        "htmlFetchedAt": "2026-12-13T16:19:49.054632+00:00",
+        "coverFinalURL": "https://www.hayakawa-online.co.jp/img/goods/L/614289.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:04.409349+00:00",
+        "coverSHA256": "19a44f6b8e0ea7f93949696fcdc4cda6402ba97a76c806a9d1049e64360717d8",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          1761,
+          2560
+        ],
+        "coverBytes": 172471,
+        "descriptionCharacters": 119,
+        "descriptionSelector": ".block-goods-summary > .block-goods-comment2"
+      }
+    },
+    {
+      "id": "pulitzer-fiction-2025-1",
+      "title": "ジェイムズ",
+      "isbn13": "9784309209289",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309209289/",
+      "resolutionNote": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309209289 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "status": "updated",
+      "changedFields": [
+        "coverImageURL",
+        "bookDescription"
+      ],
+      "evidence": {
+        "verifiedISBN": "9784309209289",
+        "pageTitle": "ジェイムズ",
+        "htmlFinalURL": "https://www.kawade.co.jp/np/isbn/9784309209289/",
+        "htmlSHA256": "7088c39039c92708c8b3f34cfa5615b04886c8cab955ca1073fd7651399b49dc",
+        "htmlFetchedAt": "2026-12-13T16:19:49.144638+00:00",
+        "coverFinalURL": "https://www.kawade.co.jp/img/cover_l/9784309209289.jpg",
+        "coverFetchedAt": "2026-12-13T16:22:04.167761+00:00",
+        "coverSHA256": "32527f5fc883eb81ccef0a94ff2f7cb808a21c202930de6f9d2a7271980e6688",
+        "coverContentType": "image/jpeg",
+        "coverDimensions": [
+          500,
+          739
+        ],
+        "coverBytes": 89112,
+        "descriptionCharacters": 839,
+        "descriptionSelector": "#bookcnt"
+      }
+    }
+  ],
+  "counts": {
+    "updated": 10,
+    "source-only": 0,
+    "unresolved": 11,
+    "failed": 0
+  },
+  "dependenciesSHA256": "396fc8a062c3531a20fe242d70d0b9693d2adf99bf8626dcbf9d4bb656c9d5fc",
+  "inputSHA256": "6f752072def9a5fe25f4f85e29410b9d271a986e8431b8e6847b974a20ea7702",
+  "manifestSHA256": "dc7d564fb33be695845709f229adb6eae59932af9b058a794c101f3e9b89538c",
+  "synopsisRulesSHA256": "8bda83257a362a451ce850b64286e3d7acc1b0c6f9064786512c557317040528",
+  "extractorSHA256": "f8ecb7bb6273111b0b6ae40b9482f38e174f548bd175d0649ab46496f3b7cfb3"
+}

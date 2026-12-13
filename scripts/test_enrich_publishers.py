@@ -70,5 +70,80 @@ class PublisherExtractionTests(unittest.TestCase):
                 maintenance.fetch(url, cache, True)
 
 
+class ExpandedPublisherRulesTests(unittest.TestCase):
+    def test_malformed_br_retains_all_synopsis_text(self):
+        soup = maintenance.BeautifulSoup('<p>前半<br>後半<br/>結末</br></p>', 'html.parser')
+        self.assertEqual(maintenance.text(soup.p), '前半\n後半\n結末')
+
+    def test_tsogen_content_selector_excludes_table_of_contents(self):
+        soup = maintenance.BeautifulSoup(
+            '<div class="detailBox"><p><img alt="内容紹介"></p><p class="textM">内容紹介本文</p></div>'
+            '<div class="detailBox"><p><img alt="目次"></p><p class="textM">第一章</p></div>',
+            'html.parser')
+        self.assertEqual(maintenance.unique_value(soup, maintenance.PROFILES['東京創元社']['description']),
+                         '内容紹介本文')
+
+    def test_shinchosha_isbn_ignores_related_books(self):
+        soup = maintenance.BeautifulSoup(
+            '<table><tr><th>ISBN</th><td>978-4-10-590019-9</td></tr></table>'
+            '<a href="/book/590089/">9784105900892</a>', 'html.parser')
+        self.assertEqual(maintenance.page_isbn(soup, '新潮社'), '9784105900199')
+
+    def test_sanshusha_isbn_ignores_c_code(self):
+        soup = maintenance.BeautifulSoup('<dl><dt>ISBN</dt><dd>978-4-384-04350-1 C0097</dd></dl>', 'html.parser')
+        self.assertEqual(maintenance.page_isbn(soup, '三修社'), '9784384043501')
+
+    def test_missing_reviewed_boundary_fails_closed(self):
+        with self.assertRaisesRegex(ValueError, 'start missing'):
+            maintenance.clean_synopsis('出版社が内容紹介を差し替えた', '講談社', '9784063192391')
+
+    def test_reviewed_boundary_excludes_other_volume_description(self):
+        result = maintenance.clean_synopsis(
+            '全国大会決勝トーナメントの紹介。\nまだ“情熱”って言葉さえ知らない、小学校６年生の千早。',
+            '講談社', '9784063192391')
+        self.assertEqual(result, 'まだ“情熱”って言葉さえ知らない、小学校６年生の千早。')
+
+    def test_tsogen_rankings_and_recommendations_are_excluded(self):
+        self.assertEqual(maintenance.clean_synopsis('あらすじ全文。\n＊第１位ランキング',
+            '東京創元社', '9784488013363'), 'あらすじ全文。')
+
+    def test_explicit_title_alias_does_not_relax_isbn_check(self):
+        book = {'id':'book', 'publisher':'新潮社', 'title':'大地 1', 'isbn13':'9784102099018'}
+        entry = {'sourceURL':'https://www.shinchosha.co.jp/book/209901/', 'reviewedPageTitle':'大地〔一〕'}
+        html = b'<table><tr><th>ISBN</th><td>9784105900199</td></tr></table>'
+        response = dict(finalURL=entry['sourceURL'], contentType='text/html')
+        with patch.object(maintenance, 'fetch', return_value=(html, response)):
+            with self.assertRaisesRegex(ValueError, 'ISBN differs'):
+                maintenance.extract(book, entry, Path('.'), True)
+
+
+class CoverValidationTests(unittest.TestCase):
+    setUp = PublisherExtractionTests.setUp
+    response = PublisherExtractionTests.response
+
+    def test_placeholder_is_rejected_even_if_a_valid_image_is_available(self):
+        html, response = self.response()
+        html += b'<meta property="og:image" content="https://example.org/noimage.jpg">'
+        with patch.object(maintenance, 'fetch', return_value=(html, response)):
+            with self.assertRaisesRegex(ValueError, 'no cover artwork'):
+                maintenance.extract(self.book, self.entry, Path('.'), True)
+
+    def test_landscape_social_card_is_rejected_after_decoding(self):
+        import io
+        buffer = io.BytesIO()
+        maintenance.Image.new('RGB', (1200, 630), 'white').save(buffer, format='JPEG')
+        html, response = self.response()
+        response.update(sha256='html', fetchedAt='2026-12-14')
+        html += b'<meta property="og:image" content="https://example.org/social.jpg">'
+        image_response = dict(contentType='image/jpeg', sha256='image')
+        with patch.object(maintenance, 'fetch', side_effect=[(html, response), (buffer.getvalue(), image_response)]):
+            with self.assertRaisesRegex(ValueError, 'portrait book cover'):
+                maintenance.extract(self.book, self.entry, Path('.'), True)
+
+    def test_block_paragraphs_remain_separate(self):
+        soup = maintenance.BeautifulSoup('<div><p>第一段落</p><p>第二段落</p></div>', 'html.parser')
+        self.assertEqual(maintenance.text(soup.div), '第一段落\n\n第二段落')
+
+
 if __name__ == '__main__':
     unittest.main()

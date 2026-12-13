@@ -1,0 +1,174 @@
+{
+  "shelfID": "jp.pulitzer-fiction.2000-2026",
+  "policy": "Preserve editions and all metadata except sourceURL, coverImageURL and bookDescription. URLs reviewed by Codex; extraction uses fixed code.",
+  "books": [
+    {
+      "id": "pulitzer-fiction-2000-1",
+      "isbn13": "9784105900199",
+      "sourceURL": "https://www.shinchosha.co.jp/book/590019/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784105900199 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/590019/"
+    },
+    {
+      "id": "pulitzer-fiction-2001-1",
+      "isbn13": "9784152083791",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152083791",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152083791",
+      "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784152083791"
+    },
+    {
+      "id": "pulitzer-fiction-2003-1",
+      "isbn13": "9784152085542",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152085542",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152085542",
+      "bibliographicResearchResult": "HTTP 404: https://www.hanmoto.com/bd/isbn/9784152085542"
+    },
+    {
+      "id": "pulitzer-fiction-2004-1",
+      "isbn13": "9784560090190",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784560090190",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "pulitzer-fiction-2005-1",
+      "isbn13": "9784400640011",
+      "sourceURL": null,
+      "note": "公式ISBNは一致するが、内容紹介HTMLが壊れており一部の文章が属性値に入っている。手入力で補完せず、既存値を保持。",
+      "attemptedURL": "https://www.shinkyo-pb.com/books/%E3%82%AE%E3%83%AC%E3%82%A2%E3%83%89/"
+    },
+    {
+      "id": "pulitzer-fiction-2006-1",
+      "isbn13": "9784270005828",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784270005828",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "pulitzer-fiction-2007-1",
+      "isbn13": "9784152089267",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152089267",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152089267",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "pulitzer-fiction-2008-1",
+      "isbn13": "9784105900892",
+      "sourceURL": "https://www.shinchosha.co.jp/book/590089/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784105900892 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/590089/"
+    },
+    {
+      "id": "pulitzer-fiction-2009-1",
+      "isbn13": "9784152091628",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152091628",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152091628",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "pulitzer-fiction-2010-1",
+      "isbn13": "9784560090213",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。 出版社サイトの入口はHTTP 403。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784560090213",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "pulitzer-fiction-2011-1",
+      "isbn13": "9784152093233",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152093233",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152093233",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "pulitzer-fiction-2013-1",
+      "isbn13": "9784102181812",
+      "sourceURL": "https://www.shinchosha.co.jp/book/218181/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784102181812 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/218181/"
+    },
+    {
+      "id": "pulitzer-fiction-2014-1",
+      "isbn13": "9784309207070",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309207070/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309207070 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309207070/"
+    },
+    {
+      "id": "pulitzer-fiction-2015-1",
+      "isbn13": "9784105901295",
+      "sourceURL": null,
+      "note": "公式候補ページを取得できず、同版を確定しない。HTTP 404: https://www.shinchosha.co.jp/book/590129/",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/590129/"
+    },
+    {
+      "id": "pulitzer-fiction-2016-1",
+      "isbn13": "9784152097026",
+      "sourceURL": null,
+      "note": "同じISBNの出版社公式商品ページを今回の調査で確定できず。別版や外部書誌ページへは切り替えず既存値を保持。",
+      "researchURL": "https://www.hayakawa-online.co.jp/shop/goods/search.aspx?search=x&keyword=9784152097026",
+      "researchResult": "出版社ISBN検索の候補を確認したが同版未確定。",
+      "bibliographicResearchURL": "https://www.hanmoto.com/bd/isbn/9784152097026",
+      "bibliographicResearchResult": "出版社提供の外部書誌を参照したが同版の公式商品URLは未確定。外部本文・書影は採用しない。"
+    },
+    {
+      "id": "pulitzer-fiction-2017-1",
+      "isbn13": "9784152097309",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209730/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152097309 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209730/"
+    },
+    {
+      "id": "pulitzer-fiction-2018-1",
+      "isbn13": "9784152098771",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209877/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152098771 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209877/"
+    },
+    {
+      "id": "pulitzer-fiction-2019-1",
+      "isbn13": "9784105058760",
+      "sourceURL": "https://www.shinchosha.co.jp/book/505876/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784105058760 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.shinchosha.co.jp/book/505876/"
+    },
+    {
+      "id": "pulitzer-fiction-2020-1",
+      "isbn13": "9784152099785",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209978/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152099785 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0005209978/"
+    },
+    {
+      "id": "pulitzer-fiction-2023-1",
+      "isbn13": "9784152102362",
+      "sourceURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210236/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784152102362 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.hayakawa-online.co.jp/shop/g/g0005210236/"
+    },
+    {
+      "id": "pulitzer-fiction-2025-1",
+      "isbn13": "9784309209289",
+      "sourceURL": "https://www.kawade.co.jp/np/isbn/9784309209289/",
+      "note": "Codexが公式商品ページ・主書名・書影を確認。商品書誌のISBN-13 9784309209289 が既存版と一致。表紙・内容紹介は固定セレクターで抽出。",
+      "attemptedURL": "https://www.kawade.co.jp/np/isbn/9784309209289/"
+    }
+  ]
+}

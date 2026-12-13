@@ -1,6 +1,6 @@
 # Publisher metadata maintenance
 
-Codex researches the publisher product URL for each **existing ISBN/edition**, then records that decision in `edgar-publishers.json`. The Python extractor does not use an LLM, summarize text, search for replacement editions, or write to GitHub.
+Codex researches the publisher product URL for each **existing ISBN/edition**, then records that decision in a shelf-specific `sources/*-publishers.json`. The Python extractor does not use an LLM, summarize text, search for replacement editions, or write to GitHub.
 
 The batch updates only `sourceURL`, `coverImageURL`, and `bookDescription`. All other metadata, shelf IDs, book IDs and book order remain unchanged. Unsupported/missing/ambiguous pages are retained as explicit unresolved or failed entries. It never silently uses a retailer, a different edition, or an unrelated image.
 
@@ -48,3 +48,10 @@ Validation: six rejection/integrity tests pass; repeated offline extraction prod
 The missing editions are: ボトムズ, サイレント・ジョー, 甦る男, カリフォルニア・ガール, 市民ヴィンス, イスタンブールの群狼, ブルー・ヘヴン, 地中の記憶, 晩夏の墜落. Publisher full-title/partial-title searches were checked; for some later titles only an ebook or a different paperback edition is available. No edition substitutions were made.
 
 Commit only the reviewed payload, script, manifest and report. The cache contains downloaded publisher material and is intentionally excluded from Git. In the app, pull to refresh the shelf after publishing; existing imports do not synchronize automatically.
+
+
+## Additional shelves (2026-12-14)
+
+See `sources/2026-12-14-maintenance.md` for the 12-shelf run and unresolved work. Edgar remains excluded. The extractor now uses product-specific main-cover selectors where generic Open Graph cards contain publisher branding, decodes images with Pillow, rejects known placeholder filenames and landscape social cards, and keeps paragraph boundaries. `synopsis_boundaries.json` stores exact start/end markers to exclude reviews, biographies, tables of contents and duplicated introductions. It never supplies replacement prose. Include this file beside the extractor for reproducible runs; its hash and the requirements hash are recorded in new reports.
+
+Some publisher pages contain subtitle, reading or volume-number differences. A Codex-reviewed `reviewedPageTitle` can record the exact primary heading while retaining the existing book title; the ISBN check remains mandatory. Mac system curl is used only as a TLS fallback, with certificate verification enabled. Historical Edgar reports describe the original extractor at commit 414032b.
