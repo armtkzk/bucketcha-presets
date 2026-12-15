@@ -1,0 +1,78 @@
+{
+  "id": "jp.author.tomihiko-morimi",
+  "title": "森見登美彦",
+  "description": "小説家。著作に『ペンギン・ハイウェイ』がある。",
+  "books": [
+    {
+      "id": "jp.author.tomihiko-morimi.9784101290515",
+      "title": "太陽の塔",
+      "subtitle": null,
+      "author": "森見登美彦",
+      "publisher": "新潮社",
+      "isbn13": "9784101290515",
+      "isbn10": "4101290512",
+      "publishedDate": "2006-05-30",
+      "pageCount": 240,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/129051/"
+    },
+    {
+      "id": "jp.author.tomihiko-morimi.9784048740630",
+      "title": "ペンギン・ハイウェイ",
+      "subtitle": null,
+      "author": "森見登美彦",
+      "publisher": "角川書店",
+      "isbn13": "9784048740630",
+      "isbn10": "4048740636",
+      "publishedDate": "2010-05-28",
+      "pageCount": 352,
+      "bookDescription": "少年が町に現れたペンギンと周囲の不思議な現象を調査する。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.kadokawa.co.jp/product/200810000311/"
+    },
+    {
+      "id": "jp.author.tomihiko-morimi.9784167917463",
+      "title": "熱帯",
+      "subtitle": null,
+      "author": "森見登美彦",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167917463",
+      "isbn10": "4167917467",
+      "publishedDate": "2021-09-01",
+      "pageCount": 560,
+      "bookDescription": "作家が、読み終えることのできない謎めいた本を探す物語。",
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167917463"
+    },
+    {
+      "id": "jp.author.tomihiko-morimi.9784101290522",
+      "title": "きつねのはなし",
+      "subtitle": null,
+      "author": "森見登美彦",
+      "publisher": "新潮社",
+      "isbn13": "9784101290522",
+      "isbn10": "4101290520",
+      "publishedDate": "2009-06-29",
+      "pageCount": 336,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/129052/"
+    },
+    {
+      "id": "jp.author.tomihiko-morimi.9784101290539",
+      "title": "四畳半王国見聞録",
+      "subtitle": null,
+      "author": "森見登美彦",
+      "publisher": "新潮社",
+      "isbn13": "9784101290539",
+      "isbn10": "4101290539",
+      "publishedDate": "2013-06-26",
+      "pageCount": 288,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/129053/"
+    }
+  ],
+  "region": "JP"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "jp.author.shusuke-michio",
+  "title": "道尾秀介",
+  "description": "小説家。著作に『月と蟹』がある。",
+  "books": [
+    {
+      "id": "jp.author.shusuke-michio.9784167773502",
+      "title": "ソロモンの犬",
+      "subtitle": null,
+      "author": "道尾秀介",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167773502",
+      "isbn10": "4167773503",
+      "publishedDate": "2010-03-10",
+      "pageCount": 400,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167773502"
+    },
+    {
+      "id": "jp.author.shusuke-michio.9784167913458",
+      "title": "スタフ staph",
+      "subtitle": null,
+      "author": "道尾秀介",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167913458",
+      "isbn10": "4167913453",
+      "publishedDate": "2019-09-03",
+      "pageCount": 432,
+      "bookDescription": "移動販売を営む女性が芸能界に関わる事件に巻き込まれる。",
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167913458"
+    },
+    {
+      "id": "jp.author.shusuke-michio.9784167919153",
+      "title": "いけない",
+      "subtitle": null,
+      "author": "道尾秀介",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167919153",
+      "isbn10": "416791915X",
+      "publishedDate": "2022-08-03",
+      "pageCount": 288,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167919153"
+    },
+    {
+      "id": "jp.author.shusuke-michio.9784167923716",
+      "title": "いけないⅡ",
+      "subtitle": null,
+      "author": "道尾秀介",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167923716",
+      "isbn10": "4167923718",
+      "publishedDate": "2025-06-04",
+      "pageCount": 304,
+      "bookDescription": "各章末の写真が物語の理解を変える仕掛けを採用したミステリー。",
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167923716"
+    },
+    {
+      "id": "jp.author.shusuke-michio.9784163295602",
+      "title": "月と蟹",
+      "subtitle": null,
+      "author": "道尾秀介",
+      "publisher": "文藝春秋",
+      "isbn13": "9784163295602",
+      "isbn10": "4163295607",
+      "publishedDate": null,
+      "pageCount": null,
+      "bookDescription": "子どもたちの関係と、蟹を使った儀式をめぐる出来事を描く。",
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163295602"
+    }
+  ],
+  "region": "JP"
+}

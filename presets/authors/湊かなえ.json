@@ -1,0 +1,64 @@
+{
+  "id": "jp.author.kanae-minato",
+  "title": "湊かなえ",
+  "description": "小説家。著作に『告白』がある。",
+  "books": [
+    {
+      "id": "jp.author.kanae-minato.9784575513448",
+      "title": "告白",
+      "subtitle": null,
+      "author": "湊かなえ",
+      "publisher": "双葉社",
+      "isbn13": "9784575513448",
+      "isbn10": "457551344X",
+      "publishedDate": "2010-04-08",
+      "pageCount": null,
+      "bookDescription": "娘を亡くした教師が教室で事件について語るところから始まる。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.futabasha.co.jp/book/97845755134480000000?type=1"
+    },
+    {
+      "id": "jp.author.kanae-minato.9784167860011",
+      "title": "花の鎖",
+      "subtitle": null,
+      "author": "湊かなえ",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167860011",
+      "isbn10": "4167860015",
+      "publishedDate": "2013-09-03",
+      "pageCount": 368,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167860011"
+    },
+    {
+      "id": "jp.author.kanae-minato.9784167905231",
+      "title": "望郷",
+      "subtitle": null,
+      "author": "湊かなえ",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167905231",
+      "isbn10": "416790523X",
+      "publishedDate": "2016-01-04",
+      "pageCount": 304,
+      "bookDescription": "島を故郷とする人々の複雑な心情と事件を描いた六編を収める。",
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167905231"
+    },
+    {
+      "id": "jp.author.kanae-minato.9784575240979",
+      "title": "未来",
+      "subtitle": null,
+      "author": "湊かなえ",
+      "publisher": "双葉社",
+      "isbn13": "9784575240979",
+      "isbn10": "4575240974",
+      "publishedDate": "2018-05-22",
+      "pageCount": null,
+      "bookDescription": "少女に届いた一通の手紙を発端とする物語。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.futabasha.co.jp/book/97845752409790000000?type=1"
+    }
+  ],
+  "region": "JP"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "jp.author.yu-nagira",
+  "title": "凪良ゆう",
+  "description": "滋賀県出身の小説家。2007年に『花嫁はマリッジブルー』で本格的に作家活動を始め、ボーイズラブ小説を中心に多数の作品を発表した。2017年には一般文芸作品『神さまのビオトープ』を刊行し、活動の領域を広げた。2019年刊行の『流浪の月』で2020年本屋大賞を受賞し、2022年刊行の『汝、星のごとく』でも2023年本屋大賞を受賞した。人物の内面や、社会が規範とする家族観、恋愛観と個人の生き方の関係を扱う作品が多い。従来の分類に収まりにくい人間関係や、当事者の選択を主題とする作品を通じて、一般文芸とジャンル文学の双方で活動を続けている。他の著作に『美しい彼』『わたしの美しい庭』『滅びの前のシャングリラ』などがある。",
+  "books": [
+    {
+      "id": "jp.author.yu-nagira.9784488803018",
+      "title": "流浪の月",
+      "subtitle": null,
+      "author": "凪良ゆう",
+      "publisher": "東京創元社",
+      "isbn13": "9784488803018",
+      "isbn10": "4488803016",
+      "publishedDate": "2022-02-25",
+      "pageCount": 356,
+      "bookDescription": "少女時代に出会った男性と再会した女性を中心に、他者からの理解と当事者の関係を描く。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.tsogen.co.jp/np/isbn/9784488803018/"
+    },
+    {
+      "id": "jp.author.yu-nagira.9784065281499",
+      "title": "汝、星のごとく",
+      "subtitle": null,
+      "author": "凪良ゆう",
+      "publisher": "講談社",
+      "isbn13": "9784065281499",
+      "isbn10": "4065281490",
+      "publishedDate": "2022",
+      "pageCount": null,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000366625"
+    }
+  ],
+  "region": "JP"
+}

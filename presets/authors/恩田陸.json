@@ -1,0 +1,78 @@
+{
+  "id": "jp.author.riku-onda",
+  "title": "恩田陸",
+  "description": "小説家。著作に『蜜蜂と遠雷』がある。",
+  "books": [
+    {
+      "id": "jp.author.riku-onda.9784101234137",
+      "title": "六番目の小夜子",
+      "subtitle": null,
+      "author": "恩田陸",
+      "publisher": "新潮社",
+      "isbn13": "9784101234137",
+      "isbn10": "4101234132",
+      "publishedDate": "2001-01-30",
+      "pageCount": 352,
+      "bookDescription": "謎めいた転校生が現れた高校で、三年ごとに行われる秘密の行事が動き始める。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/123413/"
+    },
+    {
+      "id": "jp.author.riku-onda.9784101234120",
+      "title": "球形の季節",
+      "subtitle": null,
+      "author": "恩田陸",
+      "publisher": "新潮社",
+      "isbn13": "9784101234120",
+      "isbn10": "4101234124",
+      "publishedDate": "1999-01-28",
+      "pageCount": 352,
+      "bookDescription": "東北の町の高校生たちが、現実となっていく奇妙な噂の出所を追う。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/123412/"
+    },
+    {
+      "id": "jp.author.riku-onda.9784101234175",
+      "title": "夜のピクニック",
+      "subtitle": null,
+      "author": "恩田陸",
+      "publisher": "新潮社",
+      "isbn13": "9784101234175",
+      "isbn10": "4101234175",
+      "publishedDate": "2006-09-07",
+      "pageCount": 464,
+      "bookDescription": "高校の歩行祭を舞台に、同級生たちの交流を描く青春小説。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/123417/"
+    },
+    {
+      "id": "jp.author.riku-onda.9784101234168",
+      "title": "図書室の海",
+      "subtitle": null,
+      "author": "恩田陸",
+      "publisher": "新潮社",
+      "isbn13": "9784101234168",
+      "isbn10": "4101234167",
+      "publishedDate": "2005-06-26",
+      "pageCount": 320,
+      "bookDescription": "『六番目の小夜子』の番外編や『夜のピクニック』の前日譚などを収める短編集。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/123416/"
+    },
+    {
+      "id": "jp.author.riku-onda.9784344030039",
+      "title": "蜜蜂と遠雷",
+      "subtitle": null,
+      "author": "恩田陸",
+      "publisher": "幻冬舎",
+      "isbn13": "9784344030039",
+      "isbn10": "4344030036",
+      "publishedDate": "2016-09-23",
+      "pageCount": 512,
+      "bookDescription": "国際ピアノコンクールに参加する演奏者たちの経験と音楽への向き合い方を描く。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.gentosha.co.jp/book/detail/9784344030039/"
+    }
+  ],
+  "region": "JP"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "jp.author.mieko-kawakami",
+  "title": "川上未映子",
+  "description": "小説家。著作に『夏物語』がある。",
+  "books": [
+    {
+      "id": "jp.author.mieko-kawakami.9784101388632",
+      "title": "あこがれ",
+      "subtitle": null,
+      "author": "川上未映子",
+      "publisher": "新潮社",
+      "isbn13": "9784101388632",
+      "isbn10": "4101388636",
+      "publishedDate": "2018-06-28",
+      "pageCount": null,
+      "bookDescription": "麦彦とヘガティーという二人の子供が、身近な人々や未知の家族への憧れを抱く物語。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/138863/"
+    },
+    {
+      "id": "jp.author.mieko-kawakami.9784101388649",
+      "title": "ウィステリアと三人の女たち",
+      "subtitle": null,
+      "author": "川上未映子",
+      "publisher": "新潮社",
+      "isbn13": "9784101388649",
+      "isbn10": "4101388644",
+      "publishedDate": "2021-04-26",
+      "pageCount": 192,
+      "bookDescription": "女性たちの記憶や人間関係を題材とした四編の短編集。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/138864/"
+    },
+    {
+      "id": "jp.author.mieko-kawakami.9784101388656",
+      "title": "春のこわいもの",
+      "subtitle": null,
+      "author": "川上未映子",
+      "publisher": "新潮社",
+      "isbn13": "9784101388656",
+      "isbn10": "4101388652",
+      "publishedDate": "2025-03-28",
+      "pageCount": null,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/138865/"
+    },
+    {
+      "id": "jp.author.mieko-kawakami.9784163910543",
+      "title": "夏物語",
+      "subtitle": null,
+      "author": "川上未映子",
+      "publisher": "文藝春秋",
+      "isbn13": "9784163910543",
+      "isbn10": "4163910549",
+      "publishedDate": null,
+      "pageCount": null,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163910543"
+    }
+  ],
+  "region": "JP"
+}

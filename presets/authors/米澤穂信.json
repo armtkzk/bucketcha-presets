@@ -1,0 +1,92 @@
+{
+  "id": "jp.author.honobu-yonezawa",
+  "title": "米澤穂信",
+  "description": "小説家。著作に『黒牢城』がある。",
+  "books": [
+    {
+      "id": "jp.author.honobu-yonezawa.9784167773700",
+      "title": "インシテミル",
+      "subtitle": null,
+      "author": "米澤穂信",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167773700",
+      "isbn10": "4167773708",
+      "publishedDate": "2010-06-10",
+      "pageCount": 528,
+      "bookDescription": "高額報酬を求めて集まった十二人が、閉鎖された環境で謎の実験に参加する。",
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167773700"
+    },
+    {
+      "id": "jp.author.honobu-yonezawa.9784101287812",
+      "title": "ボトルネック",
+      "subtitle": null,
+      "author": "米澤穂信",
+      "publisher": "新潮社",
+      "isbn13": "9784101287812",
+      "isbn10": "4101287813",
+      "publishedDate": "2009-09-29",
+      "pageCount": 320,
+      "bookDescription": "少年が自分の代わりに姉が存在する別の世界に迷い込む。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/128781/"
+    },
+    {
+      "id": "jp.author.honobu-yonezawa.9784101287829",
+      "title": "儚い羊たちの祝宴",
+      "subtitle": null,
+      "author": "米澤穂信",
+      "publisher": "新潮社",
+      "isbn13": "9784101287829",
+      "isbn10": "4101287821",
+      "publishedDate": "2011-06-28",
+      "pageCount": 336,
+      "bookDescription": "読書サークルに関わる五つの事件を描く短編集。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/128782/"
+    },
+    {
+      "id": "jp.author.honobu-yonezawa.9784101287836",
+      "title": "リカーシブル",
+      "subtitle": null,
+      "author": "米澤穂信",
+      "publisher": "新潮社",
+      "isbn13": "9784101287836",
+      "isbn10": "410128783X",
+      "publishedDate": "2015-06-26",
+      "pageCount": 528,
+      "bookDescription": "父の失踪後に引っ越した少女が、町で相次ぐ奇妙な出来事に直面する。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/128783/"
+    },
+    {
+      "id": "jp.author.honobu-yonezawa.9784041113936",
+      "title": "黒牢城",
+      "subtitle": null,
+      "author": "米澤穂信",
+      "publisher": "KADOKAWA",
+      "isbn13": "9784041113936",
+      "isbn10": "4041113938",
+      "publishedDate": "2021-06-02",
+      "pageCount": 448,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.kadokawa.co.jp/product/322101000890/"
+    },
+    {
+      "id": "jp.author.honobu-yonezawa.9784163917269",
+      "title": "可燃物",
+      "subtitle": null,
+      "author": "米澤穂信",
+      "publisher": "文藝春秋",
+      "isbn13": "9784163917269",
+      "isbn10": "4163917268",
+      "publishedDate": "2023-07-25",
+      "pageCount": 280,
+      "bookDescription": "警察の捜査を題材とするミステリー短編集。",
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163917269"
+    }
+  ],
+  "region": "JP"
+}

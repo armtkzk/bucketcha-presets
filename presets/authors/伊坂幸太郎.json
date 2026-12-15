@@ -1,0 +1,92 @@
+{
+  "id": "jp.author.kotaro-isaka",
+  "title": "伊坂幸太郎",
+  "description": "小説家。著作に『ゴールデンスランバー』がある。",
+  "books": [
+    {
+      "id": "jp.author.kotaro-isaka.9784101250212",
+      "title": "オーデュボンの祈り",
+      "subtitle": null,
+      "author": "伊坂幸太郎",
+      "publisher": "新潮社",
+      "isbn13": "9784101250212",
+      "isbn10": "4101250219",
+      "publishedDate": "2003-11-28",
+      "pageCount": 480,
+      "bookDescription": "不思議な島に迷い込んだ青年が、未来を知る案山子の死をめぐる謎に向き合う。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/125021/"
+    },
+    {
+      "id": "jp.author.kotaro-isaka.9784101250236",
+      "title": "重力ピエロ",
+      "subtitle": null,
+      "author": "伊坂幸太郎",
+      "publisher": "新潮社",
+      "isbn13": "9784101250236",
+      "isbn10": "4101250235",
+      "publishedDate": "2006-06-28",
+      "pageCount": 496,
+      "bookDescription": "兄弟と父親を中心に、連続放火事件を通して家族のあり方を描く。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/125023/"
+    },
+    {
+      "id": "jp.author.kotaro-isaka.9784167745011",
+      "title": "死神の精度",
+      "subtitle": null,
+      "author": "伊坂幸太郎",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167745011",
+      "isbn10": "4167745011",
+      "publishedDate": "2008-02-08",
+      "pageCount": 352,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167745011"
+    },
+    {
+      "id": "jp.author.kotaro-isaka.9784101250229",
+      "title": "ラッシュライフ",
+      "subtitle": null,
+      "author": "伊坂幸太郎",
+      "publisher": "新潮社",
+      "isbn13": "9784101250229",
+      "isbn10": "4101250227",
+      "publishedDate": "2005-04-24",
+      "pageCount": 480,
+      "bookDescription": "異なる境遇の人々の行動が、互いに思いがけない影響を与えていく群像小説。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/125022/"
+    },
+    {
+      "id": "jp.author.kotaro-isaka.9784104596034",
+      "title": "ゴールデンスランバー",
+      "subtitle": null,
+      "author": "伊坂幸太郎",
+      "publisher": "新潮社",
+      "isbn13": "9784104596034",
+      "isbn10": "4104596035",
+      "publishedDate": "2007-11-30",
+      "pageCount": 512,
+      "bookDescription": "首相暗殺事件の容疑者となった元宅配員が、知人らの協力を得ながら逃亡する小説。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/459603/"
+    },
+    {
+      "id": "jp.author.kotaro-isaka.9784167923471",
+      "title": "死神の浮力",
+      "subtitle": null,
+      "author": "伊坂幸太郎",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167923471",
+      "isbn10": "4167923475",
+      "publishedDate": "2025-03-05",
+      "pageCount": 512,
+      "bookDescription": "娘を亡くした夫妻の前に、死を判定する役目を負った死神が現れる。",
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167923471"
+    }
+  ],
+  "region": "JP"
+}

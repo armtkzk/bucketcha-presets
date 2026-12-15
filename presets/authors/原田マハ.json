@@ -1,0 +1,92 @@
+{
+  "id": "jp.author.maha-harada",
+  "title": "原田マハ",
+  "description": "小説家。著作に『楽園のカンヴァス』がある。",
+  "books": [
+    {
+      "id": "jp.author.maha-harada.9784167801335",
+      "title": "キネマの神様",
+      "subtitle": null,
+      "author": "原田マハ",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167801335",
+      "isbn10": "4167801337",
+      "publishedDate": "2011-05-10",
+      "pageCount": 336,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167801335"
+    },
+    {
+      "id": "jp.author.maha-harada.9784101259611",
+      "title": "楽園のカンヴァス",
+      "subtitle": null,
+      "author": "原田マハ",
+      "publisher": "新潮社",
+      "isbn13": "9784101259611",
+      "isbn10": "4101259615",
+      "publishedDate": null,
+      "pageCount": 448,
+      "bookDescription": "絵画の真贋をめぐる調査に携わる人物たちを描く。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/125961/"
+    },
+    {
+      "id": "jp.author.maha-harada.9784167907266",
+      "title": "太陽の棘",
+      "subtitle": null,
+      "author": "原田マハ",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167907266",
+      "isbn10": "4167907267",
+      "publishedDate": "2016-11-10",
+      "pageCount": 272,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167907266"
+    },
+    {
+      "id": "jp.author.maha-harada.9784167914868",
+      "title": "サロメ",
+      "subtitle": null,
+      "author": "原田マハ",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167914868",
+      "isbn10": "4167914867",
+      "publishedDate": "2020-05-08",
+      "pageCount": 336,
+      "bookDescription": "画家オーブリー・ビアズリーとオスカー・ワイルドをめぐる物語。",
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167914868"
+    },
+    {
+      "id": "jp.author.maha-harada.9784167918873",
+      "title": "美しき愚かものたちのタブロー",
+      "subtitle": null,
+      "author": "原田マハ",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167918873",
+      "isbn10": "4167918870",
+      "publishedDate": "2022-06-07",
+      "pageCount": 496,
+      "bookDescription": "松方コレクションの形成と、日本に西洋美術館を築こうとする人々を描く。",
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167918873"
+    },
+    {
+      "id": "jp.author.maha-harada.9784167915711",
+      "title": "ハグとナガラ",
+      "subtitle": null,
+      "author": "原田マハ",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167915711",
+      "isbn10": "4167915715",
+      "publishedDate": "2020-10-07",
+      "pageCount": 208,
+      "bookDescription": "文庫オリジナルの短編集。",
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167915711"
+    }
+  ],
+  "region": "JP"
+}

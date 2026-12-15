@@ -1,0 +1,78 @@
+{
+  "id": "jp.author.kenji-miyazawa",
+  "title": "宮沢賢治",
+  "description": "小説家。著作に『新編 銀河鉄道の夜』がある。",
+  "books": [
+    {
+      "id": "jp.author.kenji-miyazawa.9784101092041",
+      "title": "新編 風の又三郎",
+      "subtitle": null,
+      "author": "宮沢賢治",
+      "publisher": "新潮社",
+      "isbn13": "9784101092041",
+      "isbn10": "4101092044",
+      "publishedDate": "1989-03-01",
+      "pageCount": 416,
+      "bookDescription": "謎の転校生を迎える子供たちの物語など、童話十六編を収める。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/109204/"
+    },
+    {
+      "id": "jp.author.kenji-miyazawa.9784101092065",
+      "title": "注文の多い料理店",
+      "subtitle": null,
+      "author": "宮沢賢治",
+      "publisher": "新潮社",
+      "isbn13": "9784101092065",
+      "isbn10": "4101092060",
+      "publishedDate": "1990-05-29",
+      "pageCount": null,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/109206/"
+    },
+    {
+      "id": "jp.author.kenji-miyazawa.9784101092072",
+      "title": "新編 宮沢賢治詩集",
+      "subtitle": null,
+      "author": "宮沢賢治",
+      "publisher": "新潮社",
+      "isbn13": "9784101092072",
+      "isbn10": "4101092079",
+      "publishedDate": "1991-08-01",
+      "pageCount": null,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/109207/"
+    },
+    {
+      "id": "jp.author.kenji-miyazawa.9784101092089",
+      "title": "ポラーノの広場",
+      "subtitle": null,
+      "author": "宮沢賢治",
+      "publisher": "新潮社",
+      "isbn13": "9784101092089",
+      "isbn10": "4101092087",
+      "publishedDate": "1995-01-30",
+      "pageCount": 560,
+      "bookDescription": "表題作と『銀河鉄道の夜』の初期稿など、童話十七編を収める。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/109208/"
+    },
+    {
+      "id": "jp.author.kenji-miyazawa.9784101092058",
+      "title": "新編 銀河鉄道の夜",
+      "subtitle": null,
+      "author": "宮沢賢治",
+      "publisher": "新潮社",
+      "isbn13": "9784101092058",
+      "isbn10": "4101092052",
+      "publishedDate": null,
+      "pageCount": null,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/109205/"
+    }
+  ],
+  "region": "JP"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "jp.author.shion-miura",
+  "title": "三浦しをん",
+  "description": "小説家。著作に『舟を編む』がある。",
+  "books": [
+    {
+      "id": "jp.author.shion-miura.9784167761011",
+      "title": "まほろ駅前多田便利軒",
+      "subtitle": null,
+      "author": "三浦しをん",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167761011",
+      "isbn10": "4167761017",
+      "publishedDate": "2009-01-09",
+      "pageCount": 352,
+      "bookDescription": "まほろ市で便利屋を営む多田と行天がさまざまな依頼を引き受ける。",
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167761011"
+    },
+    {
+      "id": "jp.author.shion-miura.9784167761028",
+      "title": "まほろ駅前番外地",
+      "subtitle": null,
+      "author": "三浦しをん",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167761028",
+      "isbn10": "4167761025",
+      "publishedDate": "2012-10-10",
+      "pageCount": 304,
+      "bookDescription": "多田と行天、周囲の住民を主人公にした短編集。",
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167761028"
+    },
+    {
+      "id": "jp.author.shion-miura.9784167909185",
+      "title": "まほろ駅前狂騒曲",
+      "subtitle": null,
+      "author": "三浦しをん",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167909185",
+      "isbn10": "4167909189",
+      "publishedDate": "2017-09-05",
+      "pageCount": 528,
+      "bookDescription": "まほろ市で便利屋を営む二人のもとに騒動が持ち込まれる。",
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167909185"
+    },
+    {
+      "id": "jp.author.shion-miura.9784104541089",
+      "title": "墨のゆらめき",
+      "subtitle": null,
+      "author": "三浦しをん",
+      "publisher": "新潮社",
+      "isbn13": "9784104541089",
+      "isbn10": "4104541087",
+      "publishedDate": "2023-05-31",
+      "pageCount": 232,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/454108/"
+    },
+    {
+      "id": "jp.author.shion-miura.9784104541096",
+      "title": "南から聞こえる歌",
+      "subtitle": null,
+      "author": "三浦しをん",
+      "publisher": "新潮社",
+      "isbn13": "9784104541096",
+      "isbn10": "4104541095",
+      "publishedDate": "2026-11-18",
+      "pageCount": 240,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/454109/"
+    },
+    {
+      "id": "jp.author.shion-miura.9784101167626",
+      "title": "天国旅行",
+      "subtitle": null,
+      "author": "三浦しをん",
+      "publisher": "新潮社",
+      "isbn13": "9784101167626",
+      "isbn10": "4101167621",
+      "publishedDate": "2013-07-29",
+      "pageCount": 320,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/116762/"
+    }
+  ],
+  "region": "JP"
+}

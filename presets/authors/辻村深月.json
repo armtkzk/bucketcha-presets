@@ -1,0 +1,64 @@
+{
+  "id": "jp.author.mizuki-tsujimura",
+  "title": "辻村深月",
+  "description": "小説家。著作に『冷たい校舎の時は止まる（上）』、『闇祓』がある。",
+  "books": [
+    {
+      "id": "jp.author.mizuki-tsujimura.9784062758222",
+      "title": "冷たい校舎の時は止まる",
+      "subtitle": null,
+      "author": "辻村深月",
+      "publisher": "講談社",
+      "isbn13": "9784062758222",
+      "isbn10": "4062758229",
+      "publishedDate": "2007-08",
+      "pageCount": null,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.kodansha.co.jp/book/products/0000204536"
+    },
+    {
+      "id": "jp.author.mizuki-tsujimura.9784591169711",
+      "title": "かがみの孤城",
+      "subtitle": null,
+      "author": "辻村深月",
+      "publisher": "ポプラ社",
+      "isbn13": "9784591169711",
+      "isbn10": "4591169715",
+      "publishedDate": "2021-03",
+      "pageCount": 415,
+      "bookDescription": "居場所を失った子どもたちが鏡の先にある城で出会う物語。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.poplar.co.jp/book/search/result/archive/8101421.html"
+    },
+    {
+      "id": "jp.author.mizuki-tsujimura.9784167913427",
+      "title": "東京會舘とわたし",
+      "subtitle": null,
+      "author": "辻村深月",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167913427",
+      "isbn10": "4167913429",
+      "publishedDate": "2019-09-03",
+      "pageCount": 320,
+      "bookDescription": "丸の内の東京會舘の歴史を、そこに集う人々の人生を通して描く。",
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167913427"
+    },
+    {
+      "id": "jp.author.mizuki-tsujimura.9784167817015",
+      "title": "太陽の坐る場所",
+      "subtitle": null,
+      "author": "辻村深月",
+      "publisher": "文藝春秋",
+      "isbn13": "9784167817015",
+      "isbn10": "4167817012",
+      "publishedDate": null,
+      "pageCount": null,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784167817015"
+    }
+  ],
+  "region": "JP"
+}

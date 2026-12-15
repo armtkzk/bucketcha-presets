@@ -1,0 +1,92 @@
+{
+  "id": "jp.author.ryunosuke-akutagawa",
+  "title": "芥川龍之介",
+  "description": "小説家。著作に『羅生門・鼻』がある。",
+  "books": [
+    {
+      "id": "jp.author.ryunosuke-akutagawa.9784101025025",
+      "title": "地獄変・偸盗",
+      "subtitle": null,
+      "author": "芥川龍之介",
+      "publisher": "新潮社",
+      "isbn13": "9784101025025",
+      "isbn10": "4101025029",
+      "publishedDate": "1968-11-19",
+      "pageCount": 256,
+      "bookDescription": "王朝時代に材を取った短編六編を収録する。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/102502/"
+    },
+    {
+      "id": "jp.author.ryunosuke-akutagawa.9784101025049",
+      "title": "奉教人の死",
+      "subtitle": null,
+      "author": "芥川龍之介",
+      "publisher": "新潮社",
+      "isbn13": "9784101025049",
+      "isbn10": "4101025045",
+      "publishedDate": "1968-11-19",
+      "pageCount": 256,
+      "bookDescription": "キリスト教信仰や異文化の接触を題材にした十一編を収録する。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/102504/"
+    },
+    {
+      "id": "jp.author.ryunosuke-akutagawa.9784101025056",
+      "title": "戯作三昧・一塊の土",
+      "subtitle": null,
+      "author": "芥川龍之介",
+      "publisher": "新潮社",
+      "isbn13": "9784101025056",
+      "isbn10": "4101025053",
+      "publishedDate": "1968-11-19",
+      "pageCount": 336,
+      "bookDescription": "曲亭馬琴を描く表題作など、江戸・明治・近代を舞台とした十三編を収録する。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/102505/"
+    },
+    {
+      "id": "jp.author.ryunosuke-akutagawa.9784101025032",
+      "title": "蜘蛛の糸・杜子春",
+      "subtitle": null,
+      "author": "芥川龍之介",
+      "publisher": "新潮社",
+      "isbn13": "9784101025032",
+      "isbn10": "4101025037",
+      "publishedDate": "1968-11-19",
+      "pageCount": 192,
+      "bookDescription": "救済や欲望を扱う児童向けの短編を集めた作品集。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/102503/"
+    },
+    {
+      "id": "jp.author.ryunosuke-akutagawa.9784101025063",
+      "title": "河童・或阿呆の一生",
+      "subtitle": null,
+      "author": "芥川龍之介",
+      "publisher": "新潮社",
+      "isbn13": "9784101025063",
+      "isbn10": "4101025061",
+      "publishedDate": "1968-12-17",
+      "pageCount": 288,
+      "bookDescription": "晩年の創作六編を収録する。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/102506/"
+    },
+    {
+      "id": "jp.author.ryunosuke-akutagawa.9784101025018",
+      "title": "羅生門・鼻",
+      "subtitle": null,
+      "author": "芥川龍之介",
+      "publisher": "新潮社",
+      "isbn13": "9784101025018",
+      "isbn10": "4101025010",
+      "publishedDate": null,
+      "pageCount": null,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/102501/"
+    }
+  ],
+  "region": "JP"
+}

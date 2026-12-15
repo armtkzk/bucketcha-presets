@@ -1,0 +1,64 @@
+{
+  "id": "jp.author.sayaka-murata",
+  "title": "村田沙耶香",
+  "description": "小説家。著作に『コンビニ人間』がある。",
+  "books": [
+    {
+      "id": "jp.author.sayaka-murata.9784101257129",
+      "title": "タダイマトビラ",
+      "subtitle": null,
+      "author": "村田沙耶香",
+      "publisher": "新潮社",
+      "isbn13": "9784101257129",
+      "isbn10": "4101257124",
+      "publishedDate": "2016-10-28",
+      "pageCount": 240,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/125712/"
+    },
+    {
+      "id": "jp.author.sayaka-murata.9784163906188",
+      "title": "コンビニ人間",
+      "subtitle": null,
+      "author": "村田沙耶香",
+      "publisher": "文藝春秋",
+      "isbn13": "9784163906188",
+      "isbn10": "4163906185",
+      "publishedDate": "2016-07-27",
+      "pageCount": 160,
+      "bookDescription": "コンビニで働き続ける女性の日常を通じて、社会の規範や普通とされる生き方を描く。",
+      "coverImageURL": null,
+      "sourceURL": "https://books.bunshun.jp/ud/book/num/9784163906188?modal=buy"
+    },
+    {
+      "id": "jp.author.sayaka-murata.9784101257136",
+      "title": "地球星人",
+      "subtitle": null,
+      "author": "村田沙耶香",
+      "publisher": "新潮社",
+      "isbn13": "9784101257136",
+      "isbn10": "4101257132",
+      "publishedDate": "2021-03-27",
+      "pageCount": 336,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/125713/"
+    },
+    {
+      "id": "jp.author.sayaka-murata.9784101257112",
+      "title": "ギンイロノウタ",
+      "subtitle": null,
+      "author": "村田沙耶香",
+      "publisher": "新潮社",
+      "isbn13": "9784101257112",
+      "isbn10": "4101257116",
+      "publishedDate": "2013-12-25",
+      "pageCount": 288,
+      "bookDescription": "孤独を抱える少女を描く表題作と、大学生の恋愛と殺意を扱う中編を収録。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/125711/"
+    }
+  ],
+  "region": "JP"
+}

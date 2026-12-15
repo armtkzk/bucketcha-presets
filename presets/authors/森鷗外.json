@@ -1,0 +1,78 @@
+{
+  "id": "jp.author.ogai-mori",
+  "title": "森鷗外",
+  "description": "小説家。著作に『阿部一族・舞姫』がある。",
+  "books": [
+    {
+      "id": "jp.author.ogai-mori.9784101020013",
+      "title": "雁",
+      "subtitle": null,
+      "author": "森鷗外",
+      "publisher": "新潮社",
+      "isbn13": "9784101020013",
+      "isbn10": "4101020019",
+      "publishedDate": "1948-12-07",
+      "pageCount": 192,
+      "bookDescription": "高利貸しの妾になったお玉と大学生の岡田との関わりを描く。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/102001/"
+    },
+    {
+      "id": "jp.author.ogai-mori.9784101020020",
+      "title": "青年",
+      "subtitle": null,
+      "author": "森鷗外",
+      "publisher": "新潮社",
+      "isbn13": "9784101020020",
+      "isbn10": "4101020027",
+      "publishedDate": "1948-12-17",
+      "pageCount": 336,
+      "bookDescription": "作家志望の青年の上京後の経験と内面の変化を描く。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/102002/"
+    },
+    {
+      "id": "jp.author.ogai-mori.9784101020037",
+      "title": "ヰタ・セクスアリス",
+      "subtitle": null,
+      "author": "森鷗外",
+      "publisher": "新潮社",
+      "isbn13": "9784101020037",
+      "isbn10": "4101020035",
+      "publishedDate": "1949-12-02",
+      "pageCount": 192,
+      "bookDescription": "哲学講師が自らの性に関する記憶を振り返る自伝体小説。",
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/102003/"
+    },
+    {
+      "id": "jp.author.ogai-mori.9784101020051",
+      "title": "山椒大夫・高瀬舟",
+      "subtitle": null,
+      "author": "森鷗外",
+      "publisher": "新潮社",
+      "isbn13": "9784101020051",
+      "isbn10": "4101020051",
+      "publishedDate": "1968-06-03",
+      "pageCount": 384,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/102005/"
+    },
+    {
+      "id": "jp.author.ogai-mori.9784101020044",
+      "title": "阿部一族・舞姫",
+      "subtitle": null,
+      "author": "森鷗外",
+      "publisher": "新潮社",
+      "isbn13": "9784101020044",
+      "isbn10": "4101020043",
+      "publishedDate": null,
+      "pageCount": null,
+      "bookDescription": null,
+      "coverImageURL": null,
+      "sourceURL": "https://www.shinchosha.co.jp/book/102004/"
+    }
+  ],
+  "region": "JP"
+}
