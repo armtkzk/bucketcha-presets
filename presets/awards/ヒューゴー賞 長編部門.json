@@ -5,7 +5,7 @@
   "books": [
     {
       "id": "hugo-best-novel-2000-1",
-      "title": "最果ての銀河船団 上",
+      "title": "最果ての銀河船団",
       "subtitle": null,
       "author": "ヴァーナー・ヴィンジ",
       "publisher": "東京創元社",
@@ -19,7 +19,7 @@
     },
     {
       "id": "hugo-best-novel-2001-1",
-      "title": "ハリー・ポッターと炎のゴブレット 上",
+      "title": "ハリー・ポッターと炎のゴブレット",
       "subtitle": null,
       "author": "J・K・ローリング",
       "publisher": "静山社",
@@ -33,7 +33,7 @@
     },
     {
       "id": "hugo-best-novel-2002-1",
-      "title": "アメリカン・ゴッズ 上",
+      "title": "アメリカン・ゴッズ",
       "subtitle": null,
       "author": "ニール・ゲイマン",
       "publisher": "角川書店",
@@ -61,7 +61,7 @@
     },
     {
       "id": "hugo-best-novel-2004-1",
-      "title": "影の棲む城 上",
+      "title": "影の棲む城",
       "subtitle": null,
       "author": "ロイス・マクマスター・ビジョルド",
       "publisher": "東京創元社",
@@ -75,7 +75,7 @@
     },
     {
       "id": "hugo-best-novel-2005-1",
-      "title": "ジョナサン・ストレンジとミスター・ノレル 1",
+      "title": "ジョナサン・ストレンジとミスター・ノレル",
       "subtitle": null,
       "author": "スザンナ・クラーク",
       "publisher": "ヴィレッジブックス",
@@ -89,7 +89,7 @@
     },
     {
       "id": "hugo-best-novel-2006-1",
-      "title": "時間封鎖 上",
+      "title": "時間封鎖",
       "subtitle": null,
       "author": "ロバート・チャールズ・ウィルスン",
       "publisher": "東京創元社",
@@ -103,7 +103,7 @@
     },
     {
       "id": "hugo-best-novel-2007-1",
-      "title": "レインボーズ・エンド 上",
+      "title": "レインボーズ・エンド",
       "subtitle": null,
       "author": "ヴァーナー・ヴィンジ",
       "publisher": "東京創元社",
@@ -117,7 +117,7 @@
     },
     {
       "id": "hugo-best-novel-2008-1",
-      "title": "ユダヤ警官同盟 上",
+      "title": "ユダヤ警官同盟",
       "subtitle": null,
       "author": "マイケル・シェイボン",
       "publisher": "新潮社",
@@ -159,7 +159,7 @@
     },
     {
       "id": "hugo-best-novel-2010-2",
-      "title": "ねじまき少女 上",
+      "title": "ねじまき少女",
       "subtitle": null,
       "author": "パオロ・バチガルピ",
       "publisher": "早川書房",
@@ -187,7 +187,7 @@
     },
     {
       "id": "hugo-best-novel-2012-1",
-      "title": "図書室の魔法 上",
+      "title": "図書室の魔法",
       "subtitle": null,
       "author": "ジョー・ウォルトン",
       "publisher": "東京創元社",
@@ -285,7 +285,7 @@
     },
     {
       "id": "hugo-best-novel-2019-1",
-      "title": "宇宙へ 上",
+      "title": "宇宙へ",
       "subtitle": null,
       "author": "メアリ・ロビネット・コワル",
       "publisher": "早川書房",
@@ -299,7 +299,7 @@
     },
     {
       "id": "hugo-best-novel-2020-1",
-      "title": "帝国という名の記憶 上",
+      "title": "帝国という名の記憶",
       "subtitle": null,
       "author": "アーカディ・マーティーン",
       "publisher": "早川書房",
@@ -327,7 +327,7 @@
     },
     {
       "id": "hugo-best-novel-2022-1",
-      "title": "平和という名の廃墟 上",
+      "title": "平和という名の廃墟",
       "subtitle": null,
       "author": "アーカディ・マーティーン",
       "publisher": "早川書房",

@@ -5,7 +5,7 @@
   "books": [
     {
       "id": "edgar-best-novel-2000-1",
-      "title": "骨 上",
+      "title": "骨",
       "subtitle": null,
       "author": "ジャン・バーク",
       "publisher": "講談社",
@@ -145,7 +145,7 @@
     },
     {
       "id": "edgar-best-novel-2010-1",
-      "title": "ラスト・チャイルド 上",
+      "title": "ラスト・チャイルド",
       "subtitle": null,
       "author": "ジョン・ハート",
       "publisher": "早川書房",
@@ -215,7 +215,7 @@
     },
     {
       "id": "edgar-best-novel-2015-1",
-      "title": "ミスター・メルセデス 上",
+      "title": "ミスター・メルセデス",
       "subtitle": null,
       "author": "スティーヴン・キング",
       "publisher": "文藝春秋",

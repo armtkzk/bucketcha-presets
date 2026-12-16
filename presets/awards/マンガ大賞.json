@@ -5,7 +5,7 @@
   "books": [
     {
       "id": "manga-taisho-2008",
-      "title": "岳 1",
+      "title": "岳",
       "subtitle": null,
       "author": "石塚真一",
       "publisher": "小学館",
@@ -19,7 +19,7 @@
     },
     {
       "id": "manga-taisho-2009",
-      "title": "ちはやふる 1",
+      "title": "ちはやふる",
       "subtitle": null,
       "author": "末次由紀",
       "publisher": "講談社",
@@ -33,7 +33,7 @@
     },
     {
       "id": "manga-taisho-2010",
-      "title": "テルマエ・ロマエ I",
+      "title": "テルマエ・ロマエ",
       "subtitle": null,
       "author": "ヤマザキマリ",
       "publisher": "KADOKAWA",
@@ -47,7 +47,7 @@
     },
     {
       "id": "manga-taisho-2011",
-      "title": "3月のライオン 1",
+      "title": "3月のライオン",
       "subtitle": null,
       "author": "羽海野チカ",
       "publisher": "白泉社",
@@ -61,7 +61,7 @@
     },
     {
       "id": "manga-taisho-2012",
-      "title": "銀の匙 Silver Spoon 1",
+      "title": "銀の匙 Silver Spoon",
       "subtitle": null,
       "author": "荒川弘",
       "publisher": "小学館",
@@ -75,7 +75,7 @@
     },
     {
       "id": "manga-taisho-2013",
-      "title": "海街diary 1",
+      "title": "海街diary",
       "subtitle": "蝉時雨のやむ頃",
       "author": "吉田秋生",
       "publisher": "小学館",
@@ -89,7 +89,7 @@
     },
     {
       "id": "manga-taisho-2014",
-      "title": "乙嫁語り 1",
+      "title": "乙嫁語り",
       "subtitle": null,
       "author": "森薫",
       "publisher": "KADOKAWA",
@@ -103,7 +103,7 @@
     },
     {
       "id": "manga-taisho-2015",
-      "title": "かくかくしかじか 1",
+      "title": "かくかくしかじか",
       "subtitle": null,
       "author": "東村アキコ",
       "publisher": "集英社",
@@ -117,7 +117,7 @@
     },
     {
       "id": "manga-taisho-2016",
-      "title": "ゴールデンカムイ 1",
+      "title": "ゴールデンカムイ",
       "subtitle": null,
       "author": "野田サトル",
       "publisher": "集英社",
@@ -131,7 +131,7 @@
     },
     {
       "id": "manga-taisho-2017",
-      "title": "響 ～小説家になる方法～ 1",
+      "title": "響 ～小説家になる方法～",
       "subtitle": null,
       "author": "柳本光晴",
       "publisher": "小学館",
@@ -145,7 +145,7 @@
     },
     {
       "id": "manga-taisho-2018",
-      "title": "BEASTARS 1",
+      "title": "BEASTARS",
       "subtitle": null,
       "author": "板垣巴留",
       "publisher": "秋田書店",
@@ -159,7 +159,7 @@
     },
     {
       "id": "manga-taisho-2019",
-      "title": "彼方のアストラ 1",
+      "title": "彼方のアストラ",
       "subtitle": null,
       "author": "篠原健太",
       "publisher": "集英社",
@@ -173,7 +173,7 @@
     },
     {
       "id": "manga-taisho-2020",
-      "title": "ブルーピリオド 1",
+      "title": "ブルーピリオド",
       "subtitle": null,
       "author": "山口つばさ",
       "publisher": "講談社",
@@ -187,7 +187,7 @@
     },
     {
       "id": "manga-taisho-2021",
-      "title": "葬送のフリーレン 1",
+      "title": "葬送のフリーレン",
       "subtitle": null,
       "author": "山田鐘人 / アベツカサ",
       "publisher": "小学館",
@@ -201,7 +201,7 @@
     },
     {
       "id": "manga-taisho-2022",
-      "title": "ダーウィン事変 1",
+      "title": "ダーウィン事変",
       "subtitle": null,
       "author": "うめざわしゅん",
       "publisher": "講談社",
@@ -215,7 +215,7 @@
     },
     {
       "id": "manga-taisho-2023",
-      "title": "これ描いて死ね 1",
+      "title": "これ描いて死ね",
       "subtitle": null,
       "author": "とよ田みのる",
       "publisher": "小学館",
@@ -229,7 +229,7 @@
     },
     {
       "id": "manga-taisho-2024",
-      "title": "君と宇宙を歩くために 1",
+      "title": "君と宇宙を歩くために",
       "subtitle": null,
       "author": "泥ノ田犬彦",
       "publisher": "講談社",
@@ -243,7 +243,7 @@
     },
     {
       "id": "manga-taisho-2025",
-      "title": "ありす、宇宙までも 1",
+      "title": "ありす、宇宙までも",
       "subtitle": null,
       "author": "売野機子",
       "publisher": "小学館",
@@ -257,7 +257,7 @@
     },
     {
       "id": "manga-taisho-2026",
-      "title": "本なら売るほど 1",
+      "title": "本なら売るほど",
       "subtitle": null,
       "author": "児島青",
       "publisher": "KADOKAWA",

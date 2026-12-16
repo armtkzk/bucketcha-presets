@@ -5,7 +5,7 @@
   "books": [
     {
       "id": "nobel-literature-1905-1",
-      "title": "クォ・ヴァディス 上",
+      "title": "クォ・ヴァディス",
       "subtitle": "ネロの時代の物語",
       "author": "ヘンリク・シェンキェヴィチ",
       "publisher": "岩波書店",
@@ -33,7 +33,7 @@
     },
     {
       "id": "nobel-literature-1909-1",
-      "title": "ニルスのふしぎな旅 上",
+      "title": "ニルスのふしぎな旅",
       "subtitle": null,
       "author": "セルマ・ラーゲルレーヴ",
       "publisher": "福音館書店",
@@ -89,7 +89,7 @@
     },
     {
       "id": "nobel-literature-1915-1",
-      "title": "ジャン・クリストフ 1",
+      "title": "ジャン・クリストフ",
       "subtitle": null,
       "author": "ロマン・ローラン",
       "publisher": "岩波書店",
@@ -145,7 +145,7 @@
     },
     {
       "id": "nobel-literature-1924-1",
-      "title": "農民 1",
+      "title": "農民",
       "subtitle": null,
       "author": "ヴワディスワフ・レイモント",
       "publisher": "春秋社",
@@ -201,7 +201,7 @@
     },
     {
       "id": "nobel-literature-1929-1",
-      "title": "ブッデンブローク家の人びと 上",
+      "title": "ブッデンブローク家の人びと",
       "subtitle": null,
       "author": "トーマス・マン",
       "publisher": "岩波書店",
@@ -215,7 +215,7 @@
     },
     {
       "id": "nobel-literature-1930-1",
-      "title": "ノーベル賞文学全集 5",
+      "title": "ノーベル賞文学全集",
       "subtitle": null,
       "author": "シンクレア・ルイス",
       "publisher": "主婦の友社",
@@ -285,7 +285,7 @@
     },
     {
       "id": "nobel-literature-1937-1",
-      "title": "チボー家の人々 1",
+      "title": "チボー家の人々",
       "subtitle": null,
       "author": "ロジェ・マルタン・デュ・ガール",
       "publisher": "白水社",
@@ -299,7 +299,7 @@
     },
     {
       "id": "nobel-literature-1938-1",
-      "title": "大地 1",
+      "title": "大地",
       "subtitle": null,
       "author": "パール・S・バック",
       "publisher": "新潮社",
@@ -355,7 +355,7 @@
     },
     {
       "id": "nobel-literature-1949-1",
-      "title": "響きと怒り 上",
+      "title": "響きと怒り",
       "subtitle": null,
       "author": "ウィリアム・フォークナー",
       "publisher": "岩波書店",
@@ -411,7 +411,7 @@
     },
     {
       "id": "nobel-literature-1953-1",
-      "title": "第二次世界大戦 1",
+      "title": "第二次世界大戦",
       "subtitle": null,
       "author": "ウィンストン・チャーチル",
       "publisher": "河出書房新社",
@@ -467,7 +467,7 @@
     },
     {
       "id": "nobel-literature-1958-1",
-      "title": "ドクトル・ジバゴ 上",
+      "title": "ドクトル・ジバゴ",
       "subtitle": null,
       "author": "ボリス・パステルナーク",
       "publisher": "新潮社",
@@ -495,7 +495,7 @@
     },
     {
       "id": "nobel-literature-1962-1",
-      "title": "怒りの葡萄 上",
+      "title": "怒りの葡萄",
       "subtitle": null,
       "author": "ジョン・スタインベック",
       "publisher": "新潮社",
@@ -523,7 +523,7 @@
     },
     {
       "id": "nobel-literature-1965-1",
-      "title": "静かなドン 1",
+      "title": "静かなドン",
       "subtitle": null,
       "author": "ミハイル・ショーロホフ",
       "publisher": "岩波書店",
@@ -621,7 +621,7 @@
     },
     {
       "id": "nobel-literature-1973-1",
-      "title": "ヴォス 上",
+      "title": "ヴォス",
       "subtitle": "オーストラリア探険家の物語",
       "author": "パトリック・ホワイト",
       "publisher": "サイマル出版会",
@@ -649,7 +649,7 @@
     },
     {
       "id": "nobel-literature-1976-1",
-      "title": "ハーツォグ 上",
+      "title": "ハーツォグ",
       "subtitle": null,
       "author": "ソール・ベロウ",
       "publisher": "早川書房",
@@ -789,7 +789,7 @@
     },
     {
       "id": "nobel-literature-1991-1",
-      "title": "バーガーの娘 1",
+      "title": "バーガーの娘",
       "subtitle": null,
       "author": "ナディン・ゴーディマ",
       "publisher": "みすず書房",
@@ -943,7 +943,7 @@
     },
     {
       "id": "nobel-literature-2005-1",
-      "title": "ハロルド・ピンター全集（全3巻）",
+      "title": "ハロルド・ピンター全集",
       "subtitle": null,
       "author": "ハロルド・ピンター",
       "publisher": "新潮社",
@@ -1013,7 +1013,7 @@
     },
     {
       "id": "nobel-literature-2010-1",
-      "title": "緑の家 上",
+      "title": "緑の家",
       "subtitle": null,
       "author": "マリオ・バルガス＝リョサ",
       "publisher": "岩波書店",
@@ -1041,7 +1041,7 @@
     },
     {
       "id": "nobel-literature-2012-1",
-      "title": "赤い高粱 上",
+      "title": "赤い高粱",
       "subtitle": null,
       "author": "莫言",
       "publisher": "岩波書店",
