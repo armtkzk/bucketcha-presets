@@ -153,7 +153,7 @@
       "isbn10": null,
       "publishedDate": "1932-11",
       "pageCount": 517,
-      "bookDescription": null,
+      "bookDescription": "ポーランドの農村リプツェ。裕福な農夫ボルィナが若い娘ヤグナを妻に迎えるが、彼女はボルィナの息子アンテクに心を寄せている。四季の移り変わりを背景に、村の人々の暮らしと愛憎、土地をめぐる葛藤を描く。",
       "coverImageURL": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c9ad85c05e71e9957ef9eb2de78bfac541351a9a/i-img1200x900-1633081259esstyy48313.jpg",
       "sourceURL": "https://ci.nii.ac.jp/ncid/BB01978399?l=ja"
     },
@@ -195,7 +195,7 @@
       "isbn10": null,
       "publishedDate": "1966-05",
       "pageCount": 514,
-      "bookDescription": null,
+      "bookDescription": "イプセンの戯曲『人形の家』『建築師ソルネス』と、ウンセットの中世ノルウェーを舞台とする小説『花嫁の冠』を収録した北欧文学の作品集。",
       "coverImageURL": "https://www.kosho.or.jp/upload/save_image/18000220/20230420131547389794_a2f3fcc6ed734178212f0f1bd57883a4.jpg",
       "sourceURL": "https://ci.nii.ac.jp/ncid/BN04986922"
     },
@@ -223,7 +223,7 @@
       "isbn10": null,
       "publishedDate": "1972-03",
       "pageCount": 446,
-      "bookDescription": null,
+      "bookDescription": "ノーベル文学賞作家三人の作品を収めた全集第5巻。デレッダの『コロンバ』『誘惑』『マルヴー一家』、ウンセットの作品、シンクレア・ルイスの『バビット』などを収録する。",
       "coverImageURL": "https://www.kosho.or.jp/upload/save_image/28000130/20170925220030048786_4d432fdffdd99a31e4a7ad6969668d4c.jpg",
       "sourceURL": "https://lib-opac.mc.beppu-u.ac.jp/webopac/catdbl.do?hidden_return_link=true&pkey=BB20585558"
     },
@@ -265,7 +265,7 @@
       "isbn10": null,
       "publishedDate": "1958",
       "pageCount": 416,
-      "bookDescription": null,
+      "bookDescription": "『作者を探がす六人の登場人物』『御意にまかす』『ヘンリイ四世』『本日は即興劇を』『未知の女』『各人各説』を収めた戯曲集。現実と虚構、人間の自己認識を問いかける。",
       "coverImageURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1Reym-j-uddJpdCY57_BkbvitpCi-az3XC-Zh80wPl_Irj-aMucRC6Yc&s=10",
       "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000984017"
     },
@@ -279,7 +279,7 @@
       "isbn10": null,
       "publishedDate": "1956",
       "pageCount": 184,
-      "bookDescription": null,
+      "bookDescription": "1912年の夏、俳優ジェイムズと妻メアリー、二人の息子が過ごす一日。薬物依存や病、過去のわだかまりが家族の会話を通じて明らかになり、互いを愛しながらも傷つけ合う家族の姿が描かれる。",
       "coverImageURL": "https://www.kosho.or.jp/upload/save_image/12050580/20220828160632355067_5b66f879bc5aeed5238d9446cec4e1ca.jpg",
       "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000039-I1664043"
     },
@@ -293,7 +293,7 @@
       "isbn10": null,
       "publishedDate": "1962",
       "pageCount": 356,
-      "bookDescription": null,
+      "bookDescription": "厳格な父のもとに育った兄アントワーヌと弟ジャック。弟の家出をきっかけに、対照的な生き方を選ぶ兄弟の物語が始まる。第一次世界大戦へ向かうヨーロッパの社会と思想を背景に、一家の運命を描く。",
       "coverImageURL": "https://m.media-amazon.com/images/I/71KQczyly8L._AC_UF1000,1000_QL80_.jpg",
       "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000946855"
     },
@@ -447,7 +447,7 @@
       "isbn10": null,
       "publishedDate": "1957",
       "pageCount": 445,
-      "bookDescription": null,
+      "bookDescription": "20世紀初頭のアイスランド。長年の奉公を終えた羊飼いビャルトゥルは、自分の土地で誰にも依存せずに生きようとする。しかし、貧困や厳しい自然、父からの自立を求める娘との対立が彼の信念を揺さぶる。",
       "coverImageURL": "https://www.yomitaya.co.jp/wp-content/uploads/2026/07/253934.jpg",
       "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000970122"
     },
@@ -475,7 +475,7 @@
       "isbn10": "410228401X",
       "publishedDate": "1989-04",
       "pageCount": 510,
-      "bookDescription": null,
+      "bookDescription": "ロシアで孤児となったユーリー・ジバゴは医師を志す。一方、少女ラーラも過酷な境遇から自らの人生を切り開こうとする。第一次世界大戦とロシア革命の混乱が、二人の運命を大きく変えていく。",
       "coverImageURL": "https://m.media-amazon.com/images/I/51hkKKxF8ML._AC_UF1000,1000_QL80_.jpg",
       "sourceURL": "https://www.kinokuniya.co.jp/f/dsg-01-9784102284018"
     },
@@ -489,7 +489,7 @@
       "isbn10": "4770402201",
       "publishedDate": "1978",
       "pageCount": 364,
-      "bookDescription": null,
+      "bookDescription": "ボスニアの町ヴィシェグラードに架かるドリナ川の橋。その建設から第一次世界大戦までの約350年をたどり、異なる宗教や文化を持つ住民たちの暮らしと、支配体制の変化に翻弄される人々の運命を描く。",
       "coverImageURL": "https://assets.st-note.com/img/1769576014-1FStDaCQT59cWV3p8Hyhrlmi.jpg",
       "sourceURL": "https://www.library.pref.ishikawa.lg.jp/wo/opc_srh/srh_detail/1005010080056"
     },
@@ -545,7 +545,7 @@
       "isbn10": null,
       "publishedDate": "1984-11",
       "pageCount": 315,
-      "bookDescription": null,
+      "bookDescription": "独裁政権下の社会を舞台に、権力が人々の暮らしや人間関係を変えていく様子を描く小説『大統領閣下』と、グアテマラの伝承を題材とした『グアテマラ伝説集』を収録する。",
       "coverImageURL": "https://cdn.image.st-hatena.com/image/scale/b7657816bd55003d02478ca760d7251b0a1bf386/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fglobalhead%2F20190331%2F20190331191748.jpg",
       "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001712106"
     },
@@ -601,7 +601,7 @@
       "isbn10": "4893911163",
       "publishedDate": "1989-01",
       "pageCount": 106,
-      "bookDescription": null,
+      "bookDescription": "若きパブロ・ネルーダによる1924年刊行の詩集。二十篇の愛の詩と一篇の絶望の歌を通して、恋愛の喜びや欲望、別離の悲しみ、失われた愛への思いを表現する。",
       "coverImageURL": "https://gbaike-image.cdn.bcebos.com/adaf2edda3cc7cd98d1035b4155b363fb80e7bec3b1e/adaf2edda3cc7cd98d1035b4155b363fb80e7bec3b1e_url?x-bce-process=image/format,f_auto/resize,m_lfit,h_1024,limit_1",
       "sourceURL": "https://ci.nii.ac.jp/ncid/BN05670913"
     },
@@ -615,7 +615,7 @@
       "isbn10": null,
       "publishedDate": "1975",
       "pageCount": 222,
-      "bookDescription": null,
+      "bookDescription": "逃亡中の男と知り合った若い女性カタリーナは、新聞記者の偏った報道によって犯罪者と関係があるかのように扱われる。私生活まで暴かれ、追い詰められていく彼女の姿を通して、報道の暴力と個人の尊厳を問う。",
       "coverImageURL": "https://www.kosho.or.jp/upload/save_image/31200080/07221304_6a60413ee2e18.jpg",
       "sourceURL": "https://ci.nii.ac.jp/ncid/BN01366681"
     },
@@ -629,7 +629,7 @@
       "isbn10": "4377211250",
       "publishedDate": "1997",
       "pageCount": 279,
-      "bookDescription": null,
+      "bookDescription": "1854年のオーストラリア。ドイツ人探検家ヴォスは大陸内部を目指して旅に出る。出発前に出会ったローラとの精神的なつながりを抱えながら、過酷な自然と探検隊内部の対立に直面する。",
       "coverImageURL": "https://m.media-amazon.com/images/I/5150HD1VKPL._AC_UF1000,1000_QL80_.jpg",
       "sourceURL": "https://www.lib.city.minato.tokyo.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1009710047165"
     },
@@ -657,7 +657,7 @@
       "isbn10": null,
       "publishedDate": "1981-09",
       "pageCount": 267,
-      "bookDescription": null,
+      "bookDescription": "妻との結婚生活が破綻した学者モーゼス・ハーツォグは、家族や友人、思想家たちに宛てた手紙を書き続ける。投函されない手紙を通じて、これまでの人生や失敗、自分と社会との関係を振り返る。",
       "coverImageURL": "https://m.media-amazon.com/images/I/51HE2NY1NZL._AC_UF1000,1000_QL80_.jpg",
       "sourceURL": "https://www.lib.city.minato.tokyo.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1006010044095"
     },
@@ -671,7 +671,7 @@
       "isbn10": "4907758014",
       "publishedDate": "2000-02",
       "pageCount": 348,
-      "bookDescription": null,
+      "bookDescription": "ポーランドを巡業する手品師ヤシャは、ワルシャワで複数の女性との関係に揺れ動く。自由な生き方を求めてきた彼は、やがて人生の大きな転機を迎え、自らの生き方を問い直すことになる。",
       "coverImageURL": "https://m.media-amazon.com/images/I/51hRM43c-gL._AC_UF1000,1000_QL80_.jpg",
       "sourceURL": "https://www.lib.city.minato.tokyo.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1009810122549"
     },
@@ -937,7 +937,7 @@
       "isbn10": "4886296351",
       "publishedDate": "2002-02",
       "pageCount": 418,
-      "bookDescription": null,
+      "bookDescription": "ウィーンの音楽院でピアノを教えるエリカは、母親の強い支配のもとで暮らしている。若い教え子ヴァルターとの関係をきっかけに、抑圧されてきた欲望や支配への執着があらわになっていく。",
       "coverImageURL": "https://m.media-amazon.com/images/I/5191K1FDKQL._SL500_.jpg",
       "sourceURL": "https://www.lib.city.minato.tokyo.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1009810249646"
     },
