@@ -70,7 +70,7 @@
       "publishedDate": "1954-05",
       "pageCount": 131,
       "bookDescription": "ハウプトマン作 ; 久保栄訳\n\n（岩波文庫, 5226, 赤(32)-750, 赤(32)-428-1）\n\n岩波書店, 1954.5",
-      "coverImageURL": null,
+      "coverImageURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRlFDuasAunuYJhj5YxIf9EGhlmS_gbNYuRzf0ZiKbpQ&s",
       "sourceURL": "https://ci.nii.ac.jp/ncid/BN01039583"
     },
     {
@@ -111,8 +111,8 @@
       "isbn10": null,
       "publishedDate": "1952-10",
       "pageCount": 240,
-      "bookDescription": null,
-      "coverImageURL": null,
+      "bookDescription": "主人公である無名の書き手の青年は、仕事も金もなく、ノルウェー首都クリスチャニア（現オスロ）をさまよっている。空腹に耐えては持ち物を質に入れ、ようやく手にした金でパンを買って食べ尽くす。知らない女性をつけ回し、施しをした老人の何気ないしぐさに突然腹を立て、間違ってもらった釣り銭をせしめ、木くずや自分の指まで口にしようとする。妄想が進み、見えない誰かに向かって語りかけたり、自分自身と激しく言い争ったりするようになる。\nそれでも彼は、正直であろうとし、作品を書き上げようとし、他人の援助すら拒んで自尊心を守ろうとする。「まっとうな自分」でいたいという願いが、彼をかろうじて支えている。空腹、創作欲、プライドが交錯し、理性と衝動がせめぎ合う中で、読者は主人公の揺れる意識と誇りに引き込まれていく。",
+      "coverImageURL": "https://m.media-amazon.com/images/I/71-zxs2dhfL._UF1000,1000_QL80_.jpg",
       "sourceURL": "https://ci.nii.ac.jp/ncid/BA30350923?l=ja"
     },
     {
@@ -139,8 +139,8 @@
       "isbn10": null,
       "publishedDate": "1990-01",
       "pageCount": 550,
-      "bookDescription": null,
-      "coverImageURL": null,
+      "bookDescription": "芸術至上主義，象徴主義，神秘主義，アイルランドの民族意識と神話伝説等々の複合体とでも言うべきイェイツの詩54篇を精選．芸術至上主義，象徴主義，神秘主義，アイルランドの民族意識と神話伝説等々の複合体とでも言うべきイェイツの詩54篇を精選．",
+      "coverImageURL": "https://m.media-amazon.com/images/I/51xiQl-9HbL._AC_UF1000,1000_QL80_.jpg",
       "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002109819"
     },
     {
@@ -154,7 +154,7 @@
       "publishedDate": "1932-11",
       "pageCount": 517,
       "bookDescription": null,
-      "coverImageURL": null,
+      "coverImageURL": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c9ad85c05e71e9957ef9eb2de78bfac541351a9a/i-img1200x900-1633081259esstyy48313.jpg",
       "sourceURL": "https://ci.nii.ac.jp/ncid/BB01978399?l=ja"
     },
     {
@@ -196,7 +196,7 @@
       "publishedDate": "1966-05",
       "pageCount": 514,
       "bookDescription": null,
-      "coverImageURL": null,
+      "coverImageURL": "https://www.kosho.or.jp/upload/save_image/18000220/20230420131547389794_a2f3fcc6ed734178212f0f1bd57883a4.jpg",
       "sourceURL": "https://ci.nii.ac.jp/ncid/BN04986922"
     },
     {
@@ -224,7 +224,7 @@
       "publishedDate": "1972-03",
       "pageCount": 446,
       "bookDescription": null,
-      "coverImageURL": null,
+      "coverImageURL": "https://www.kosho.or.jp/upload/save_image/28000130/20170925220030048786_4d432fdffdd99a31e4a7ad6969668d4c.jpg",
       "sourceURL": "https://lib-opac.mc.beppu-u.ac.jp/webopac/catdbl.do?hidden_return_link=true&pkey=BB20585558"
     },
     {
@@ -238,7 +238,7 @@
       "publishedDate": "1988-07-29",
       "pageCount": 450,
       "bookDescription": "花の暖かみと香りに包まれた、翳のある微笑――美しいアイリーニの心を、夫ソームズは捉えることができない。2人の葛藤を軸に、上流中産階級一族の盛衰を見事に描く大河小説『フォーサイト家の物語』第1部。",
-      "coverImageURL": null,
+      "coverImageURL": "https://www1.e-hon.ne.jp/images/syoseki/ac/46/05480146.jpg?impolicy=PC_AC_L",
       "sourceURL": "https://www.kokusho.co.jp/np/isbn/9784336027283/"
     },
     {
@@ -252,7 +252,7 @@
       "publishedDate": "1997-12",
       "pageCount": 387,
       "bookDescription": "ロシアのノーベル賞作家ブーニンが描く叶わぬ愛、そして生と死。「暗い並木道」他、３７の珠玉の短編集。",
-      "coverImageURL": null,
+      "coverImageURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY-tezsWG4yd6l3DqdpKmtf-NykHDMepowvuLzD2hqGzjmpeMvm7IalTI&s=10",
       "sourceURL": "https://www.hanmoto.com/bd/isbn/9784763192103"
     },
     {
@@ -266,7 +266,7 @@
       "publishedDate": "1958",
       "pageCount": 416,
       "bookDescription": null,
-      "coverImageURL": null,
+      "coverImageURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1Reym-j-uddJpdCY57_BkbvitpCi-az3XC-Zh80wPl_Irj-aMucRC6Yc&s=10",
       "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000984017"
     },
     {
@@ -280,7 +280,7 @@
       "publishedDate": "1956",
       "pageCount": 184,
       "bookDescription": null,
-      "coverImageURL": null,
+      "coverImageURL": "https://www.kosho.or.jp/upload/save_image/12050580/20220828160632355067_5b66f879bc5aeed5238d9446cec4e1ca.jpg",
       "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000039-I1664043"
     },
     {
@@ -294,7 +294,7 @@
       "publishedDate": "1962",
       "pageCount": 356,
       "bookDescription": null,
-      "coverImageURL": null,
+      "coverImageURL": "https://m.media-amazon.com/images/I/71KQczyly8L._AC_UF1000,1000_QL80_.jpg",
       "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000946855"
     },
     {
@@ -448,7 +448,7 @@
       "publishedDate": "1957",
       "pageCount": 445,
       "bookDescription": null,
-      "coverImageURL": null,
+      "coverImageURL": "https://www.yomitaya.co.jp/wp-content/uploads/2026/07/253934.jpg",
       "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000970122"
     },
     {
@@ -476,7 +476,7 @@
       "publishedDate": "1989-04",
       "pageCount": 510,
       "bookDescription": null,
-      "coverImageURL": null,
+      "coverImageURL": "https://m.media-amazon.com/images/I/51hkKKxF8ML._AC_UF1000,1000_QL80_.jpg",
       "sourceURL": "https://www.kinokuniya.co.jp/f/dsg-01-9784102284018"
     },
     {
@@ -490,7 +490,7 @@
       "publishedDate": "1978",
       "pageCount": 364,
       "bookDescription": null,
-      "coverImageURL": null,
+      "coverImageURL": "https://assets.st-note.com/img/1769576014-1FStDaCQT59cWV3p8Hyhrlmi.jpg",
       "sourceURL": "https://www.library.pref.ishikawa.lg.jp/wo/opc_srh/srh_detail/1005010080056"
     },
     {
@@ -546,7 +546,7 @@
       "publishedDate": "1984-11",
       "pageCount": 315,
       "bookDescription": null,
-      "coverImageURL": null,
+      "coverImageURL": "https://cdn.image.st-hatena.com/image/scale/b7657816bd55003d02478ca760d7251b0a1bf386/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fglobalhead%2F20190331%2F20190331191748.jpg",
       "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001712106"
     },
     {
@@ -602,7 +602,7 @@
       "publishedDate": "1989-01",
       "pageCount": 106,
       "bookDescription": null,
-      "coverImageURL": null,
+      "coverImageURL": "https://gbaike-image.cdn.bcebos.com/adaf2edda3cc7cd98d1035b4155b363fb80e7bec3b1e/adaf2edda3cc7cd98d1035b4155b363fb80e7bec3b1e_url?x-bce-process=image/format,f_auto/resize,m_lfit,h_1024,limit_1",
       "sourceURL": "https://ci.nii.ac.jp/ncid/BN05670913"
     },
     {
@@ -616,7 +616,7 @@
       "publishedDate": "1975",
       "pageCount": 222,
       "bookDescription": null,
-      "coverImageURL": null,
+      "coverImageURL": "https://www.kosho.or.jp/upload/save_image/31200080/07221304_6a60413ee2e18.jpg",
       "sourceURL": "https://ci.nii.ac.jp/ncid/BN01366681"
     },
     {
@@ -630,7 +630,7 @@
       "publishedDate": "1997",
       "pageCount": 279,
       "bookDescription": null,
-      "coverImageURL": null,
+      "coverImageURL": "https://m.media-amazon.com/images/I/5150HD1VKPL._AC_UF1000,1000_QL80_.jpg",
       "sourceURL": "https://www.lib.city.minato.tokyo.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1009710047165"
     },
     {
@@ -644,7 +644,7 @@
       "publishedDate": "2014-06",
       "pageCount": 287,
       "bookDescription": "原タイトル: ANIARA",
-      "coverImageURL": null,
+      "coverImageURL": "https://img.hanmoto.com/bd/img/9784783727651_600.jpg?lastupdated=2016-09-11T05%3A08%3A56%2B09%3A00",
       "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I025490245"
     },
     {
@@ -658,7 +658,7 @@
       "publishedDate": "1981-09",
       "pageCount": 267,
       "bookDescription": null,
-      "coverImageURL": null,
+      "coverImageURL": "https://m.media-amazon.com/images/I/51HE2NY1NZL._AC_UF1000,1000_QL80_.jpg",
       "sourceURL": "https://www.lib.city.minato.tokyo.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1006010044095"
     },
     {
@@ -672,7 +672,7 @@
       "publishedDate": "2000-02",
       "pageCount": 348,
       "bookDescription": null,
-      "coverImageURL": null,
+      "coverImageURL": "https://m.media-amazon.com/images/I/51hRM43c-gL._AC_UF1000,1000_QL80_.jpg",
       "sourceURL": "https://www.lib.city.minato.tokyo.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1009810122549"
     },
     {
@@ -686,7 +686,7 @@
       "publishedDate": "1996-08",
       "pageCount": 318,
       "bookDescription": "知性は解放を目指す。「新しい信仰」=共産主義の迷妄を世界に先駆けて鋭く暴く。ノーベル文学賞作家の、いまも普遍性をもつ幻のエッセイ。",
-      "coverImageURL": null,
+      "coverImageURL": "https://image.maruzenjunkudo.co.jp/item/1/324/3371/3243/33713243_01.jpg",
       "sourceURL": "https://mylib.meijo-u.ac.jp/iwjs0028opc/catdbl.do?hidden_return_link=true&pkey=BB03350765"
     },
     {
@@ -700,7 +700,7 @@
       "publishedDate": "2005-01",
       "pageCount": 510,
       "bookDescription": "万巻の書に埋もれた一東洋学者が，非人間的群衆世界の渦に巻き込まれ，発狂して自己破滅するに至る異常の物語。群衆と権力をテーマに狂気の現代を鋭く抉った長篇。",
-      "coverImageURL": null,
+      "coverImageURL": "https://m.media-amazon.com/images/I/81m-ByRH8jL._AC_UF1000,1000_QL80_.jpg",
       "sourceURL": "https://www.hanmoto.com/bd/isbn/9784588120169"
     },
     {
@@ -742,7 +742,7 @@
       "publishedDate": "1990-07",
       "pageCount": 303,
       "bookDescription": "1985年度ノーベル文学賞に輝くクロード・シモンが達成した前人未到の言語空間。主人公ジョルジュの脳裡によみがえる過去の映像。眩めくような色彩感にあふれる豊穣な言葉のスクリーンに映し出された戦争と性の混沌の中では、あらゆるものが分かちがたく重層化し、交換と交錯を続けて行く。",
-      "coverImageURL": null,
+      "coverImageURL": "https://www.kosho.or.jp/upload/save_image/13070100/635983948_large.jpg",
       "sourceURL": "https://ksucat2.kyoto-su.ac.jp/webopac/catdbl.do?hidden_return_link=true&pkey=BB00491394"
     },
     {
@@ -770,7 +770,7 @@
       "publishedDate": "1989",
       "pageCount": 233,
       "bookDescription": "愛と情念のたぎり、そして殺人。人間の根源的な謎を、スペイン社会に凝視した現代文学の傑作。'89年ノーベル文学賞受賞。",
-      "coverImageURL": null,
+      "coverImageURL": "https://content.bookoff.co.jp/goodsimages/LL/001211/0012116609LL.jpg",
       "sourceURL": "https://opac.teikyo-u.ac.jp/iwjs0016opc/catdbl.do?initFlg=_RESULT_SET_NOTBIB&pkey=BB00180796"
     },
     {
@@ -784,7 +784,7 @@
       "publishedDate": "1982-10-01",
       "pageCount": 320,
       "bookDescription": "メキシコとは何か。その特異な国民性の根源と本質を解き明かし，未来を模索し彷徨するメキシコ人の迷宮は全人類に共通すると説く詩人パスの鋭く現代に迫る文明論。",
-      "coverImageURL": null,
+      "coverImageURL": "https://www.h-up.com/cdn/shop/files/9784588001147_0.jpg?v=1764194468",
       "sourceURL": "https://www.hanmoto.com/bd/isbn/9784588001147"
     },
     {
@@ -812,7 +812,7 @@
       "publishedDate": "1998-12-15",
       "pageCount": 528,
       "bookDescription": "『ビラヴド』―突然、現れた謎の女はそう名乗った。それは逃亡奴隷のセテが、自らの手で殺した娘の墓碑名・ビラヴド(愛されし者)と同じだった…。南北戦争を背景に描くノーベル文学賞作家の代表作。",
-      "coverImageURL": null,
+      "coverImageURL": "https://m.media-amazon.com/images/I/71VuBYfhfCL._AC_UF1000,1000_QL80_.jpg",
       "sourceURL": "https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-760349-0"
     },
     {
@@ -882,7 +882,7 @@
       "publishedDate": "2003-10",
       "pageCount": 553,
       "bookDescription": "北京からパリへと書き継がれ、7年の歳月をかけて完成。癌を宣告された男の放浪と魂の彷徨を描き、ホメロスの叙事詩に擬せられ、「東洋のオデュッセイア」と讚えられる。本書によって、中国人作家初のノーベル賞受賞となった待望の翻訳刊行。",
-      "coverImageURL": null,
+      "coverImageURL": "https://m.media-amazon.com/images/I/41VqDMYsbyL._AC_UF1000,1000_QL80_.jpg",
       "sourceURL": "https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail.do?bibid=1106017248&lang=ja"
     },
     {
@@ -924,7 +924,7 @@
       "publishedDate": "2000-11",
       "pageCount": 290,
       "bookDescription": "５２歳、大学教授。２度の離婚経験あり。男はつい出来心から教え子に過ちを犯して失職し、転落していく。厳しい現実を直視できない中年男がたどる悔恨と再生の日々を描く。ブッカー賞受賞作。",
-      "coverImageURL": null,
+      "coverImageURL": "https://m.media-amazon.com/images/I/716WqyOmWbL._AC_UF1000,1000_QL80_.jpg",
       "sourceURL": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002944080"
     },
     {
@@ -938,7 +938,7 @@
       "publishedDate": "2002-02",
       "pageCount": 418,
       "bookDescription": null,
-      "coverImageURL": null,
+      "coverImageURL": "https://m.media-amazon.com/images/I/5191K1FDKQL._SL500_.jpg",
       "sourceURL": "https://www.lib.city.minato.tokyo.jp/licsxp-opac/WOpacTifTilDetailToKanRenDetailAction.do?kanrenflg=1&returnflg=&tilcodtmp=1009810249646"
     },
     {
@@ -980,7 +980,7 @@
       "publishedDate": "2008-04",
       "pageCount": 657,
       "bookDescription": "黄金のノート ドリス・レッシング著 ; 市川博彬訳 エディ・フォア, 2008.4",
-      "coverImageURL": null,
+      "coverImageURL": "https://m.media-amazon.com/images/I/41NTpTZMYsL._AC_UF1000,1000_QL80_.jpg",
       "sourceURL": "https://ci.nii.ac.jp/ncid/BA86426280"
     },
     {
@@ -994,7 +994,7 @@
       "publishedDate": "1983-05-25",
       "pageCount": 352,
       "bookDescription": "サハラ砂漠とマルセーユを舞台に交差する二つの物語。ベルベル人の歴史的悲劇と同じ民族の血をひく少女の遍歴を貫く神話的世界。ル・クレジオが新境地を示す初の歴史小説。",
-      "coverImageURL": null,
+      "coverImageURL": "https://m.media-amazon.com/images/I/91NEGj+hX1L._AC_UF1000,1000_QL80_.jpg",
       "sourceURL": "https://www.kawade.co.jp/sp/isbn/9784309200248/"
     },
     {
@@ -1106,7 +1106,7 @@
       "publishedDate": "2005-07",
       "pageCount": 368,
       "bookDescription": "伝説のシンガー、ボブ・ディランの半生が、今、自らの手によって明かされる！ 昨秋発売されるや、全米で売上げ５０万部を突破したこの自叙伝は、これまで謎に包まれていた彼の私生活やその折々の彼の心情が赤裸々に吐露されている。",
-      "coverImageURL": null,
+      "coverImageURL": "https://www.maruzenjunkudo.co.jp/cdn/shop/files/9784797330700.jpg?v=1745887162",
       "sourceURL": "https://www.sbcr.jp/product/4797330708/"
     },
     {
